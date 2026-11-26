@@ -12,7 +12,7 @@ const archivo = Archivo({
 
 const sourceSerif = Source_Serif_4({
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  style: ["normal"],
   variable: "--font-serif",
   display: "swap",
 });
@@ -32,6 +32,7 @@ export const viewport: Viewport = {
 };
 
 const NAV = [
+  { href: "/fitnessgeraete-hersteller-vergleich", label: "Hersteller-Vergleich" },
   { href: "/ueber-uns", label: "Über uns" },
   { href: "/kontakt", label: "Kontakt" },
   { href: "/impressum", label: "Impressum" },

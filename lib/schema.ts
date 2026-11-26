@@ -128,6 +128,38 @@ export function breadcrumbSchema(crumbs: Crumb[]): Node {
   };
 }
 
+export type PageSchemaInput = {
+  /** "Article" (or a subtype such as "BlogPosting") for posts, "WebPage" for the money page. */
+  type: "Article" | "BlogPosting" | "WebPage";
+  headline: string;
+  description?: string;
+  path: string;
+  /** ISO dates (YYYY-MM-DD). */
+  datePublished: string;
+  dateModified: string;
+  image?: string;
+};
+
+/** Article or WebPage node for a content page, authored by Ben, published by the operator. */
+export function contentPageSchema(p: PageSchemaInput): Node {
+  const url = `${SITE_URL}${p.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": p.type,
+    "@id": `${url}#${p.type === "WebPage" ? "webpage" : "article"}`,
+    ...(p.type === "WebPage" ? { name: p.headline, url } : {}),
+    headline: p.headline,
+    ...(p.description ? { description: p.description } : {}),
+    ...(p.image ? { image: `${SITE_URL}${p.image}` } : {}),
+    inLanguage: "de-DE",
+    datePublished: p.datePublished,
+    dateModified: p.dateModified,
+    author: { "@type": "Person", "@id": AUTHOR_ID, name: "Ben Heringhaus", url: `${SITE_URL}${AUTHOR_PATH}` },
+    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Telju Fitness BeNeLux B.V.", url: "https://www.telju.de" },
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+  };
+}
+
 /** Serialise nodes for a <script type="application/ld+json"> element. */
 export function jsonLd(nodes: Node | Node[]): { __html: string } {
   return { __html: JSON.stringify(nodes).replace(/</g, "\\u003c") };

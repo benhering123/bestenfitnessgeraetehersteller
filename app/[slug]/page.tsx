@@ -10,15 +10,24 @@ import { notFound } from "next/navigation";
 import { MakerCard, MAKER_CARD_CSS } from "@/components/MakerCard";
 import { MakerTable, MAKER_TABLE_CSS } from "@/components/MakerTable";
 import { latestChecked, loadMakers } from "@/lib/makers";
-import { breadcrumbSchema, jsonLd } from "@/lib/schema";
+import { breadcrumbSchema, contentPageSchema, jsonLd } from "@/lib/schema";
+
+// content/pages/money.mdx is the hub (the comparison page); it is marked up as
+// a WebPage. Every other content page is a post and gets an Article node.
+const MONEY_FILE = "money.mdx";
 
 type PageModule = {
+  file: string;
   default: (props: Record<string, unknown>) => ReactNode;
   slug: string;
   title: string;
   description?: string;
   crumb?: string;
   showMakers?: boolean;
+  /** ISO dates. Fallback order: datePublished/dateModified, then CHECKED. */
+  datePublished?: string;
+  dateModified?: string;
+  CHECKED?: string;
 };
 
 const DIR = path.join(process.cwd(), "content", "pages");
@@ -26,7 +35,10 @@ const DIR = path.join(process.cwd(), "content", "pages");
 async function loadPages(): Promise<PageModule[]> {
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".mdx"));
   return Promise.all(
-    files.map(async (f) => (await import(`@/content/pages/${f.replace(/\.mdx$/, "")}.mdx`)) as unknown as PageModule),
+    files.map(async (f) => {
+      const mod = (await import(`@/content/pages/${f.replace(/\.mdx$/, "")}.mdx`)) as unknown as Omit<PageModule, "file">;
+      return { ...mod, file: f };
+    }),
   );
 }
 
@@ -65,6 +77,19 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { default: Content } = page;
   const crumb = page.crumb ?? page.title;
   const makers = page.showMakers ? loadMakers() : [];
+  const modified = page.dateModified ?? page.CHECKED ?? page.datePublished;
+  const published = page.datePublished ?? modified;
+  const pageNode =
+    published && modified
+      ? contentPageSchema({
+          type: page.file === MONEY_FILE ? "WebPage" : "Article",
+          headline: page.title,
+          description: page.description,
+          path: `/${page.slug}`,
+          datePublished: published,
+          dateModified: modified,
+        })
+      : undefined;
 
   return (
     <article className="issue">
@@ -73,7 +98,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </style>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: crumb, path: `/${page.slug}` }]))}
+        dangerouslySetInnerHTML={jsonLd([
+          ...(pageNode ? [pageNode] : []),
+          breadcrumbSchema([{ name: crumb, path: `/${page.slug}` }]),
+        ])}
       />
       <nav className="crumbs" aria-label="Brotkrümelnavigation">
         <ol>
