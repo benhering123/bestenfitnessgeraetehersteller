@@ -1,0 +1,16 @@
+demo: npm run dev, http://localhost:3047/fitnessgeraete-hersteller-vergleich, 2026-11-26
+title: Fitnessgeräte-Hersteller im Vergleich: 11 Marken für Studios
+meta: Fitnessgeräte-Hersteller für gewerbliche Studios: elf Marken mit Stärken, Grenzen, Garantie, Lieferzeit und Preisangaben. Jede Angabe mit Quelle.
+first H2: Welche Fitnessgeräte-Hersteller gibt es für gewerbliche Studios? | Layer 1 words: 114
+Schnell waehlen table rows: 6
+maker cards: 11 | overview table present: True
+FAQ questions rendered: 5
+JSON-LD: BreadcrumbList
+JSON-LD: FAQPage
+JSON-LD: ItemList
+CTA: ('/kontakt', 'Angebot über das Kontaktformular anfragen')
+images with width/height/lazy: 7 of 7
+internal link targets present: 12 of 12
+outbound target=_blank: 3
+byline: True | disclosure line: True
+sister-site names: False

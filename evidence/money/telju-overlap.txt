@@ -1,0 +1,5 @@
+7-word shingle overlap, money page vs ~/telju-website/src, 198 files, 2171 page shingles
+1 src/app/ueber-uns/page.tsx ['in alcab n und torrijos in spanien.']
+1 src/app/kraftgerate/page.tsx ['jahre auf den rahmen, 1 jahr auf']
+1 src/content/blog/operating-leasing-vs-finance-leasing.mdx ['jahre auf den rahmen, 1 jahr auf']
+total shared shingles: 3

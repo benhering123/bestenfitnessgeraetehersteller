@@ -1,0 +1,37 @@
+
+  DE  |  landing  |  1955 words, 161 sentences, 39 paragraphs
+  Wiener Sachtextformel: 8.3
+  sentences: mean 12.1, spread 4.0, longest 22
+
+  pass  reading level           Wiener Sachtextformel 8.3, cap 9, rewrite above 11
+  pass  sentence length         longest 22 words, cap 22, 0 over
+  pass  length variety          standard deviation 4.0, mean 12.1, longest 22
+  pass  no metronome            14 runs of three near-identical sentence lengths, budget 20
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         3 fragments, budget 4
+  FAIL  no rule of three        28 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             7 sentences open on a wh- word, 4%
+  pass  nominalisation          1.3 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  note  formatting              2 curly quotes, 0 emoji or symbols
+  note  sentence case headings  3 of 23 headings use title case
+
+    rule of three: Für gewerbliche Studios in Deutschland, Österreich und der Schweiz vergleicht bestenfitnes
+    rule of three: Aus Europa kommen Telju Fitness, gym80, Technogym, Panatta und Gymleco.
+    rule of three: Life Fitness mit Hammer Strength, Precor, PRIME Fitness und Atlantis Strength haben ihren 
+    rule of three: An Lieferzeit und Gesamtkosten hängt, ob Ihr Eröffnungstermin und Ihr Budget halten.
+    rule of three: Für ein Neubau-Studio mit 300 bis 800 m² passt Telju Fitness, das Flächenplanung, Boden, G
+    rule of three: Schwere Steckgewichte bieten gym80, PRIME Fitness und Atlantis Strength, mit 245, 229 und 
+    rule of three: Kraft und Cardio von einem Hersteller liefern Life Fitness mit Hammer Strength, Matrix Fit
+    rule of three: Precor hat eigene Gesellschaften in Frankfurt am Main, Wien und Lausanne.
+    rule of three: Für ein eigenes Design in Farbe und Logo passen Panatta, gym80 und Telju Fitness.
+    rule of three: Telju Fitness richtet Neubau-Studios mit 300 bis 800 m² aus einer Hand ein: Planung, Ausba
+
+  FAIL, 1 hard failures
+

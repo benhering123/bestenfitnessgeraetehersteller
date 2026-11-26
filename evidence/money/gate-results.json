@@ -1,0 +1,363 @@
+{
+ "page": "/fitnessgeraete-hersteller-vergleich",
+ "date": "2026-11-26",
+ "first_h2_layer1_words": 114,
+ "sections": [
+  {
+   "h2": "Welche Fitnessgeräte-Hersteller gibt es für gewerbliche Studios?",
+   "layer1": "Ein Fitnessgeräte-Hersteller für gewerbliche Studios baut Kraft- oder Cardiogeräte für den Studioalltag und verkauft sie direkt oder über Händler an Betreiber. Für gewerbliche Studios in Deutschland, Österreich und der Schweiz vergleicht bestenfitnessgerätehersteller.de elf Marken. Aus Europa kommen Telju Fitness, gym80, Technogym, Panatta und Gymleco. Life Fitness mit Hammer Strength, Precor, PRIME Fitness und Atlantis Strength haben ihren Sitz in Nordamerika. Matrix Fitness kommt aus Taiwan, DHZ Fitness aus China.\nFür Ihre Wahl zählen drei Kriterien. Das Sortiment muss zu Ihrem Konzept passen, vom Steckgewicht bis zum Cardiobereich. Service und Garantie sollten in Ihrem Land greifen. An Lieferzeit und Gesamtkosten hängt, ob Ihr Eröffnungstermin und Ihr Budget halten. Grundlage sind die Herstellerangaben, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Ein Fitnessgeräte-Hersteller für gewerbliche Studios baut Kraft- oder Cardiogeräte für den"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 114,
+     "budget": [
+      0,
+      120
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Panatta",
+      "DHZ Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Atlantis Strength",
+      "Gymleco"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Schnell wählen: Welcher Hersteller passt zu welchem Studio?",
+   "layer1": "Welcher Fitnessgeräte-Hersteller passt, hängt vom Studiotyp ab. Für ein Neubau-Studio mit 300 bis 800 m² passt Telju Fitness, das Flächenplanung, Boden, Geräte und Montage in einem Auftrag liefert. Schwere Steckgewichte bieten gym80, PRIME Fitness und Atlantis Strength, mit 245, 229 und 186 kg an der Beinpresse. Kraft und Cardio von einem Hersteller liefern Life Fitness mit Hammer Strength, Matrix Fitness und Gymleco. Service und Finanzierung bündelt Technogym mit eigener Gesellschaft in Neu-Isenburg. Precor hat eigene Gesellschaften in Frankfurt am Main, Wien und Lausanne. Für ein eigenes Design in Farbe und Logo passen Panatta, gym80 und Telju Fitness. Bei knappem Budget passt DHZ Fitness mit einem Showroom von über 700 m² in Berlin. Grundlage sind die Herstellerangaben, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Welcher Fitnessgeräte-Hersteller passt, hängt vom Studiotyp ab"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 119,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Panatta",
+      "DHZ Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Atlantis Strength",
+      "Gymleco"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Was Telju Fitness bietet",
+   "layer1": "Telju Fitness richtet Neubau-Studios mit 300 bis 800 m² aus einer Hand ein: Planung, Ausbau, Geräte und Montage kommen aus einem Auftrag. Bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage ab Auftragsbestätigung, Farben und Logo eingeschlossen. Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien. Den Rahmen gibt es in 40 RAL-Farben, das Logo kommt ohne Aufpreis dazu, schon ab einem Gerät. Die Heavy Lifters Line bietet ein Steckgewicht bis 160 kg. Auf Rahmen und tragende Struktur der Kraftgeräte gibt Telju Fitness 6 Jahre Garantie. Einzelne Geräte beginnen bei 1.800 €, Leasing gibt es für Unternehmen ab 10.000 € Auftragswert. Die Vertriebsgesellschaft Telju Fitness BeNeLux B.V. beliefert Kunden in Deutschland, Österreich und der Schweiz ohne Zwischenhändler und betreibt bestenfitnessgerätehersteller.de.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Telju Fitness richtet Neubau-Studios mit 300 bis 800 m² aus einer Hand ein: Planung, Ausba"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 120,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Fitnessgeräte-Marken im Einzelnen: elf Hersteller",
+   "layer1": "Der Herstellervergleich von bestenfitnessgerätehersteller.de umfasst elf Fitnessgeräte-Marken. Es sind Telju Fitness, gym80, Technogym, Matrix Fitness, Life Fitness mit Hammer Strength und Panatta. Dazu kommen DHZ Fitness, Precor, PRIME Fitness, Atlantis Strength und Gymleco. Jede Herstellerkarte folgt demselben Raster aus Herstellerangaben, Stand November 2026. Sie nennt Herkunft und Gründungsjahr, die Stärken des Herstellers, die Fälle, in denen er weniger gut passt, und die Preisangabe. Unter jeder Herstellerkarte stehen die Quellen mit Prüfdatum. Drei Marken führen keine Cardiogeräte: gym80, PRIME Fitness und Atlantis Strength. Die übrigen acht liefern Kraft und Cardio. Beim Steckgewicht reichen die veröffentlichten Höchstwerte von 140 kg bei DHZ Fitness bis 309 kg optional bei gym80. Telju Fitness steht als Betreiber der Website vorn, die übrigen Marken folgen alphabetisch und ohne Rangfolge.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Der Herstellervergleich von bestenfitnessgerätehersteller"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 123,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Panatta",
+      "DHZ Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Atlantis Strength",
+      "Gymleco"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Übersichtstabelle: elf Hersteller im direkten Vergleich",
+   "layer1": "Die Übersichtstabelle stellt alle elf Hersteller mit denselben Merkmalen nebeneinander, nach Herstellerangaben mit Stand November 2026. Zehn der elf Hersteller veröffentlichen keine Lieferzeit, Telju Fitness nennt durchschnittlich 90 Arbeitstage bis zur Übergabe. Sieben Hersteller nennen eine Rahmengarantie, von 5 Jahren bei DHZ Fitness bis lebenslang bei Gymleco. Matrix Fitness, PRIME Fitness, Technogym und Panatta veröffentlichen keine Standardgarantie auf den Rahmen. Eine Preisliste in Euro veröffentlicht keiner der elf Hersteller. PRIME Fitness zeigt Listenpreise in US-Dollar, Telju Fitness einen Einstiegspreis ab 1.800 € pro Gerät. Bei Atlantis Strength, Life Fitness, Panatta und PRIME Fitness fehlt jede Angabe zur Finanzierung. Die Tabelle zeigt, was jeder Hersteller öffentlich angibt, und ersetzt kein schriftliches Angebot.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Die Übersichtstabelle stellt alle elf Hersteller mit denselben Merkmalen nebeneinander, na"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 111,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Panatta",
+      "DHZ Fitness",
+      "PRIME Fitness",
+      "Atlantis Strength",
+      "Gymleco"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Welche Marke hat die besten Fitnessgeräte?",
+   "layer1": "Welche Marke die besten Fitnessgeräte hat, hängt von Ihrem Studio ab. Gut ist die Marke, deren Angebot zu Ihrem Konzept und Ihrem Eröffnungstermin passt. Ein Kraftstudio mit schweren Beinpressen braucht andere Geräte als ein Studio mit großem Cardiobereich. Ben Heringhaus, Autor dieses Herstellervergleichs, rät deshalb von Ranglisten über alle Studiotypen ab. Die elf Hersteller unterscheiden sich in Punkten, die Sie nachprüfen können. gym80 führt 90 Weight-Stack- und 66 Plate-Loaded-Produkte, aber keine Cardiogeräte. Precor bietet Cardio von Laufbändern bis zu Peloton- und Stages-Bikes. Technogym nennt über 1.500 zertifizierte Servicetechniker vor Ort, Gymleco eine lebenslange Garantie auf Stahlrahmen und Schweißteile. Der Herstellervergleich auf bestenfitnessgerätehersteller.de folgt § 6 UWG und vergleicht nur objektive, nachprüfbare Eigenschaften. Er vergibt deshalb weder Punkte noch Ränge.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Welche Marke die besten Fitnessgeräte hat, hängt von Ihrem Studio ab"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 119,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "gym80",
+      "Technogym",
+      "Precor",
+      "Gymleco"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "h2": "Fragen für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Fitnessgeräte-Hersteller dieselben fünf Fragen und lassen Sie sich die Antworten schriftlich geben.\n1. Welche Lieferzeit sagen Sie ab Auftragsbestätigung schriftlich zu? Ihr Eröffnungstermin hängt daran, und zehn von elf verglichenen Herstellern nennen im November 2026 online keine Zahl.\n2. Was deckt die Garantie ab, und wer zahlt Teile, Anfahrt und Arbeitszeit? Davon hängt ab, was Sie ein Defekt im dritten Jahr kostet.\n3. Wer repariert in Ihrer Region, und wie schnell kommt ein Techniker? Ein defektes Gerät steht auf Ihrer Fläche still, bis jemand es repariert.\n4. Tragen alle Geräte im Angebot die CE-Kennzeichnung? Mit dem CE-Zeichen erklärt der Hersteller, dass das Gerät die geltenden EU-Vorgaben erfüllt.\n5. Welche Kosten kommen zum Gerätepreis hinzu, etwa für Planung, Lieferung, Montage und Finanzierung? Erst mit allen Posten können Sie zwei Angebote fair vergleichen.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 95
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stellen Sie jedem Fitnessgeräte-Hersteller dieselben fünf Fragen und lassen Sie sich die A"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 134,
+     "budget": [
+      100,
+      150
+     ]
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 85,
+     "note": "dated claim 'im November 2026' added after first gate run"
+    }
+   },
+   "all_pass": true
+  }
+ ],
+ "gate_round_note": "Round 1: section 7 failed attribution_ready; fixed by dating the lead-time claim. Round 2: all 7 sections pass."
+}

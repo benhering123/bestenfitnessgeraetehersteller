@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Byline } from "@/components/Byline";
 
 // The compared makers, alphabetical. Alphabetical order is deliberate: the home
@@ -67,8 +68,8 @@ export default function Home() {
             Die elf Hersteller im Vergleich
           </h2>
           <p className="register__note">
-            Die Liste ist alphabetisch sortiert. Etiketten und Quellen erscheinen, sobald wir die
-            Angaben geprüft haben.
+            Die Liste ist alphabetisch sortiert. Etiketten, Kennwerte und Quellen aller elf Marken
+            stehen im <Link href="/fitnessgeraete-hersteller-vergleich">Vergleich der Fitnessgeräte-Hersteller</Link>.
           </p>
           <ul className="register__list">
             {MAKERS.map((name) => (
