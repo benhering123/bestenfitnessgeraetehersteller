@@ -1,0 +1,373 @@
+import { QuickPick } from "@/components/QuickPick";
+import { MAKER_CARD_CSS, SourceList, SourceLink, CorrectionLine } from "@/components/MakerCard";
+import { MAKER_TABLE_CSS } from "@/components/MakerTable";
+import { collectSources, description as makerDescription, isNA, items, loadMakers, priceLine, sources, text } from "@/lib/makers";
+import { SITE_URL, faqPageSchema, jsonLd } from "@/lib/schema";
+
+export const slug = "fitnessgeraete-hersteller-deutschland";
+export const title = "Fitnessgeräte-Hersteller in Deutschland: Wer fertigt wo?";
+export const h1 = "Fitnessgeräte-Hersteller in Deutschland: Herkunft, Fertigung und Vertrieb im Vergleich";
+export const description = "Fitnessgeräte-Hersteller in Deutschland: Wer fertigt hier, wer hat eine deutsche Gesellschaft? Elf Marken mit Werk, Vertrieb und Service, mit Quellen.";
+export const crumb = "Hersteller in Deutschland";
+export const datePublished = "2026-11-26";
+export const dateModified = "2026-11-26";
+export const draft = true;
+export const related = ["/hersteller-direkt-oder-haendler", "/hersteller-mit-individuellen-farben", "/hersteller-fuer-24-7-studios"];
+
+export const makers = loadMakers();
+
+export const quickRows = [
+  {
+    type: "Studio, das Geräte aus deutscher Fertigung will",
+    need: "Werk in Deutschland, Kraftgeräte mit dem Herkunftsland Deutschland",
+    makers: [{ slug: "gym80", basis: "best_fit_buyer" }],
+  },
+  {
+    type: "Betreiber mit Wunsch nach einem Vertragspartner in Deutschland",
+    need: "Eigene Gesellschaft des Herstellers mit Sitz in Deutschland",
+    makers: [
+      { slug: "technogym", basis: "stark_bei:2" },
+      { slug: "matrix-fitness", basis: "stark_bei:2" },
+      { slug: "life-fitness", basis: "stark_bei:3" },
+    ],
+  },
+  {
+    type: "Studio in Österreich oder der Schweiz",
+    need: "Gesellschaft oder Vertriebspartner im eigenen Land",
+    makers: [
+      { slug: "precor", basis: "stark_bei:1" },
+      { slug: "gymleco", basis: "stark_bei:4" },
+    ],
+  },
+  {
+    type: "Studio, das Geräte vor dem Kauf in Deutschland testen will",
+    need: "Showroom in Deutschland und Ansprechpartner im Inland",
+    makers: [{ slug: "dhz-fitness", basis: "best_fit_buyer" }],
+  },
+  {
+    type: "Neubau-Studio mit 300 bis 800 m²",
+    need: "Kauf direkt beim Hersteller, Geräte und Ausbau aus einem Auftrag",
+    makers: [{ slug: "telju-fitness", basis: "best_fit_buyer" }],
+  },
+];
+
+{/* Card picks: the stark_bei and weniger_geeignet_wenn items about origin, production and sales. */}
+export const picks = {
+  "telju-fitness": { s: [2, 3], w: [2, 3] },
+  atlantis: { s: [3], w: [2] },
+  "dhz-fitness": { s: [0, 1], w: [2] },
+  gym80: { s: [0], w: [0] },
+  gymleco: { s: [4, 3], w: [2] },
+  "life-fitness": { s: [3], w: [1] },
+  "matrix-fitness": { s: [2], w: [0] },
+  panatta: { s: [3], w: [0] },
+  precor: { s: [1], w: [2] },
+  "prime-fitness": { s: [2], w: [0] },
+  technogym: { s: [2], w: [1] },
+};
+
+export const CARD_KEYS = ["name", "country_of_origin", "founded", "production_locations", "sales_model", "dach_office", "stark_bei", "weniger_geeignet_wenn", "price_publication"];
+
+export function OriginCard({ maker, lead }) {
+  const name = text(maker, "name");
+  const pick = picks[maker.slug];
+  const price = priceLine(maker);
+  const priceSrc = sources(maker, "price_publication")[0];
+  const id = `hersteller-${maker.slug}`;
+  const field = (key) => (isNA(maker.fields[key]) ? "Nicht angegeben" : text(maker, key));
+  return (
+    <article className={lead ? "maker maker--lead" : "maker"} aria-labelledby={id}>
+      <h3 className="maker__name" id={id}>{name}</h3>
+      <p className="maker__desc">{makerDescription(maker)}</p>
+      <dl className="maker__facts">
+        <div><dt>Fertigung:</dt><dd>{field("production_locations")}</dd></div>
+        <div><dt>Vertrieb:</dt><dd>{field("sales_model")}</dd></div>
+        <div className="maker__price"><dt>In Deutschland, Österreich und der Schweiz:</dt><dd>{field("dach_office")}</dd></div>
+        <div><dt>Stark bei:</dt><dd><ul>{pick.s.map((i) => <li key={i}>{items(maker, "stark_bei")[i]}</li>)}</ul></dd></div>
+        <div><dt>Weniger geeignet, wenn:</dt><dd><ul>{pick.w.map((i) => <li key={i}>{items(maker, "weniger_geeignet_wenn")[i]}</li>)}</ul></dd></div>
+        <div className="maker__price"><dt>Preis:</dt><dd>{price.text}{priceSrc && <> (<SourceLink href={priceSrc}>Quelle</SourceLink>)</>}</dd></div>
+      </dl>
+      <details className="maker__more">
+        <summary>Quellen ({collectSources(maker, CARD_KEYS).length})</summary>
+        <SourceList maker={maker} keys={CARD_KEYS} />
+      </details>
+      <CorrectionLine maker={maker} />
+    </article>
+  );
+}
+
+{/* Overview table. Each verdict is read from the named field of the maker's data file; the cell links that field's first source. */}
+export const COLS = [
+  { label: "Herkunftsland", key: "country_of_origin" },
+  { label: "Fertigung in Deutschland", key: "production_locations" },
+  { label: "Eigene Gesellschaft in Deutschland", key: "dach_office" },
+  { label: "Direktvertrieb vom Hersteller", key: "sales_model" },
+  { label: "Showroom in DACH", key: "dach_office" },
+  { label: "Service in DACH beschrieben", key: "dach_service" },
+];
+
+export const ROWS = {
+  "telju-fitness": ["Spanien", "Nein", "Nein", "Ja", "Nein", "Ja"],
+  atlantis: ["Kanada", "Nein", "Nicht angegeben", "Teilweise", "Nicht angegeben", "Nicht angegeben"],
+  "dhz-fitness": ["China", "Nein", "Ja", "Ja", "Ja", "Ja"],
+  gym80: ["Deutschland", "Ja", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
+  gymleco: ["Schweden", "Nein", "Nein", "Teilweise", "Nicht angegeben", "Ja"],
+  "life-fitness": ["USA", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Teilweise"],
+  "matrix-fitness": ["Taiwan", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
+  panatta: ["Italien", "Nein", "Nein", "Teilweise", "Nein", "Teilweise"],
+  precor: ["USA", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
+  "prime-fitness": ["USA", "Nein", "Nein", "Nein", "Nein", "Nicht angegeben"],
+  technogym: ["Italien", "Nein", "Ja", "Teilweise", "Ja", "Ja"],
+};
+
+export function OriginTable() {
+  const keys = ["name", ...new Set(COLS.map((c) => c.key))];
+  return (
+    <div className="overview">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb der Fitnessgeräte-Hersteller",
+        url: `${SITE_URL}/${slug}#uebersichtstabelle`,
+        itemListOrder: "https://schema.org/ItemListUnordered",
+        numberOfItems: makers.length,
+        itemListElement: makers.map((m, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Organization", name: text(m, "name"), url: sources(m, "name")[0] } })),
+      })} />
+      <div className="overview__scroll" tabIndex={0} role="region" aria-label="Übersichtstabelle, horizontal scrollbar">
+        <table>
+          <caption>Fertigung, Gesellschaft und Vertrieb von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr><th scope="col">Hersteller</th>{COLS.map((c) => <th scope="col" key={c.label}>{c.label}</th>)}</tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => (
+              <tr key={m.slug}>
+                <th scope="row">{text(m, "name")}</th>
+                {ROWS[m.slug].map((v, i) => {
+                  const src = sources(m, COLS[i].key)[0];
+                  return <td key={i}>{v === "Nicht angegeben" || !src ? <span className={v === "Nicht angegeben" ? "v-na" : undefined}>{v}</span> : <SourceLink href={src}>{v}</SourceLink>}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__notes">
+        <p>„Nicht angegeben“ heißt: Die Website des Herstellers nennt den Wert nicht. „Teilweise“ heißt: Der Hersteller verkauft auf mehreren Wegen oder nennt die Angabe nur für einen Teil von Deutschland, Österreich und der Schweiz.</p>
+      </div>
+      <div className="overview__sources">
+        <h3>Quellen zur Tabelle</h3>
+        {makers.map((m) => (
+          <details key={m.slug}>
+            <summary>{text(m, "name")} ({collectSources(m, keys).length})</summary>
+            <SourceList maker={m} keys={keys} />
+          </details>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export const faqs = [
+  {
+    question: "Welche Fitnessgeräte-Hersteller kommen aus Deutschland?",
+    answer:
+      "Von elf verglichenen Herstellern gewerblicher Studiogeräte fertigt nur gym80 in Deutschland, im Werk in Gelsenkirchen. Sechs Hersteller haben eine Gesellschaft in Deutschland. Neben gym80 sind das Technogym, Matrix Fitness über die Johnson Health Tech GmbH, Life Fitness, DHZ Fitness und Precor. Die übrigen fünf nennen keine Gesellschaft in Deutschland, Stand November 2026.",
+  },
+  {
+    question: "Gibt es italienische Fitnessgeräte-Hersteller für Studios?",
+    answer:
+      "Ja, zwei der elf verglichenen Hersteller stammen aus Italien. Technogym fertigt in Cesena und in Malý Krtíš in der Slowakei und hat mit der Technogym Germany GmbH eine Gesellschaft in Neu-Isenburg. Panatta fertigt in Apiro und nennt keinen Standort in Deutschland, Österreich und der Schweiz. Den Kundendienst leistet Panatta aus Italien, mit einer deutschen Service-Adresse.",
+  },
+  {
+    question: "Ist ein Hersteller mit deutscher Gesellschaft automatisch näher am Kunden?",
+    answer:
+      "Aus der Gesellschaft allein lässt sich das nicht ablesen. Eine Gesellschaft in Deutschland zeigt, mit wem Sie den Vertrag schließen. Wer Ihr Studio repariert und wie schnell, klären Sie getrennt. Matrix Fitness nennt etwa ein Reaktionszeitfenster von 48 Stunden, bei gym80 meldet sich ein Techniker werktags innerhalb von 24 Stunden per E-Mail. Fragen Sie jeden Hersteller nach dem Service an Ihrer Adresse.",
+  },
+  {
+    question: "Wo fertigt Telju Fitness und wer betreibt diese Seite?",
+    answer:
+      "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien, in Alcabón und Torrijos. Diese Seite betreibt die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die Vertriebsgesellschaft von Telju Fitness. Sie verkauft direkt ohne Händler und liefert und montiert in Deutschland, Österreich und der Schweiz. Einen Standort in diesen drei Ländern hat Telju Fitness nicht.",
+  },
+  {
+    question: "Wie aktuell sind die Angaben?",
+    answer:
+      "Alle Angaben stammen von den Websites der elf Hersteller, geprüft am 25. und 26. November 2026. Fehlt eine Angabe auf der Website eines Herstellers, steht in der Tabelle Nicht angegeben. Prüfen Sie Service und Lieferzeit vor Ihrem Auftrag im Angebot, weil sich Angaben nach dem Stand November 2026 ändern können.",
+  },
+];
+
+<style href="post-deutschland" precedence="medium">{MAKER_CARD_CSS + MAKER_TABLE_CSS}</style>
+<script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqPageSchema(faqs))} />
+
+<p className="post__data">Daten der Fitnessgeräte-Hersteller von deren Websites, Stand November 2026.</p>
+
+## Welche Fitnessgeräte-Hersteller fertigen in Deutschland?
+
+Von elf verglichenen Fitnessgeräte-Herstellern für gewerbliche Studios fertigt nur gym80 in Deutschland, im Werk in Gelsenkirchen. Fragen Sie dagegen nach einer Gesellschaft in Deutschland, kommen sechs Hersteller in Frage. Neben gym80 sind das Technogym, Matrix Fitness über die Johnson Health Tech GmbH, Life Fitness, DHZ Fitness und Precor.
+
+Für Ihren Kauf prüfen Sie drei Punkte: den Fertigungsort, Ihren Vertragspartner mit seinem Vertriebsweg und den Service in Ihrer Region. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+Ein deutscher Fitnessgeräte-Hersteller ist im engen Sinn ein Hersteller mit Werk in Deutschland. Im weiten Sinn zählt auch ein Hersteller mit einer Gesellschaft in Deutschland, mit der Sie den Vertrag schließen. Alle elf Marken mit Garantie und Lieferzeit finden Sie auf der Seite [Fitnessgeräte-Hersteller im Vergleich](/fitnessgeraete-hersteller-vergleich).
+
+Für Ihr erstes Studio kennen Sie noch keinen Techniker und keinen Händler. Prüfen Sie dann den Service an Ihrer Adresse genauso gründlich wie das Werk. Bei einer zweiten Filiale kennen Sie den Service Ihres Herstellers schon und fragen, ob er auch die neue Adresse betreut.
+
+<figure>
+  <img src="/img/fitnessstudio-shock-kabelzug-gruene-polster.webp" alt="Telju-SHOCK-Kabelzugturm mit grünen Polstern in einer großen Trainingshalle" width={1000} height={668} loading="lazy" decoding="async" />
+  <figcaption>Kabelzugturm der Linie SHOCK mit grünen Polstern. Foto: Telju Fitness</figcaption>
+</figure>
+
+<h2 id="schnell-waehlen">Schnell wählen: Welcher Hersteller passt zu Ihrem Studio?</h2>
+
+Für Geräte aus deutscher Fertigung passt gym80, das in Gelsenkirchen auf über 60.000 m² Produktionsfläche baut. Einen Vertragspartner mit Sitz in Deutschland bieten Technogym, Matrix Fitness und Life Fitness, mit Gesellschaften in Neu-Isenburg, Frechen und Unterschleißheim. Studios in Österreich oder der Schweiz finden bei Precor Gesellschaften in Wien und Lausanne und bei Gymleco den Partner Bodyfit Handels KG.
+
+Geräte vor dem Kauf in Deutschland testen können Sie bei DHZ Fitness, im Showroom in Berlin auf über 700 m². Bauen Sie ein neues Studio mit 300 bis 800 m² und möchten alles aus einem Auftrag direkt beim Hersteller, passt Telju Fitness.
+
+Die Unterschiede liegen im Werk und darin, wer Ihr Vertragspartner ist. Legen Sie vor dem ersten Angebotsgespräch fest, welcher dieser Wünsche für Ihr Studio Vorrang hat.
+
+<QuickPick rows={quickRows} caption="Schnell wählen: Studiotyp und passende Hersteller nach Herkunft und Vertrieb, Stand November 2026" />
+
+Passt Ihr Studio in zwei Zeilen, etwa als Neubau in der Schweiz, holen Sie Angebote aus beiden Zeilen ein. Vergleichen Sie die Angebote für dieselbe Adresse und denselben Eröffnungstermin. Wählen Sie dann nach dem Wunsch, den Sie vorher an die erste Stelle gesetzt haben.
+
+## Was Telju Fitness bietet
+
+Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien und verkauft sie im Direktvertrieb, ohne Händler. Die Werke stehen in Alcabón und Torrijos. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt.
+
+Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz. Ab Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, Lieferung und Montage eingeschlossen. Bis zur Übergabe trägt Telju Fitness das Transportrisiko.
+
+Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Ersatzteile kommen direkt vom Hersteller, ohne feste Lieferfrist.
+
+### Zwei Werke in Spanien seit 1985
+
+Telju Fitness baut seit 1985 Studiogeräte und hat bisher über 500 Studios in Europa ausgestattet. Ihre Geräte entstehen in Alcabón oder Torrijos erst nach Ihrem Auftrag, weil Telju Fitness auf Bestellung fertigt.
+
+<figure>
+  <img src="/img/telju-werk-spanien-historische-luftaufnahme.webp" alt="Historische Luftaufnahme des früheren Telju-Werks in Spanien" width={1000} height={621} loading="lazy" decoding="async" />
+  <figcaption>Historische Luftaufnahme eines früheren Werks von Telju Fitness in Spanien. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Direktvertrieb ohne Händler
+
+Ohne Händler schließen Sie den Vertrag direkt mit der Telju Fitness BeNeLux B.V. in Moerdijk. Ihre Fragen zu Angebot und Auftrag gehen damit an den Hersteller selbst. Die Unterschiede zum Kauf über einen Händler beschreibt die Seite [Direktvertrieb oder Händler](/hersteller-direkt-oder-haendler).
+
+### Lieferung und Montage in durchschnittlich 90 Arbeitstagen
+
+Zählen Sie von Ihrem Eröffnungstermin 90 Arbeitstage zurück, dann sehen Sie, bis wann Ihr Auftrag bestätigt sein sollte. Die Zahl ist ein Durchschnitt, also planen Sie Puffer ein. Zur Übergabe gehört eine Einweisung an den Geräten.
+
+### Service: eigene Techniker und Servicepartner je Region
+
+Liegt Ihr Studio in einer deutschen Region an der Grenze zu den Niederlanden, kommen eigene Techniker von Telju Fitness. Anderswo fragen Sie nach dem Servicepartner für Ihre Adresse. Für eine zweite Filiale klären Sie, ob beide Adressen denselben Partner haben.
+
+### Garantie mit Teilen, Anfahrt und Arbeitszeit
+
+Für Rahmen und tragende Metallstruktur der Kraftgeräte gibt Telju Fitness 6 Jahre Garantie, für die Struktur der Cardiogeräte eine unbegrenzte. Teile, Anfahrt und Arbeitszeit sind in der Garantie enthalten. Vergleichen Sie bei jedem Angebot, welche dieser Posten die Garantie dort einschließt.
+
+### Geräte vor dem Kauf ansehen
+
+Telju Fitness zeigt seine Geräte in den Showrooms in Veenendaal und Dordrecht in den Niederlanden. Ist Ihnen die Reise zu weit, kommt Telju Fitness mit Geräten zu Ihnen. Das deutschsprachige Team erreichen Sie telefonisch Mo–Sa 08:00–19:00, eine Antwort bekommen Sie innerhalb von 24 Stunden.
+
+### Nachweise: ISO 9001, ISO 14001 und CE
+
+Telju Fitness ist nach UNE-EN <a href="https://de.wikipedia.org/wiki/ISO_9001" target="_blank" rel="noopener">ISO 9001</a>:2015 und UNE-EN ISO 14001:2015 zertifiziert, die Geräte tragen das CE-Zeichen. Lassen Sie sich die Zertifikate mit dem Angebot zeigen.
+
+<figure>
+  <img src="/img/historisches-telju-kraftgeraet-rot-steckgewicht.webp" alt="Historisches Telju-Kraftgerät mit rotem Rahmen und Steckgewicht, Telju-Schriftzug auf dem Rückenpolster" width={747} height={1000} loading="lazy" decoding="async" />
+  <figcaption>Ein frühes Kraftgerät von Telju Fitness mit Steckgewicht. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Wann ein anderer Hersteller besser passt
+
+In Deutschland, Österreich und der Schweiz hat Telju Fitness keinen Standort und keinen Showroom. Brauchen Sie Geräte in wenigen Wochen oder ist „Made in Germany“ Pflicht, passt ein anderer Hersteller, denn Telju Fitness fertigt auf Bestellung in Spanien. Eine Preisliste veröffentlicht Telju Fitness nicht, einzelne Geräte kosten ab 1.800 €.
+
+<h2 id="hersteller">Elf Hersteller im Einzelnen: Herkunft, Fertigung und Vertrieb</h2>
+
+Von elf Herstellern gewerblicher Studiogeräte fertigt nur gym80 in Deutschland, in Gelsenkirchen auf über 60.000 m² Produktionsfläche. In Europa fertigen Technogym in Italien und der Slowakei, Panatta in Italien, Telju Fitness in Spanien und Gymleco in Schweden. Matrix Fitness nennt eine Fabrik in Taiwan, DHZ Fitness eine eigene Fabrik in China. PRIME Fitness fertigt in den USA, Atlantis Strength in Kanada.
+
+Life Fitness mit der Marke Hammer Strength und Precor geben keinen Fertigungsort an. Für Ihren Kauf zählt neben dem Werk auch, wer in Deutschland, Österreich und der Schweiz Ihr Vertragspartner ist und wer repariert. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+<ol className="makers">
+  {makers.map((m, i) => (
+    <li key={m.slug}>
+      <OriginCard maker={m} lead={i === 0} />
+    </li>
+  ))}
+</ol>
+
+Jede Karte trennt das Werk vom Vertragspartner und vom Service. Gymleco fertigt in Eskilstuna, Lieferung und Betreuung übernehmen Whatmachines GmbH in Deutschland und Bodyfit Handels KG in Österreich und der Schweiz. Wer Rahmen und Polster in Ihren Farben baut, steht auf der Seite [Farbwahl je Hersteller](/hersteller-mit-individuellen-farben).
+
+Panatta leistet den Kundendienst aus Italien und nennt dazu eine deutsche Service-Adresse. Für PRIME Fitness ist Staffs Fitness Ltd in Großbritannien der Händler für Deutschland, Österreich und die Schweiz. Wer in Ihrer Region repariert, gibt PRIME Fitness nicht an.
+
+<h2 id="uebersichtstabelle">Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb</h2>
+
+Sechs der elf Hersteller haben eine Gesellschaft in Deutschland, ein Werk in Deutschland hat nur gym80, in Gelsenkirchen. Neben gym80 sind das Technogym, Matrix Fitness, Life Fitness, DHZ Fitness und Precor.
+
+Beim Vertriebsweg verkauft Telju Fitness direkt ohne Händler, Atlantis Strength überwiegend über mehr als 45 autorisierte Händler. Technogym nutzt beides, Direktvertrieb und Distributoren. 10 von 11 Herstellern veröffentlichen keine Lieferzeit, nur Telju Fitness nennt durchschnittlich 90 Arbeitstage bis zur Übergabe.
+
+Jede Zelle der Tabelle nennt Ja, Nein, Teilweise oder Nicht angegeben, nach den Websites der Hersteller, Stand November 2026. Nicht angegeben heißt, dass die Website des Herstellers dazu nichts nennt, etwa den Fertigungsort bei Life Fitness und Precor.
+
+<OriginTable />
+
+Nehmen Sie Ihre Studioadresse und prüfen Sie bei jedem „Teilweise“, ob Ihr Land dazugehört. Steht dort „Teilweise“ oder „Nicht angegeben“, fragen Sie im Angebotsgespräch nach.
+
+<figure>
+  <img src="/img/fitnessstudio-kraftbereich-plate-loaded-geraete-led-licht.webp" alt="Kraftbereich eines Fitnessstudios mit Plate-Loaded-Geräten von Telju, dunklem Boden und LED-Deckenlicht" width={1000} height={563} loading="lazy" decoding="async" />
+  <figcaption>Kraftbereich mit Plate-Loaded-Geräten von Telju Fitness. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Was sagt der Fertigungsort über einen Hersteller aus?
+
+Der Fertigungsort sagt Ihnen, wo ein Gerät gebaut wird, und wenig darüber, wer es in Ihrer Region repariert. Ben Heringhaus, CEO von Telju Fitness Deutschland, rät deshalb, Werk und Vertragspartner getrennt vom Service in der eigenen Region zu prüfen.
+
+Von elf verglichenen Herstellern fertigt nur gym80 in Deutschland, in Gelsenkirchen, wo auch die gym80 International GmbH sitzt. Bei Technogym liegen die Werke in Italien und der Slowakei, die Technogym Germany GmbH sitzt in Neu-Isenburg.
+
+Gymleco hat in Deutschland kein eigenes Büro, dort übernimmt der Partner Whatmachines GmbH Lieferung und Betreuung. Telju Fitness fertigt in Spanien und setzt außerhalb der Niederlande, Belgiens und des deutschen Grenzgebiets einen Servicepartner je Region ein. Die Angaben gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+Das Label <a href="https://de.wikipedia.org/wiki/Made_in_Germany" target="_blank" rel="noopener">Made in Germany</a> nennt den Ort, an dem ein Gerät entsteht, und lässt offen, wer es in Ihrer Region repariert. Für ein Studio in Graz oder Basel fragen Sie deshalb, welcher Techniker dorthin fährt.
+
+Tauschen Sie beim Umbau nur einen Teil der Geräte, stehen danach Geräte mehrerer Hersteller auf Ihrer Fläche. Fragen Sie dann, wer welche Geräte repariert und woher die Ersatzteile kommen. Die Angaben je Hersteller stehen auf der Seite [Service und Ersatzteile in Deutschland](/service-und-ersatzteile-hersteller).
+
+<figure>
+  <img src="/img/plate-loaded-rudergeraete-fensterfront.webp" alt="Plate-Loaded-Rudergeräte von Telju vor der Fensterfront eines Fitnessstudios" width={750} height={1000} loading="lazy" decoding="async" />
+  <figcaption>Plate-Loaded-Rudergeräte an der Fensterfront eines Studios. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Fragen für jedes Angebotsgespräch
+
+Stellen Sie jedem Fitnessgeräte-Hersteller im Angebotsgespräch fünf Fragen, bevor Sie einen Vertrag unterschreiben. Sie fragen nach dem Werk, in dem Ihre Geräte entstehen, und nach Ihrem Vertragspartner samt Sitz und Vertriebsweg.
+
+Dann klären Sie, wer in Ihrer Region repariert und wie Sie Ersatzteile bekommen. Zuletzt fragen Sie, wann Lieferung und Montage abgeschlossen sind.
+
+Halten Sie vorher die Adresse Ihres Studios und den Termin bereit, an dem die Geräte stehen müssen. Mit der Adresse kann der Hersteller sagen, welcher Techniker oder Servicepartner für Ihre Region zuständig ist.
+
+Diese fünf Fragen können Sie wörtlich in Ihre Anfrage übernehmen.
+
+1. In welchem Werk baut der Hersteller meine Geräte? Die Antwort zeigt, ob die Herkunft zu Ihrem Wunsch passt.
+2. Mit welcher Gesellschaft schließe ich den Vertrag, und wo hat sie ihren Sitz? An diese Gesellschaft wenden Sie sich, wenn nach der Übergabe etwas fehlt.
+3. Wer repariert in meiner Region, und wie schnell kommt der Techniker? Ein Hersteller kann in einem Land eigene Techniker haben und im Nachbarland mit einem Partner arbeiten.
+4. Woher kommen die Ersatzteile, und wie lange dauert die Lieferung? Ein Gerät mit defektem Teil bleibt gesperrt, bis das Ersatzteil da ist.
+5. Welchen Termin für Lieferung und Montage bestätigen Sie mir schriftlich ab Auftragsbestätigung? 10 von 11 Herstellern veröffentlichen keine Lieferzeit, also brauchen Sie die Zusage im Vertrag.
+
+Legen Sie die Antworten aller Hersteller nebeneinander, bevor Sie über den Preis sprechen. Stellen Sie die Fragen auch für ein kleines PT-Studio, denn dort fällt ein gesperrtes Gerät stärker ins Gewicht.
+
+<figure>
+  <img src="/img/logo-stickerei-lederpolster.webp" alt="Gesticktes Studio-Logo auf braunem Lederpolster, gefertigt von Telju" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Gesticktes Studio-Logo auf einem Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Häufige Fragen zu Fitnessgeräte-Herstellern in Deutschland
+
+<div className="post__faq">
+  {faqs.map((f) => (
+    <section key={f.question}>
+      <h3>{f.question}</h3>
+      <p>{f.answer}</p>
+    </section>
+  ))}
+</div>
+
+## Angebot für Ihr Studio anfragen
+
+Senden Sie Telju Fitness den Grundriss Ihres Studios und den Eröffnungstermin. Das deutschsprachige Team antwortet innerhalb von 24 Stunden.
+
+<a className="post__cta" href="/kontakt">Angebot für Ihr Studio anfragen</a>
+
+<p className="post__tm">Alle genannten Marken sind Marken ihrer jeweiligen Inhaber. Telju Fitness nennt sie nur, um Hersteller sachlich zu vergleichen.</p>

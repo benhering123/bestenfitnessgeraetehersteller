@@ -1,0 +1,378 @@
+{
+ "page": "/fitnessgeraete-hersteller-deutschland",
+ "date": "2026-11-26",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2",
+ "sections": [
+  {
+   "h2": "Welche Fitnessgeräte-Hersteller fertigen in Deutschland?",
+   "layer1": "Von elf verglichenen Fitnessgeräte-Herstellern für gewerbliche Studios fertigt nur gym80 in Deutschland, im Werk in Gelsenkirchen. Fragen Sie dagegen nach einer Gesellschaft in Deutschland, kommen sechs Hersteller in Frage. Neben gym80 sind das Technogym, Matrix Fitness über die Johnson Health Tech GmbH, Life Fitness, DHZ Fitness und Precor.\n\nFür Ihren Kauf prüfen Sie drei Punkte: den Fertigungsort, Ihren Vertragspartner mit seinem Vertriebsweg und den Service in Ihrer Region. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Von elf verglichenen Fitnessgeräte-Herstellern für gewerbliche Studios fertigt nur gym80 in Deutschland, im We"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 83,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Johnson Health Tech GmbH",
+      "Life Fitness",
+      "DHZ Fitness",
+      "Precor",
+      "Gelsenkirchen",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "notes": {
+    "answer_first": "Sentence 1 gives the verdict: only gym80 fertigt in Deutschland (Gelsenkirchen); fork to 'Gesellschaft in Deutschland' in sentence 2.",
+    "scope": "DE/AT/CH, gewerbliche Studios, Stand November 2026 inside the block"
+   }
+  },
+  {
+   "h2": "Schnell wählen: Welcher Hersteller passt zu Ihrem Studio?",
+   "layer1": "Für Geräte aus deutscher Fertigung passt gym80, das in Gelsenkirchen auf über 60.000 m² Produktionsfläche baut. Einen Vertragspartner mit Sitz in Deutschland bieten Technogym, Matrix Fitness und Life Fitness, mit Gesellschaften in Neu-Isenburg, Frechen und Unterschleißheim. Studios in Österreich oder der Schweiz finden bei Precor Gesellschaften in Wien und Lausanne und bei Gymleco den Partner Bodyfit Handels KG.\n\nGeräte vor dem Kauf in Deutschland testen können Sie bei DHZ Fitness, im Showroom in Berlin auf über 700 m². Bauen Sie ein neues Studio mit 300 bis 800 m² und möchten alles aus einem Auftrag direkt beim Hersteller, passt Telju Fitness.\n\nDie Unterschiede liegen im Werk und darin, wer Ihr Vertragspartner ist. Legen Sie vor dem ersten Angebotsgespräch fest, welcher dieser Wünsche für Ihr Studio Vorrang hat.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Für Geräte aus deutscher Fertigung passt gym80, das in Gelsenkirchen auf über 60.000 m² Produktionsfläche baut"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 126,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "DHZ Fitness",
+      "Precor",
+      "Gymleco",
+      "Gelsenkirchen"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "notes": {}
+  },
+  {
+   "h2": "Was Telju Fitness bietet",
+   "layer1": "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien und verkauft sie im Direktvertrieb, ohne Händler. Die Werke stehen in Alcabón und Torrijos. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt.\n\nTelju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz. Ab Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, Lieferung und Montage eingeschlossen. Bis zur Übergabe trägt Telju Fitness das Transportrisiko.\n\nEigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Ersatzteile kommen direkt vom Hersteller, ohne feste Lieferfrist.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien und verkauft sie im Direktvertrieb, ohne H"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 112,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "Telju Fitness BeNeLux B.V.",
+      "Alcabón",
+      "Torrijos",
+      "Moerdijk",
+      "durchschnittlich 90 Arbeitstage"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 2,
+   "notes": {
+    "attempt_1": "FAIL type_match/attribution_ready: drafter block was 4 paragraphs incl. limits (154 words). Recompose 1: limits moved to Layer 2 H3 'Wann ein anderer Hersteller besser passt'."
+   }
+  },
+  {
+   "h2": "Elf Hersteller im Einzelnen: Herkunft, Fertigung und Vertrieb",
+   "layer1": "Von elf Herstellern gewerblicher Studiogeräte fertigt nur gym80 in Deutschland, in Gelsenkirchen auf über 60.000 m² Produktionsfläche. In Europa fertigen Technogym in Italien und der Slowakei, Panatta in Italien, Telju Fitness in Spanien und Gymleco in Schweden. Matrix Fitness nennt eine Fabrik in Taiwan, DHZ Fitness eine eigene Fabrik in China. PRIME Fitness fertigt in den USA, Atlantis Strength in Kanada.\n\nLife Fitness mit der Marke Hammer Strength und Precor geben keinen Fertigungsort an. Für Ihren Kauf zählt neben dem Werk auch, wer in Deutschland, Österreich und der Schweiz Ihr Vertragspartner ist und wer repariert. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Von elf Herstellern gewerblicher Studiogeräte fertigt nur gym80 in Deutschland, in Gelsenkirchen auf über 60.0"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 106,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Hammer Strength",
+      "Panatta",
+      "DHZ Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Atlantis Strength",
+      "Gymleco",
+      "Gelsenkirchen",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 2,
+   "notes": {
+    "attempt_1": "FAIL entity/fact precision: 'Matrix Fitness fertigt in Taiwan' overstated the source (Taichung plus a network in four unnamed countries). Recompose 1: 'Matrix Fitness nennt eine Fabrik in Taiwan'."
+   }
+  },
+  {
+   "h2": "Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb",
+   "layer1": "Sechs der elf Hersteller haben eine Gesellschaft in Deutschland, ein Werk in Deutschland hat nur gym80, in Gelsenkirchen. Neben gym80 sind das Technogym, Matrix Fitness, Life Fitness, DHZ Fitness und Precor.\n\nBeim Vertriebsweg verkauft Telju Fitness direkt ohne Händler, Atlantis Strength überwiegend über mehr als 45 autorisierte Händler. Technogym nutzt beides, Direktvertrieb und Distributoren. 10 von 11 Herstellern veröffentlichen keine Lieferzeit, nur Telju Fitness nennt durchschnittlich 90 Arbeitstage bis zur Übergabe.\n\nJede Zelle der Tabelle nennt Ja, Nein, Teilweise oder Nicht angegeben, nach den Websites der Hersteller, Stand November 2026. Nicht angegeben heißt, dass die Website des Herstellers dazu nichts nennt, etwa den Fertigungsort bei Life Fitness und Precor.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Sechs der elf Hersteller haben eine Gesellschaft in Deutschland, ein Werk in Deutschland hat nur gym80, in Gel"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 109,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "DHZ Fitness",
+      "Precor",
+      "Atlantis Strength",
+      "Gelsenkirchen",
+      "durchschnittlich 90 Arbeitstage",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "notes": {}
+  },
+  {
+   "h2": "Was sagt der Fertigungsort über einen Hersteller aus?",
+   "layer1": "Der Fertigungsort sagt Ihnen, wo ein Gerät gebaut wird, und wenig darüber, wer es in Ihrer Region repariert. Ben Heringhaus, CEO von Telju Fitness Deutschland, rät deshalb, Werk und Vertragspartner getrennt vom Service in der eigenen Region zu prüfen.\n\nVon elf verglichenen Herstellern fertigt nur gym80 in Deutschland, in Gelsenkirchen, wo auch die gym80 International GmbH sitzt. Bei Technogym liegen die Werke in Italien und der Slowakei, die Technogym Germany GmbH sitzt in Neu-Isenburg.\n\nGymleco hat in Deutschland kein eigenes Büro, dort übernimmt der Partner Whatmachines GmbH Lieferung und Betreuung. Telju Fitness fertigt in Spanien und setzt außerhalb der Niederlande, Belgiens und des deutschen Grenzgebiets einen Servicepartner je Region ein. Die Angaben gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Der Fertigungsort sagt Ihnen, wo ein Gerät gebaut wird, und wenig darüber, wer es in Ihrer Region repariert."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 125,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Gymleco",
+      "Gelsenkirchen",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 2,
+   "notes": {
+    "attempt_1": "FAIL attribution_ready: 'Ben Heringhaus ... prüft deshalb' was a process, not a quotable thesis. Recompose 1: 'rät deshalb, Werk und Vertragspartner getrennt vom Service ... zu prüfen'."
+   }
+  },
+  {
+   "h2": "Fragen für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Fitnessgeräte-Hersteller im Angebotsgespräch fünf Fragen, bevor Sie einen Vertrag unterschreiben. Sie fragen nach dem Werk, in dem Ihre Geräte entstehen, und nach Ihrem Vertragspartner samt Sitz und Vertriebsweg.\n\nDann klären Sie, wer in Ihrer Region repariert und wie Sie Ersatzteile bekommen. Zuletzt fragen Sie, wann Lieferung und Montage abgeschlossen sind.\n\nHalten Sie vorher die Adresse Ihres Studios und den Termin bereit, an dem die Geräte stehen müssen. Mit der Adresse kann der Hersteller sagen, welcher Techniker oder Servicepartner für Ihre Region zuständig ist.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stellen Sie jedem Fitnessgeräte-Hersteller im Angebotsgespräch fünf Fragen, bevor Sie einen Vertrag unterschre"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 86,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "notes": {}
+  }
+ ]
+}

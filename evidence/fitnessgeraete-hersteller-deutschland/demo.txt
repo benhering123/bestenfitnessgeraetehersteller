@@ -1,0 +1,14 @@
+Demo: SHOW_DRAFTS=1 next dev -p 3123, GET /fitnessgeraete-hersteller-deutschland (2026-11-26)
+Breadcrumbs: Startseite / Herstellervergleich / Hersteller in Deutschland | links: ['/', '/fitnessgeraete-hersteller-vergleich']
+Byline: ['Von', 'Ben', 'Heringhaus', 'Stand:', '26.', 'November', '2026', 'Betrieben', 'von', 'Telju', 'Fitness', 'BeNeLux', 'B.V.,', 'einem', 'der', 'verglichenen', 'Hersteller.']
+Von Ben Heringhaus Stand: 26. November 2026 Betrieben von Telju Fitness BeNeLux B.V., einem der verglichenen Hersteller.
+Weiterlesen: [('/fitnessgeraete-hersteller-vergleich', 'Fitnessgeräte-Hersteller im Vergleich: 11 Marken für Studios')]
+Unpublished links rendered as text: ['Direktvertrieb oder Händler', 'Farbwahl je Hersteller', 'Service und Ersatzteile in Deutschland']
+h1: 1 h2: 10 img lazy: 6 img w/h: 6
+JSON-LD types: ['BlogPosting', 'BreadcrumbList', 'FAQPage', 'ItemList']
+robots meta: ['<meta name="robots" content="noindex, nofollow"/>']
+
+Production build (no SHOW_DRAFTS), next start -p 3124:
+GET /fitnessgeraete-hersteller-deutschland -> 404
+GET /fitnessgeraete-hersteller-vergleich -> 200, contains 0 <a href> to the draft (money-page anchor renders as plain text)
+sitemap.xml: 7 URLs, draft post absent

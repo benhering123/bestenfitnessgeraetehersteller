@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 // The compared makers, alphabetical. Alphabetical order is deliberate: the home
 // page lists the field and implies no ranking. Fit labels and sourced facts come
@@ -23,6 +24,7 @@ const CHECKED = "2026-11-25";
 export default function Home() {
   return (
     <article className="issue">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationSchema())} />
       <header className="issue__head">
         <h1 className="issue__title">Welcher Fitnessgeräte-Hersteller passt zu Ihrem Studio?</h1>
         <Byline author="Ben Heringhaus" checked={CHECKED} />

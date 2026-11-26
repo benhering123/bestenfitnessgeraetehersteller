@@ -1,0 +1,14 @@
+SKIP build: --skip-build, using the existing .next output
+PASS links: pages: 8, broken: 0, orphans: 0, max depth: 2, posts: 0
+PASS data: 11 maker files, 0 fields without source
+PASS schema: 8 JSON-LD blocks on 8 pages, types: BlogPosting, BreadcrumbList, FAQPage, ItemList, Organization, ProfilePage, WebPage
+  warn: /: no Organization node
+  warn: /kontakt: no BreadcrumbList node
+  warn: /impressum: no BreadcrumbList node
+  warn: /datenschutz: no BreadcrumbList node
+PASS similarity: 782 site paragraphs vs 40 telju.de/blog posts (46604 shingles), 8-word shingles, containment threshold 0.2, max 0.05
+  top: 0.05 /datenschutz ~ https://www.telju.de/blog/videoueberwachung-fitnessstudio: "Ein Profil über andere Websites hinweg legt Vercel daraus nicht an. Rechtsgrundlage ist Ar…"
+  top: 0.04 /ueber-uns ~ https://www.telju.de/blog/videoueberwachung-fitnessstudio: "Ich bin Ben Heringhaus, CEO von Telju Fitness Deutschland, und ich schreibe die Texte auf …"
+  top: 0.04 /datenschutz ~ https://www.telju.de/blog/videoueberwachung-fitnessstudio: "Vercel ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Vercels Vertrag zur Auftr…"
+PASS lighthouse: mobile /fitnessgeraete-hersteller-vergleich: performance 94 (median of 94/94/94), accessibility 100, SEO 100, min 90; HTML 365 KB, 51 KB gzip
+verify passed: 5 checks

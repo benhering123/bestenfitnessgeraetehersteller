@@ -5,8 +5,8 @@
 //   broken   any internal link target that does not answer 200 (redirects count as broken)
 //   orphans  built pages (prerender manifest + sitemap.xml) the crawl never reached
 //   depth    pages more than MAX_DEPTH clicks from the home page
-//   posts    every content/pages/*.mdx page except the money page needs at least
-//            MIN_POST_LINKS in-body internal links in and out. "In-body" means
+//   posts    every published post (content/posts/*.mdx without `draft = true`)
+//            needs at least MIN_POST_LINKS in-body internal links in and out. "In-body" means
 //            inside <main>, outside any <nav> (breadcrumbs, menus).
 //
 // Usage: node scripts/crawl-links.mjs http://localhost:3000
@@ -111,20 +111,22 @@ export async function builtPages(base) {
   return out;
 }
 
-/** content/pages/*.mdx as [{ file, path }], path taken from the exported slug. */
-function contentPages() {
-  const dir = join(repo, 'content', 'pages');
+/** content/<sub>/*.mdx as [{ file, path, draft }], path taken from the exported slug. */
+function mdxFiles(sub) {
+  const dir = join(repo, 'content', sub);
+  if (!existsSync(dir)) return [];
   return readdirSync(dir)
     .filter((f) => f.endsWith('.mdx'))
     .flatMap((file) => {
-      const m = readFileSync(join(dir, file), 'utf8').match(/^export const slug\s*=\s*["']([^"']+)["']/m);
-      return m ? [{ file, path: `/${m[1]}` }] : [];
+      const src = readFileSync(join(dir, file), 'utf8');
+      const m = src.match(/^export const slug\s*=\s*["']([^"']+)["']/m);
+      return m ? [{ file, path: `/${m[1]}`, draft: /^export const draft\s*=\s*true\b/m.test(src) }] : [];
     });
 }
 
-/** Posts are all content pages except the money page (the hub). */
-export const postPaths = () => contentPages().filter((p) => p.file !== MONEY_FILE).map((p) => p.path);
-export const moneyPath = () => contentPages().find((p) => p.file === MONEY_FILE)?.path;
+/** Posts are the published files in content/posts; drafts are not built and not checked. */
+export const postPaths = () => mdxFiles('posts').filter((p) => !p.draft).map((p) => p.path);
+export const moneyPath = () => mdxFiles('pages').find((p) => p.file === MONEY_FILE)?.path;
 
 /** Runs every link rule. Returns { ok, lines } with one summary line first. */
 export async function checkLinks(base, pages) {

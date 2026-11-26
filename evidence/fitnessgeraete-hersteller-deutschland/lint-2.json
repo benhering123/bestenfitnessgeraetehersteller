@@ -1,0 +1,191 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 1834,
+  "sentences": 135,
+  "paragraphs": 46,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.3, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 24 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.6, mean 13.6, longest 24",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "11 runs of three near-identical sentence lengths, budget 16",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 2 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "3 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "23 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "4 sentences open on a wh- word, 3%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.4 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "5 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "6 of 23 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "in Moerdijk.",
+      "und 26.",
+      "November 2026."
+    ],
+    "rule_of_three": [
+      "Neben gym80 sind das Technogym, Matrix Fitness über die Johnson Health Tech GmbH, Life Fit",
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Einen Vertragspartner mit Sitz in Deutschland bieten Technogym, Matrix Fitness und Life Fi",
+      "Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz.",
+      "Ab Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, Lieferu",
+      "Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen ",
+      "Teile, Anfahrt und Arbeitszeit sind in der Garantie enthalten.",
+      "In Deutschland, Österreich und der Schweiz hat Telju Fitness keinen Standort und keinen Sh",
+      "Für Ihren Kauf zählt neben dem Werk auch, wer in Deutschland, Österreich und der Schweiz I",
+      "Gymleco fertigt in Eskilstuna, Lieferung und Betreuung übernehmen Whatmachines GmbH in Deu",
+      "Für PRIME Fitness ist Staffs Fitness Ltd in Großbritannien der Händler für Deutschland, Ös",
+      "Neben gym80 sind das Technogym, Matrix Fitness, Life Fitness, DHZ Fitness und Precor.",
+      "Technogym nutzt beides, Direktvertrieb und Distributoren.",
+      "Jede Zelle der Tabelle nennt Ja, Nein, Teilweise oder Nicht angegeben, nach den Websites d",
+      "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät deshalb, Werk und Vertragspartner g",
+      "Telju Fitness fertigt in Spanien und setzt außerhalb der Niederlande, Belgiens und des deu",
+      "Die Angaben gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Zuletzt fragen Sie, wann Lieferung und Montage abgeschlossen sind.",
+      "Mit der Adresse kann der Hersteller sagen, welcher Techniker oder Servicepartner für Ihre ",
+      "Neben gym80 sind das Technogym, Matrix Fitness über die Johnson Health Tech GmbH, Life Fit",
+      "Panatta fertigt in Apiro und nennt keinen Standort in Deutschland, Österreich und der Schw",
+      "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien, in Alcabón und Torrij",
+      "Sie verkauft direkt ohne Händler und liefert und montiert in Deutschland, Österreich und d"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wer Rahmen und Polster in Ihren Farben baut, steht auf der Seite Farbw",
+      "Wer in Ihrer Region repariert, gibt PRIME Fitness nicht an.",
+      "Wer Ihr Studio repariert und wie schnell, klären Sie getrennt.",
+      "Wer repariert in meiner Region, und wie schnell kommt der Techniker?"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "bestellung",
+      "betreuung",
+      "einweisung",
+      "fertigung",
+      "gesellschaft",
+      "lieferung",
+      "vertriebsgesellschaft"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Fitnessgeräte-Hersteller in Deutschland: Herkunft, Fertigung und Vertrieb im Vergleich",
+      "Was Telju Fitness bietet",
+      "Nachweise: ISO 9001, ISO 14001 und CE",
+      "Elf Hersteller im Einzelnen: Herkunft, Fertigung und Vertrieb",
+      "Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb",
+      "Häufige Fragen zu Fitnessgeräte-Herstellern in Deutschland"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.3,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.6,
+  "sd_sentence": 4.6,
+  "longest_sentence": 24,
+  "hard_failures": 1,
+  "pass": false
+}

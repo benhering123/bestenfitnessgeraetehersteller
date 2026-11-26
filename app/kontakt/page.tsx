@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
 import { ContactForm } from "@/components/ContactForm";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Kontakt",
@@ -98,6 +99,7 @@ const css = `
 export default function KontaktPage() {
   return (
     <article className="issue">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Kontakt", path: "/kontakt" }]))} />
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Den Vergleich mit dem Betreiber besprechen</h1>

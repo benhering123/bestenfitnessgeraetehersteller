@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Byline } from "@/components/Byline";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Impressum",
@@ -43,6 +44,7 @@ const css = `
 export default function ImpressumPage() {
   return (
     <article className="issue">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Impressum", path: "/impressum" }]))} />
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Impressum</h1>

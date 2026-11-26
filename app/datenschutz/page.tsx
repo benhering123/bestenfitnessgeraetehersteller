@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
@@ -42,6 +43,7 @@ const css = `
 export default function DatenschutzPage() {
   return (
     <article className="issue">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Datenschutz", path: "/datenschutz" }]))} />
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Datenschutzerklärung</h1>

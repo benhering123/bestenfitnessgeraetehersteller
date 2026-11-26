@@ -1,5 +1,7 @@
-// Flat routes for content/pages/*.mdx. Each MDX file exports its own `slug`,
-// so the file name does not have to equal the URL. Unknown slugs 404.
+// Flat routes for content/pages/*.mdx and content/posts/*.mdx. Each MDX file
+// exports its own `slug`, so the file name does not have to equal the URL.
+// Posts with `draft = true` are not generated (their URL 404s) unless
+// SHOW_DRAFTS=1. Unknown slugs 404.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -8,8 +10,10 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MakerCard, MAKER_CARD_CSS } from "@/components/MakerCard";
+import { PostLayout } from "@/components/PostLayout";
 import { MakerTable, MAKER_TABLE_CSS } from "@/components/MakerTable";
 import { latestChecked, loadMakers } from "@/lib/makers";
+import { publishedPosts, type PostMeta } from "@/lib/posts";
 import { breadcrumbSchema, contentPageSchema, jsonLd } from "@/lib/schema";
 
 // content/pages/money.mdx is the hub (the comparison page); it is marked up as
@@ -46,14 +50,44 @@ async function findPage(slug: string): Promise<PageModule | undefined> {
   return (await loadPages()).find((p) => p.slug === slug);
 }
 
+type PostModule = { meta: PostMeta; default: (props: Record<string, unknown>) => ReactNode };
+
+async function findPost(slug: string): Promise<PostModule | undefined> {
+  const meta = publishedPosts().find((p) => p.slug === slug);
+  if (!meta) return undefined;
+  const mod = (await import(`@/content/posts/${meta.file.replace(/\.mdx$/, "")}.mdx`)) as unknown as {
+    default: PostModule["default"];
+  };
+  return { meta, default: mod.default };
+}
+
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return (await loadPages()).map((p) => ({ slug: p.slug }));
+  return [...(await loadPages()).map((p) => ({ slug: p.slug })), ...publishedPosts().map((p) => ({ slug: p.slug }))];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const page = await findPage((await params).slug);
+  const { slug } = await params;
+  const post = await findPost(slug);
+  if (post) {
+    const { meta } = post;
+    return {
+      title: { absolute: meta.title },
+      ...(meta.description ? { description: meta.description } : {}),
+      alternates: { canonical: `/${meta.slug}` },
+      openGraph: {
+        type: "article",
+        title: meta.title,
+        ...(meta.description ? { description: meta.description } : {}),
+        ...(meta.datePublished ? { publishedTime: meta.datePublished } : {}),
+        ...(meta.dateModified ? { modifiedTime: meta.dateModified } : {}),
+        authors: ["Ben Heringhaus"],
+      },
+      ...(meta.draft ? { robots: { index: false, follow: false } } : {}),
+    };
+  }
+  const page = await findPage(slug);
   if (!page) return {};
   return {
     title: { absolute: page.title },
@@ -72,7 +106,17 @@ const CSS = `
 `;
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
-  const page = await findPage((await params).slug);
+  const { slug } = await params;
+  const post = await findPost(slug);
+  if (post) {
+    const { default: Body } = post;
+    return (
+      <PostLayout meta={post.meta}>
+        <Body />
+      </PostLayout>
+    );
+  }
+  const page = await findPage(slug);
   if (!page) notFound();
   const { default: Content } = page;
   const crumb = page.crumb ?? page.title;
