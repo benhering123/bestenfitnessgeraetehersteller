@@ -1,0 +1,40 @@
+
+  DE  |  landing  |  1788 words, 149 sentences, 44 paragraphs
+  Wiener Sachtextformel: 8.2
+  sentences: mean 12.0, spread 4.7, longest 22
+
+  pass  reading level           Wiener Sachtextformel 8.2, cap 9, rewrite above 11
+  pass  sentence length         longest 22 words, cap 22, 0 over
+  pass  length variety          standard deviation 4.7, mean 12.0, longest 22
+  pass  no metronome            8 runs of three near-identical sentence lengths, budget 18
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     3 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         7 fragments, budget 4
+  FAIL  no rule of three        25 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             2 sentences open on a wh- word, 1%
+  pass  nominalisation          1.5 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  10 of 35 headings use title case
+
+    landing sentence: November 2026 geprüft.
+    landing sentence: November 2026.
+    landing sentence: November 2026 geprüft.
+    rule of three: Die Seite richtet sich an gewerbliche Studiobetreiber in Deutschland, Österreich und der S
+    rule of three: Das Angebot hat acht Teile: die Kraftgerätelinien SHOCK, Heavy Lifters Line und PEAK, Card
+    rule of three: Telju Fitness liefert Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster.
+    rule of three: Den Rahmen gibt es in 40 RAL-Farben, Polsterfarbe und Nähte wählen Sie frei.
+    rule of three: Auf Wunsch baut Telju Fitness das ganze Studio: Flächenplanung, Boden, Spiegel, Licht, Umk
+    rule of three: Telju Fitness unterscheidet sich in fünf Punkten, die sich in Zahlen fassen lassen: Herkun
+    rule of three: Rahmen, Bänke, Racks und Gewichtsblöcke entstehen in den Werken in Alcabón und Torrijos.
+    rule of three: Farbe, Polster, Nähte und Logo kosten bei Telju Fitness nichts extra, auch bei einem einze
+    rule of three: In den Niederlanden, in Belgien und im deutschen Grenzgebiet zu den Niederlanden repariert
+    rule of three: Das kann das erste eigene Studio sein, ein zweiter Standort, ein Umbau oder ein Personal-T
+
+  FAIL, 3 hard failures
+

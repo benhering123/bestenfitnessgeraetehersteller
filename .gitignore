@@ -21,3 +21,5 @@ PRODUCT.md
 assets/pool/
 scripts/keyword-*.mjs
 scripts/extract-excalidraw.mjs
+scripts/check-link-map.mjs
+AGENTS.md

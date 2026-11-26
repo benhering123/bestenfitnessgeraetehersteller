@@ -24,7 +24,7 @@ export default function Home() {
     <article className="issue">
       <header className="issue__head">
         <h1 className="issue__title">Welcher Fitnessgeräte-Hersteller passt zu Ihrem Studio?</h1>
-        <Byline checked={CHECKED} />
+        <Byline author="Ben Heringhaus" checked={CHECKED} />
       </header>
 
       <div className="issue__lede">

@@ -27,7 +27,11 @@ export function Byline({ author, checked }: BylineProps) {
       <span className="byline__item">
         Von{" "}
         {author ? (
-          <span className="byline__author">{author}</span>
+          author === "Ben Heringhaus" ? (
+            <a className="byline__author" href="/autor/ben-heringhaus">{author}</a>
+          ) : (
+            <span className="byline__author">{author}</span>
+          )
         ) : (
           <span className="byline__placeholder">[Autorenname folgt]</span>
         )}

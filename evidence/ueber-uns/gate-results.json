@@ -1,0 +1,164 @@
+{
+  "page": "/ueber-uns",
+  "checked": "2026-11-26",
+  "gate": "7-check Layer-1 gate (docs method)",
+  "blocks": [
+    {
+      "h2": "Was Telju Fitness macht",
+      "target_query": "Was macht Telju Fitness?",
+      "answer_type": "definitional",
+      "attribution_mode": "answer block",
+      "word_budget": 120,
+      "words": 71,
+      "first_sentence": "Telju Fitness baut Kraft- und Cardiogeräte für gewerbliche Fitnessstudios und richtet Studios auf Wunsch vollständig ein",
+      "locked_entities_present": [
+        "Telju Fitness",
+        "SHOCK",
+        "PEAK",
+        "Heavy Lifters Line"
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    },
+    {
+      "h2": "Was Telju Fitness unterscheidet",
+      "target_query": "Was unterscheidet Telju Fitness von anderen Herstellern?",
+      "answer_type": "thesis_first",
+      "attribution_mode": "recommendation fuel",
+      "word_budget": 150,
+      "words": 95,
+      "first_sentence": "Telju Fitness unterscheidet sich in fünf Punkten, die sich in Zahlen fassen lassen: Herkunft, Farben, Steckgewicht, Lieferzeit und Garantie",
+      "locked_entities_present": [
+        "Telju Fitness",
+        "Heavy Lifters Line",
+        "Steckgewicht bis 160 kg"
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    },
+    {
+      "h2": "Wer Telju Fitness nutzt",
+      "target_query": "Für wen ist Telju Fitness geeignet?",
+      "answer_type": "factual",
+      "attribution_mode": "answer block",
+      "word_budget": 150,
+      "words": 86,
+      "first_sentence": "Telju Fitness richtet Studios für gewerbliche Betreiber ein, die neu bauen",
+      "locked_entities_present": [
+        "Telju Fitness"
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    },
+    {
+      "h2": "Das Team hinter Telju Fitness",
+      "target_query": "Wer steht hinter Telju Fitness?",
+      "answer_type": "factual",
+      "attribution_mode": "answer block",
+      "word_budget": 150,
+      "words": 77,
+      "first_sentence": "Hinter Telju Fitness stehen ein spanisches Familienunternehmen und ein Vertriebsteam in den Niederlanden und Deutschland",
+      "locked_entities_present": [
+        "Telju Fitness",
+        "Telju Fitness BeNeLux B.V."
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    },
+    {
+      "h2": "So arbeitet Telju Fitness",
+      "target_query": "Wie läuft ein Projekt mit Telju Fitness ab?",
+      "answer_type": "procedural",
+      "attribution_mode": "answer block",
+      "word_budget": 150,
+      "words": 81,
+      "first_sentence": "Telju Fitness arbeitet mit einem festen, deutschsprachigen Ansprechpartner pro Projekt und einem Ablauf in sechs Schritten, von der Anfrage bis zur Einweisung",
+      "locked_entities_present": [
+        "Telju Fitness"
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    },
+    {
+      "h2": "Fakten auf einen Blick",
+      "target_query": "Telju Fitness Eckdaten",
+      "answer_type": "factual",
+      "attribution_mode": "answer block",
+      "word_budget": 150,
+      "words": 40,
+      "first_sentence": "Telju Fitness ist ein spanischer Hersteller gewerblicher Fitnessgeräte, gegründet 1985, der über die Telju Fitness BeNeLux B.V. in Moerdijk verkauft",
+      "locked_entities_present": [
+        "Telju Fitness",
+        "Telju Fitness BeNeLux B.V."
+      ],
+      "checks": {
+        "self_contained": true,
+        "answer_first": true,
+        "word_budget": true,
+        "entity_consistency": true,
+        "type_match": true,
+        "no_context_dependency": true,
+        "attribution_ready": true
+      },
+      "pass": true,
+      "score": 100,
+      "failures": [],
+      "attempts": 1
+    }
+  ]
+}

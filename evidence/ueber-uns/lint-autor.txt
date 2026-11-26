@@ -1,0 +1,29 @@
+
+  DE  |  landing  |  222 words, 17 sentences, 4 paragraphs
+  Wiener Sachtextformel: 7.6
+  sentences: mean 13.1, spread 2.6, longest 20
+
+  pass  reading level           Wiener Sachtextformel 7.6, cap 9, rewrite above 11
+  pass  sentence length         longest 20 words, cap 22, 0 over
+  pass  length variety          standard deviation 2.6, mean 13.1, longest 20
+  note  no metronome            3 runs of three near-identical sentence lengths, budget 2
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         0 fragments, budget 1
+  FAIL  no rule of three        2 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             1 sentences open on a wh- word, 6%
+  pass  nominalisation          0.5 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  1 of 3 headings use title case
+
+    rule of three: Er verantwortet Vertrieb und Markteinführung in Deutschland, Österreich und der Schweiz un
+    rule of three: Ausgebildet wurde er bei NL Actief, J3 University, Hypertrophy Coach University und FH91.
+
+  FAIL, 1 hard failures
+

@@ -86,6 +86,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     <Link href={item.href}>{item.label}</Link>
                   </li>
                 ))}
+                <li>
+                  <Link href="/autor/ben-heringhaus">Autor: Ben Heringhaus</Link>
+                </li>
               </ul>
             </nav>
           </div>

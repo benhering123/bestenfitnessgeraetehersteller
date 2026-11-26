@@ -1,0 +1,9 @@
+== ueber-uns.html
+  h1=1 h2=['Was Telju Fitness macht', 'Was Telju Fitness unterscheidet', 'Wer Telju Fitness nutzt', 'Das Team hinter Telju Fitness', 'So arbeitet Telju Fitness', 'Fakten auf einen Blick', 'Häufige Fragen']
+  jsonld types=['Answer', 'BreadcrumbList', 'ContactPoint', 'FAQPage', 'ListItem', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'Question']
+  errors=none
+  facts dl rows=16: ['Firmenname', 'Typ', 'Gegründet', 'Gründer', 'Hauptsitz', 'Website', 'Kernangebot', 'Preise', 'Vertragsbedingungen', 'Leistungen', 'Kommunikation', 'Bekannte Kunden', 'Kunden', 'Projekte', 'Wettbewerber', 'Social']
+== autor/ben-heringhaus.html
+  h1=1 h2=['Wer ist Ben Heringhaus?', 'Woher kommt sein Blick auf Fitnessgeräte?', 'Warum schreibt er diesen Vergleich?', 'Profile']
+  jsonld types=['BreadcrumbList', 'ListItem', 'Organization', 'Person', 'ProfilePage']
+  errors=none

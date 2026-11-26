@@ -1,0 +1,210 @@
+{
+  "language": "de",
+  "profile": "landing",
+  "words": 1788,
+  "sentences": 149,
+  "paragraphs": 44,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.2, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 22 words, cap 22, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.7, mean 12.0, longest 22",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "8 runs of three near-identical sentence lengths, budget 18",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": false,
+      "detail": "3 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": false,
+      "detail": "7 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "25 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "2 sentences open on a wh- word, 1%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.5 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "10 of 35 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [
+      "November 2026 geprüft.",
+      "November 2026.",
+      "November 2026 geprüft."
+    ],
+    "fragments": [
+      "November 2026 geprüft.",
+      "November 2026.",
+      "LinkedIn",
+      "Website · Instagram · LinkedIn",
+      "Mein Autorenprofil · LinkedIn",
+      "in Moerdijk verkauft.",
+      "November 2026 geprüft."
+    ],
+    "rule_of_three": [
+      "Die Seite richtet sich an gewerbliche Studiobetreiber in Deutschland, Österreich und der S",
+      "Das Angebot hat acht Teile: die Kraftgerätelinien SHOCK, Heavy Lifters Line und PEAK, Card",
+      "Telju Fitness liefert Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster.",
+      "Den Rahmen gibt es in 40 RAL-Farben, Polsterfarbe und Nähte wählen Sie frei.",
+      "Auf Wunsch baut Telju Fitness das ganze Studio: Flächenplanung, Boden, Spiegel, Licht, Umk",
+      "Telju Fitness unterscheidet sich in fünf Punkten, die sich in Zahlen fassen lassen: Herkun",
+      "Rahmen, Bänke, Racks und Gewichtsblöcke entstehen in den Werken in Alcabón und Torrijos.",
+      "Farbe, Polster, Nähte und Logo kosten bei Telju Fitness nichts extra, auch bei einem einze",
+      "In den Niederlanden, in Belgien und im deutschen Grenzgebiet zu den Niederlanden repariert",
+      "Das kann das erste eigene Studio sein, ein zweiter Standort, ein Umbau oder ein Personal-T",
+      "Über 30 davon entstanden in den zwei Jahren bis November 2026 in den Niederlanden, Belgien",
+      "Home-Gyms, gebrauchte Geräte, Studioübernahmen und EMS-Studios gehören nicht zum Angebot.",
+      "Zu den Kunden, die genannt werden dürfen, gehören Fort Fitness, Urban Power, ZF Fitness, B",
+      "Ebenso dabei sind UP Gym, HolyFit in Arnhem, Stone Company Gym, Pillars of Strength in Dor",
+      "Telju Fitness hat das Studio neu eingerichtet, mit Geräten, Boden, Licht und Logo.",
+      "Telju Fitness ist aktiv in Deutschland, Algerien, Österreich, Belgien, Chile, Korea, Spani",
+      "Sie verkauft an Kunden in den Niederlanden, Belgien, Luxemburg und im deutschsprachigen Ra",
+      "Damian Stal hat selbst zwei profitable Fitnessstudios aufgebaut und die meisten Studios in",
+      "Seit Juni 2025 verantworte ich Vertrieb und Markteinführung in Deutschland, Österreich und",
+      "Für die Planung arbeiten drei Leute bei Telju Fitness: ein Gerätedesigner, ein 3D- und Gra",
+      "Vor der Bestellung empfiehlt Telju Fitness, die Genehmigung oder Nutzungsänderung für die ",
+      "Die Zeit umfasst Fertigung, Lieferung und Montage.",
+      "Ja, Telju Fitness liefert in Deutschland, Österreich und der Schweiz und montiert die Gerä",
+      "Nein, Telju Fitness verkauft neue Geräte nur an gewerbliche Kunden wie Fitnessstudios, Per",
+      "Home-Gyms, gebrauchte Geräte und die Übernahme bestehender Studios gehören nicht zum Angeb"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wer einen Hersteller für sein Studio sucht, soll wissen, wer ihm den V",
+      "Wie die anderen zehn Hersteller diese Punkte handhaben, zeigt der Hers"
+    ],
+    "nominalisations": [
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "entscheidung",
+      "fertigung",
+      "flächenplanung",
+      "genehmigung",
+      "individualisierung",
+      "lieferung",
+      "markteinführung",
+      "nachbarschaft",
+      "nutzungsänderung",
+      "planung",
+      "positionierung",
+      "prägung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness macht",
+      "Heavy Lifters Line",
+      "Was Telju Fitness unterscheidet",
+      "Wer Telju Fitness nutzt",
+      "Das Team hinter Telju Fitness",
+      "Juan José López Nombela, Gründer von Telju",
+      "Damian Stal, CEO und Mitgründer der Telju Fitness BeNeLux B.V.",
+      "Jan Willem van der Klis (Jay Whey), CMO und Mitgründer",
+      "Ben Heringhaus, CEO von Telju Fitness Deutschland",
+      "So arbeitet Telju Fitness"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.2,
+    "direction": "lower"
+  },
+  "mean_sentence": 12.0,
+  "sd_sentence": 4.7,
+  "longest_sentence": 22,
+  "hard_failures": 3,
+  "pass": false
+}
