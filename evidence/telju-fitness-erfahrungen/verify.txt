@@ -1,0 +1,18 @@
+verify /telju-fitness-erfahrungen, 2026-11-27 (SHOW_DRAFTS=1 npm run build + next start -p 3461)
+
+H1: "Telju Fitness Erfahrungen: Referenzstudios und Projektablauf" (primary keyword first) - PASS, one H1
+Title 53 chars, meta description 151 chars - PASS
+Disclosure near top: byline "Betrieben von Telju Fitness BeNeLux B.V., einem der verglichenen Hersteller." + body data line directly under the byline ("Diese Website betreibt die Telju Fitness BeNeLux B.V. ... keine unabhängige Bewertung") + footer - PASS
+Pillars disclosure (orchestrator wording, other sites) once in body; FAQ repeats the fact - PASS
+No reviews, ratings, stars, quotes, AggregateRating or Review schema - PASS (grep on rendered HTML)
+Internal in-body links (link-map anchors verbatim): /fitnessgeraete-hersteller-vergleich "Marken für gewerbliche Fitnessgeräte im Vergleich"; /telju-fitness-hersteller "Telju Fitness als Gerätehersteller"; /service-und-ersatzteile-hersteller "worauf Sie beim Service achten sollten". Plus /kontakt x2. 5 in-body, all render as links with SHOW_DRAFTS.
+related = ["/telju-fitness-hersteller", "/service-und-ersatzteile-hersteller"] (link-map)
+Outbound: Wikipedia Dordrecht, Arnheim, UWG (new tab, noopener); telju.de sources list 4 followed links; no competitor links.
+Images: 6 (/img, manifest alt, width/height, lazy) for ~2000 words = 1 per ~330 words.
+Tables: 1 JSX FactTable (no remark-gfm)
+Schema: BlogPosting, BreadcrumbList, FAQPage (5 Q), HowTo (6 steps); check-schema PASS
+Word count: 1822 lint words incl. FAQ (2025 raw incl. list items)
+Gate: 7/7 Layer 1 blocks pass, attempt 1-2 (word budget adjusted once on HolyFit, Referenzen, first H2)
+Lint: 1 hard fail (rule of three, 20 factual lists, Orwell rule 6, same status as sibling posts); Wiener Sachtextformel 8.1, longest sentence 22
+AEO: 66/100
+npm run build: PASS; SHOW_DRAFTS=1 npm run build: PASS (page prerendered)

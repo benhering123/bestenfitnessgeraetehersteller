@@ -1,0 +1,309 @@
+{
+ "page": "/telju-fitness-erfahrungen",
+ "date": "2026-11-27",
+ "method": "two-layer method, 7 checks per Layer 1; word budget, entities, context words, answer-first scripted; type_match judged against outline.md",
+ "sections": [
+  {
+   "h2": "Welche Erfahrungen gibt es mit Telju Fitness?",
+   "layer1": "Erfahrungen mit Telju Fitness zeigt diese Seite an Projekten, die Telju Fitness selbst nennt, mit Lieferumfang und Dauer. Kundenbewertungen und Sterne zeigt die Seite keine, weil ihr Betreiber zu Telju Fitness gehört.\n\nTelju Fitness baut seit 1985 Studiogeräte in zwei eigenen Werken in Spanien. Telju Fitness verkauft direkt über die Telju Fitness BeNeLux B.V. in Moerdijk in den Niederlanden, nur an Unternehmen.\n\nTelju Fitness gibt an, über 500 Studios in Europa ausgestattet zu haben. In den zwei Jahren bis November 2026 kamen nach Angaben von Telju Fitness über 30 Studios in den Niederlanden, Belgien und Luxemburg dazu. Die Seite gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "words": 112,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "112 words, budget <=120"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Erfahrungen mit Telju Fitness zeigt diese Seite an Projekten, die Telju Fitness selbst nennt, mit Lieferumfang"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 85,
+     "note": "context words: ['diese']"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 93,
+   "attempt": 1
+  },
+  {
+   "h2": "Wie lief das Projekt Pillars of Strength in Dordrecht?",
+   "layer1": "Für Pillars of Strength in Dordrecht produzierte Telju Fitness die Geräte in 83 Tagen und baute sie in 3 Tagen auf. Das Studio in den Niederlanden ist ein Komplettausbau auf 220 m², alle Zahlen nach Angaben von Telju Fitness.\n\nDie Geräte kosteten 115.000 €, der Umbau 35.000 €, zusammen 150.000 €. Telju Fitness baute auch den ganzen Innenraum. Die Geräte haben ein dunkelgraues Gestell, braunes Leder und weiße Nähte, ohne Aufpreis.\n\nDas Studio nimmt höchstens 200 Mitglieder auf und war nach einem Jahr voll. Seitdem trainieren dort nach Angaben des Betreibers 190 bis 200 Mitglieder, bei einem Monatsbeitrag von 60 bis 90 €.\n\nPillars of Strength ist zugleich ein Showroom von Telju Fitness. Offenlegung: Pillars of Strength wird von Mitinhabern der Telju Fitness BeNeLux B.V. betrieben. Das Studio ist deshalb keine unabhängige Referenz.",
+   "words": 133,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "133 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Für Pillars of Strength in Dordrecht produzierte Telju Fitness die Geräte in 83 Tagen und baute sie in 3 Tagen"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "note": "context words: []"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 94,
+   "attempt": 1
+  },
+  {
+   "h2": "Was hat Telju Fitness bei HolyFit in Arnheim eingerichtet?",
+   "layer1": "Telju Fitness hat das ganze Studio HolyFit in Arnheim in den Niederlanden eingerichtet, nach Angaben von Telju Fitness. HolyFit eröffnete 2024 als Neubau im ersten Stock einer umgebauten Kirche. Alle Geräte dort sind neu, Telju Fitness hat keinen alten Bestand ergänzt.\n\nAuf der Fläche stehen diese Geräte:\n\n- eine Kurzhantelablage\n- 3 verstellbare Bänke\n- ein Squat Rack\n- eine Dip- und Klimmzugstation\n- 8 Steckgewicht-Stationen: 2 × Kabelrudern, 2 × Latzug, 2 Kabelzüge als Crossover, 2 einzelne Kabelzüge\n- eine Kombination aus Beinstrecker und Beinbeuger\n- die horizontale Beinpresse mit 200 kg\n\nTelju Fitness lieferte auch Boden und Licht und brachte das Logo an. Die Beinpresse ist das einzige Gerät mit 200 kg Steckgewicht, die übrigen Geräte der Heavy Lifters Line reichen bis 160 kg. Einen Preis nennt Telju Fitness für HolyFit nicht, Stand November 2026.",
+   "words": 137,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "137 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Telju Fitness hat das ganze Studio HolyFit in Arnheim in den Niederlanden eingerichtet, nach Angaben von Telju"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 85,
+     "note": "context words: ['diese']"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 93,
+   "attempt": 1
+  },
+  {
+   "h2": "Welche weiteren Studios nennt Telju Fitness als Referenz?",
+   "layer1": "Telju Fitness nennt neben Pillars of Strength in Dordrecht und HolyFit weitere Studios als belieferte Referenzen, Stand November 2026. In den Niederlanden sind das Pillars of Strength Veenendaal, Sportcentrum Raalte, Nico de Jager Fitness, ZQ Fitness und Dopey Cash.\n\nIn Spanien nennt Telju Fitness Urban Power in Jaén, D3Funcional in Torrijos, Primal Zone Center und das Gimnasio Municipal de Navalcán. Auf Malta sind es Fort Fitness in Sliema und Steel Extreme Fitness in Mosta. Die Namen stammen aus Referenzlisten von Telju Fitness.\n\nNach Angaben von Telju Fitness gehen Lieferungen nach Deutschland, Österreich, in die Niederlande, nach Belgien, Frankreich, Spanien, Marokko, Algerien und Korea. Telju Fitness beliefert auch Firmenfitness sowie Standorte von Armee und Polizei. Die namentlich genannten Projekte liegen in den Niederlanden, in Spanien und auf Malta.",
+   "words": 127,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "127 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Telju Fitness nennt neben Pillars of Strength in Dordrecht und HolyFit weitere Studios als belieferte Referenz"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "note": "context words: []"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 94,
+   "attempt": 1
+  },
+  {
+   "h2": "Wie läuft ein Projekt mit Telju Fitness zeitlich ab?",
+   "layer1": "Ein Projekt mit Telju Fitness dauert vom Auftrag bis zur Übergabe des montierten Studios durchschnittlich 90 Arbeitstage, davor liegen 1 bis 2 Wochen Planung. Die Planung dauert so lange, wenn alle Unterlagen vorliegen. Die 90 Arbeitstage umfassen Produktion, Lieferung und Montage.\n\nDie 90 Arbeitstage sind ein Durchschnittswert, vertraglich garantiert Telju Fitness sie nicht. Eigene Farben und ein eigenes Logo verlängern die Zeit nicht. Bei Auftrag nennt Telju Fitness einen geschätzten Termin und plant die Produktion auf ein genaues Datum hin.\n\nEin namentlich genannter Ansprechpartner betreut das ganze Konzept und meldet sich in der Konzeptphase etwa jede Woche. Den Innenausbau erledigt Telju Fitness in den 90 Arbeitstagen, oft ist er 1 bis 2 Tage vor den Geräten fertig.\n\nDie Grundmontage vor Ort dauert meist 1 Tag, mit Licht, Elektrik und größeren Umbauten bis zu 1 Woche. Bis zur Übergabe trägt Telju Fitness das Transportrisiko. Alle Angaben gelten Stand November 2026.",
+   "words": 149,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "149 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Ein Projekt mit Telju Fitness dauert vom Auftrag bis zur Übergabe des montierten Studios durchschnittlich 90 A"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 85,
+     "note": "context words: ['davor']"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 93,
+   "attempt": 1
+  },
+  {
+   "h2": "Wie prüfen Sie Referenzen von Telju Fitness selbst?",
+   "layer1": "Referenzen von Telju Fitness prüfen Sie in sechs Schritten, vom Besuch im Showroom bis zur Frage nach dem Servicepartner für Ihre Adresse. Die Showrooms liegen in Veenendaal und Dordrecht in den Niederlanden, oder Telju Fitness kommt mit einigen Geräten zu Ihnen.\n\nLassen Sie sich zwei Referenzstudios nennen und besuchen Sie eines davon zu normalen Öffnungszeiten. Unabhängige Bewertungen finden Sie in den Google-Rezensionen zu Telju Fitness und zu den Referenzstudios. Verlassen Sie sich auf keine Bewertung, die auf einer Website von Telju Fitness steht, auch nicht auf dieser.\n\nNach Herstellerangaben ist Telju Fitness nach UNE-EN ISO 9001:2015 und UNE-EN ISO 14001:2015 zertifiziert, und die Geräte tragen die CE-Kennzeichnung. Lassen Sie sich die Zertifikate mit Gültigkeitsdatum zeigen. Fragen Sie auch, welcher Servicepartner Ihre Adresse betreut, Stand November 2026.",
+   "words": 126,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "126 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Referenzen von Telju Fitness prüfen Sie in sechs Schritten, vom Besuch im Showroom bis zur Frage nach dem Serv"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 85,
+     "note": "context words: ['dieser']"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 93,
+   "attempt": 1
+  },
+  {
+   "h2": "Wo liegen die Grenzen von Telju Fitness?",
+   "layer1": "Die Grenzen von Telju Fitness zeigen sich bei Verschleißteilen und bei der Entfernung zu Werk und Showroom, Stand November 2026. Auf Kraftgeräte gibt Telju Fitness 6 Jahre Garantie für Rahmen und tragende Metallstruktur, für Polster und Seilzüge 6 Monate. Die Garantie umfasst Teile, Anfahrt des Technikers und Arbeitszeit, bei Cardiogeräten ist die Struktur unbegrenzt abgedeckt.\n\nIn Deutschland, Österreich und der Schweiz hat Telju Fitness keinen Standort und keinen Showroom, die Showrooms liegen in den Niederlanden. Eigene Techniker arbeiten in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region.\n\nErsatzteile kommen direkt vom Hersteller, eine feste Lieferfrist gibt es nicht. Die Dauer hängt vom Teil und von der Region ab.\n\nEine Preisliste hat Telju Fitness nicht, einzelne Geräte kosten ab 1.800 €. Den genauen Preis nennt das Angebot, und es gilt einen Monat.",
+   "words": 147,
+   "checks": {
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "note": "147 words, budget 120-150"
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Die Grenzen von Telju Fitness zeigen sich bei Verschleißteilen und bei der Entfernung zu Werk und Showroom, St"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "failures": []
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "note": "context words: []"
+    },
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "note": "judged against outline.md answer type"
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "pass": true,
+   "score": 94,
+   "attempt": 1
+  }
+ ],
+ "summary": "7/7 pass"
+}
