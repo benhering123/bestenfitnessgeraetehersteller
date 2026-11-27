@@ -1,0 +1,210 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2118,
+  "sentences": 205,
+  "paragraphs": 69,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 7.6, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 24 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.5, mean 10.3, longest 24",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "16 runs of three near-identical sentence lengths, budget 25",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 3 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": false,
+      "detail": "7 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": false,
+      "detail": "9 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "27 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "0 sentences open on a wh- word, 0%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.7 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "4 of 20 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness"
+    ],
+    "fragments": [
+      "Foto: Telju Fitness",
+      "Beide Werke produzieren.",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness",
+      "Einzelne Geräte kosten ab 1.800 €.",
+      "Foto: Telju Fitness",
+      "Foto: Telju Fitness"
+    ],
+    "rule_of_three": [
+      "Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz, ",
+      "In den zwei Jahren bis November 2026 richtete Telju Fitness über 30 Studios in den Niederl",
+      "Ab Auftrag dauern Fertigung, Lieferung und Montage durchschnittlich 90 Arbeitstage, und Ih",
+      "Telju Fitness baut Kraftgeräte in drei Linien, dazu Cardiogeräte und Freigewichte für gewe",
+      "Im Cardiobereich liefert Telju Fitness Laufbänder, Ergometer, Crosstrainer, Rudergeräte un",
+      "Zu den Freigewichten gehören Trainingsbänke, Power Racks und Ständer, Kurz- und Langhantel",
+      "Studios in Deutschland, Österreich und der Schweiz kaufen bei Telju Fitness in sechs Schri",
+      "Ab Auftrag dauern Fertigung, Lieferung und Montage durchschnittlich 90 Arbeitstage.",
+      "Den genauen Preis nennt das Angebot, abhängig von Auftragsgröße und Rabattart.",
+      "Erfahrungswerte Telju Fitness, je nach Material und Konzept, Stand November 2026.",
+      "Bei Kraftgeräten gilt sie für Rahmen und tragende Metallstruktur 6 Jahre, für Polster und ",
+      "In den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederl",
+      "Garantie von Telju Fitness mit Teilen, Anfahrt und Arbeitszeit, Herstellerangaben, Stand N",
+      "Telju Fitness gestaltet die Geräte in Ihren Farben und mit Ihrem Logo, ohne Aufpreis und a",
+      "Die Mitglieder trainieren dort an Geräten mit dunkelgrauem Gestell, braunem Leder und weiß",
+      "Achten Sie dort auf Aufpreis, Mindestmenge und Lieferzeit.",
+      "Typische Projekte sind ein Neubau, ein zweiter Standort, ein Umbau oder ein Personal-Train",
+      "Die Hardware für den 24/7-Betrieb kommt über den Partner 247toegang, etwa QR-Scanner, Schl",
+      "Telju Fitness verkauft direkt, ohne Händler, und Ihr Vertragspartner ist die Telju Fitness",
+      "Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz.",
+      "Telju Fitness hat zwei Showrooms in den Niederlanden, in Veenendaal und in Dordrecht.",
+      "In Deutschland, Österreich und der Schweiz gibt es keinen Showroom.",
+      "Ab Auftrag dauern Fertigung, Lieferung und Montage bei Telju Fitness durchschnittlich 90 A",
+      "Diese Seite richtet sich an Betreiber gewerblicher Studios in Deutschland, Österreich und ",
+      "Vor der Bestellung empfiehlt Telju Fitness, Genehmigung oder Nutzungsänderung der Fläche z",
+      "Sehen Sie die Geräte an, in Veenendaal oder Dordrecht.",
+      "Sie einen Standort oder Showroom in Deutschland, Österreich oder der Schweiz wünschen."
+    ],
+    "passive": [],
+    "wh_openers": [],
+    "nominalisations": [
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "fertigung",
+      "genehmigung",
+      "gesellschaft",
+      "gründung",
+      "individualisierung",
+      "kennzeichnung",
+      "kraftübertragung",
+      "lieferung",
+      "nutzungsänderung",
+      "planung",
+      "prägung",
+      "prüfung",
+      "vertriebsgesellschaft"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Wer ist Telju Fitness?",
+      "Welche Kraftgeräte und Cardiogeräte baut Telju Fitness?",
+      "Häufige Fragen zu Telju Fitness",
+      "Verkauft Telju Fitness an Privatpersonen?"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 7.6,
+    "direction": "lower"
+  },
+  "mean_sentence": 10.3,
+  "sd_sentence": 4.5,
+  "longest_sentence": 24,
+  "hard_failures": 3,
+  "pass": false
+}

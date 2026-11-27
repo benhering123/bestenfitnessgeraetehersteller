@@ -1,0 +1,391 @@
+{
+ "page": "/service-und-ersatzteile-hersteller",
+ "date": "2026-11-26",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2",
+ "sections": [
+  {
+   "h2": "Woher bekommen Studios Ersatzteile für Fitnessgeräte?",
+   "layer1": "Studios bekommen Ersatzteile für Fitnessgeräte vom Hersteller des Geräts oder von dem Servicepartner, den der Hersteller für ihre Region nennt. Notieren Sie für die Bestellung Modell und Seriennummer des Geräts.\n\nSteht der Kauf erst bevor, prüfen Sie vier Punkte. Wer repariert an Ihrer Adresse, und wie kommen die Teile zu Ihnen? Was zahlt die Garantie, und gibt es einen Wartungsvertrag? Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 93
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Studios bekommen Ersatzteile für Fitnessgeräte vom Hersteller des Geräts oder von dem Servicepartner, den der Hersteller für ihre Region nen"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 75,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 93,
+     "type": "procedural (fork: Teil jetzt / vor dem Kauf)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 91,
+     "mode": "answer block"
+    }
+   },
+   "score": 93,
+   "all_pass": true,
+   "attempts": 1,
+   "notes": {
+    "scope": "gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026 inside the block (words 1-75)",
+    "fork": "sentence 1 answers 'Teil jetzt nötig'; paragraph 2 answers 'vor dem Kauf prüfen'"
+   }
+  },
+  {
+   "h2": "Worauf Sie bei Ersatzteilen für Fitnessgeräte achten sollten",
+   "layer1": "Achten Sie darauf, dass der Hersteller fünf Fragen zu Service und Ersatzteilen für Ihre Studioadresse schriftlich beantwortet. Die Fragen gelten auch für eine zweite Filiale.\n\n1. Wer repariert an Ihrer Adresse, ein eigener Techniker des Herstellers oder ein Servicepartner?\n2. Auf welchem Weg kommen die Ersatzteile, und gibt es ein Lager in Ihrem Land?\n3. Welche Reaktionszeit sagt der Hersteller für Ihre Adresse zu?\n4. Zahlt die Garantie auch Anfahrt und Arbeitszeit?\n5. Welchen Wartungsvertrag bietet der Hersteller, und wie oft kommt der Techniker?",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 91
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 91,
+     "note": "Achten Sie darauf, dass der Hersteller fünf Fragen zu Service und Ersatzteilen für Ihre Studioadresse schriftlich beantwortet"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 84,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 89,
+     "mode": "answer block"
+    }
+   },
+   "score": 91,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Was die Hersteller zu Service und Ersatzteilen angeben",
+   "layer1": "Die elf verglichenen Hersteller nennen auf ihren Websites unterschiedlich viel zu Service und Ersatzteilen, Stand November 2026. Eine Reaktionszeit veröffentlichen nur gym80 und Matrix Fitness.\n\nBei gym80 meldet sich werktags innerhalb von 24 Stunden ein Techniker auf eine E-Mail. Die Service-Hotline von gym80 ist Mo–Fr 08:30–17:00 erreichbar, Ersatzteile bestellen Sie über die Hotline oder ein Online-Formular. Matrix Fitness nimmt Anfragen über ein Portal und die App MATRIX SERVICE DIRECT an. Für die Antwort nennt Matrix Fitness ein Reaktionszeitfenster von 48 Stunden. Die Diagnose stellt Matrix Fitness aus der Ferne oder vor Ort.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Die elf verglichenen Hersteller nennen auf ihren Websites unterschiedlich viel zu Service und Ersatzteilen, Stand November 2026"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 92,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "gym80",
+      "Matrix Fitness",
+      "MATRIX SERVICE DIRECT",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 92,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Welche Teile an Studiogeräten verschleißen?",
+   "layer1": "Als Verschleißteile behandeln die Hersteller vor allem Seile und Polster: Auf diese Teile geben sie kürzere Garantien als auf den Rahmen. Ein [Verschleißteil](https://de.wikipedia.org/wiki/Verschleißteil) nutzt sich im normalen Betrieb ab und muss nach einiger Zeit getauscht werden.\n\nAtlantis Strength gibt 180 Tage Garantie auf Polster und 1 Jahr auf Seile und Riemen. Rollen und Lager deckt Atlantis Strength 5 Jahre lang ab. Bei DHZ Fitness gelten 6 Monate für Polster und 5 Jahre für den Rahmen. Sonstige Komponenten deckt DHZ Fitness 1 Jahr lang ab.\n\nFür die Kraftgeräte von Telju Fitness gelten 6 Monate auf Polster und Seile. Griffe und bewegliche Teile wie Lager haben 1 Jahr, der Rahmen hat 6 Jahre.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 90,
+     "note": "Als Verschleißteile behandeln die Hersteller vor allem Seile und Polster: Auf diese Teile geben sie kürzere Garantien als auf den Rahmen"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 111,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Atlantis Strength",
+      "DHZ Fitness",
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 88,
+     "mode": "answer block"
+    }
+   },
+   "score": 90,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Reparatur und Garantie: Wer zahlt Teile, Anfahrt und Arbeitszeit?",
+   "layer1": "Teile, Anfahrt und Arbeitszeit einer Reparatur zahlt der Hersteller nur, wenn seine Garantie alle drei Posten ausdrücklich nennt. Matrix Fitness nennt auf der Support-Seite eine volle Garantie, auch für Verschleißteile. Anfahrt und Arbeitszeit sind laut Matrix Fitness eingeschlossen. Eine Dauer für den Rahmen gibt Matrix Fitness dort nicht an. Telju Fitness schließt Teile, die Anfahrt des Technikers und die Arbeitszeit in die Garantie ein.\n\nTrennen Sie dabei die Garantie von der [Gewährleistung](https://de.wikipedia.org/wiki/Gewährleistung). Die Garantie ist eine freiwillige Zusage des Herstellers mit eigenen Fristen. Die Gewährleistung ist ein gesetzliches Recht gegenüber Ihrem Verkäufer, etwa bei einem Mangel, den das Gerät schon bei der Übergabe hatte.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 90,
+     "note": "Teile, Anfahrt und Arbeitszeit einer Reparatur zahlt der Hersteller nur, wenn seine Garantie alle drei Posten ausdrücklich nennt"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 104,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Matrix Fitness",
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 88,
+     "mode": "answer block"
+    }
+   },
+   "score": 90,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Was gehört in einen Wartungsvertrag für Studiogeräte?",
+   "layer1": "In einen Wartungsvertrag für Studiogeräte gehört, wie oft ein Techniker Ihre Geräte prüft und was der Preis enthält. Der Vertrag läuft neben der Garantie oder schließt an ihr Ende an.\n\nPanatta bietet drei Wartungsverträge an: Standard, Garantieverlängerung und Full Service. Bei Precor finden Sie vorbeugende Wartung und Serviceverträge für die Zeit nach Ablauf der Garantie. Technogym reicht mit seinen Serviceverträgen von präventiver Wartung bis zu individuellen Vereinbarungen.\n\nDas Wartungspaket von Telju Fitness enthält eine Inspektion aller Geräte pro Jahr. Den Preis richtet Telju Fitness nach der Größe des Studios und der Zahl der Geräte. Fragen Sie bei jedem Vertrag, ob der Preis auch die Ersatzteile enthält.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 91
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 91,
+     "note": "In einen Wartungsvertrag für Studiogeräte gehört, wie oft ein Techniker Ihre Geräte prüft und was der Preis enthält"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 106,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Panatta",
+      "Precor",
+      "Technogym",
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 89,
+     "mode": "answer block"
+    }
+   },
+   "score": 91,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Wie Telju Fitness Service und Ersatzteile regelt",
+   "layer1": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät jedem Käufer, sich den Service an der eigenen Adresse vor der Unterschrift schriftlich geben zu lassen. Bei Telju Fitness reparieren eigene Techniker in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. In allen anderen Regionen arbeitet Telju Fitness mit einem Servicepartner je Region.\n\nDie Zusage „Behoben innerhalb von 3 Arbeitstagen“ gilt nur in den Benelux-Ländern und in den deutschen Regionen an der Grenze zu den Niederlanden. Ersatzteile liefert Telju Fitness direkt als Hersteller, ohne feste Lieferfrist. Die Lieferzeit hängt vom Teil ab und davon, wie lange der Versand in Ihre Region dauert.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 90,
+     "note": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät jedem Käufer, sich den Service an der eigenen Adresse vor der Unterschrift schriftlic"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 107,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Ben Heringhaus",
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 88,
+     "mode": "thesis attribution"
+    }
+   },
+   "score": 90,
+   "all_pass": true,
+   "attempts": 2,
+   "failures_attempt_1": [
+    {
+     "check": "type_match",
+     "was": "Sentence 1 stated Telju's repair regions (factual pattern); Ben Heringhaus's thesis came third.",
+     "needs": "thesis_first: the attributed thesis in sentence 1, evidence after it."
+    }
+   ]
+  },
+  {
+   "h2": "Fragen zu Service und Ersatzteilen für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Hersteller im Angebotsgespräch fünf Fragen und lassen Sie sich die Antworten schriftlich geben. Nennen Sie dabei die Adresse Ihres Studios, denn davon hängt ab, wer repariert.\n\n1. Wer repariert an meiner Adresse, ein eigener Techniker oder ein Servicepartner?\n2. Welche Reaktionszeit sagen Sie für meine Adresse schriftlich zu?\n3. Woher kommen die Ersatzteile, und wie lange dauert die Lieferung in meine Region?\n4. Zahlt die Garantie auch Anfahrt und Arbeitszeit, und wie lange gilt sie je Bauteil?\n5. Was enthält Ihr Wartungsvertrag, und was kostet er für mein Studio?",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stellen Sie jedem Hersteller im Angebotsgespräch fünf Fragen und lassen Sie sich die Antworten schriftlich geben"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 92,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 92,
+   "all_pass": true,
+   "attempts": 1
+  }
+ ],
+ "summary": {
+  "sections": 8,
+  "passed": 8,
+  "recomposed": 1,
+  "escalated": 0
+ }
+}

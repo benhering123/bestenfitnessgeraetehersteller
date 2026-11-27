@@ -1,0 +1,15 @@
+verify /service-und-ersatzteile-hersteller, 2026-11-26
+
+PASS H1 keyword-first: "Fitnessgeräte-Ersatzteile und Service: Worauf Sie beim Hersteller achten sollten" (one H1, rendered by PostLayout)
+PASS title 53 chars, description 150 chars, both keyword-first
+PASS internal links in body: 4 link-map anchors verbatim + /kontakt CTA (hub renders; 3 render as plain text until their target posts publish, by design of SmartLink)
+PASS related export copied from link-map.json (3 paths)
+PASS outbound authoritative: 2 (Wikipedia Verschleißteil, Gewährleistung), target _blank, rel noopener
+PASS competitor sources: all via SourceLink, rel "nofollow noopener", target _blank (31 in render); telju.de/agb followed
+PASS images: 5, pool site=hersteller, manifest alt text, width/height, loading=lazy, decoding=async (1 per ~380 words)
+PASS FAQ: 5 Q/A, FAQPage JSON-LD; BlogPosting + BreadcrumbList from layout
+PASS word count: 1,903 prose words incl. FAQ (lint-final.json), 47 paragraphs
+PASS gate: 8/8 Layer 1 blocks pass, 1 recomposed once (H2 7 type_match), 0 escalated (gate-results.json)
+NOTE lint: 1 hard check open after two rounds: "no rule of three" 14 hits, all facts or two-item false positives (see humanizer-pass.md); reading level 8.1 (cap 9), longest sentence 24 (cap 25)
+PASS draft = true; dev render with SHOW_DRAFTS=1 returned 200 with robots noindex,nofollow
+PASS npm run build (draft excluded from routes, as designed)

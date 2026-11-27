@@ -1,0 +1,11 @@
+verify /fitnessgeraete-hersteller-auswaehlen  (2026-11-27)
+H1 keyword-first: PASS  "Fitnessgeräte-Hersteller auswählen: Worauf Sie achten sollten"
+Title 50 chars, description 150 chars: PASS
+Internal in-body links: 5 (4 link-map anchors verbatim + /service-und-ersatzteile-hersteller) + /kontakt CTA: PASS (>=3, 3-10)
+related: ["/service-und-ersatzteile-hersteller","/garantie-fitnessgeraete-hersteller","/fitnessgeraete-angebote-vergleichen"] copied from link map: PASS
+Images: 6, all width/height + loading="lazy", alt from manifest: PASS (one per ~370 words)
+FAQ: 5 Q&A, FAQPage JSON-LD; HowTo JSON-LD for checklist; BlogPosting + BreadcrumbList from layout: PASS (rendered page checked on dev server)
+Word count: 2217 prose words (lint input, captions excluded)
+draft = true, dates 2026-11-26: PASS
+npm run build: exit 0 (prod); SHOW_DRAFTS=1 build exit 0 and prerenders this route
+Dev server on :3147 stopped.

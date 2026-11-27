@@ -1,0 +1,196 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 1849,
+  "sentences": 141,
+  "paragraphs": 38,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.7, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 25 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.6, mean 13.1, longest 25",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "10 runs of three near-identical sentence lengths, budget 17",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "4 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "22 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "1 passive sentences, 1% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "5 sentences open on a wh- word, 4%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.6 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "3 of 22 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "in Moerdijk.",
+      "in Moerdijk, Niederlande.",
+      "und 26.",
+      "November 2026."
+    ],
+    "rule_of_three": [
+      "PRIME Fitness verkauft nach Deutschland, Österreich und in die Schweiz über einen Händler,",
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Gebaut werden die Geräte seit 1985 in zwei Werken in Spanien, in Alcabón und Torrijos.",
+      "Zum Auftrag gehören Lieferung, Montage und Einweisung in Deutschland, Österreich und der S",
+      "Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen ",
+      "Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht.",
+      "Auf Wunsch plant Telju Fitness die Fläche und baut sie aus, mit Boden, Spiegeln und Beleuc",
+      "Teile, Anfahrt und Arbeitszeit sind darin enthalten.",
+      "Brauchen Sie einen Vertragspartner mit Sitz in Deutschland, Österreich oder der Schweiz, k",
+      "Fünf Hersteller haben eine eigene Gesellschaft in Deutschland und verkaufen auch über Vert",
+      "In Deutschland, Österreich und der Schweiz verkauft Gymleco über die Partner Whatmachines ",
+      "Jede Karte nennt den Vertriebsweg und den Vertragspartner, die der Hersteller für Deutschl",
+      "Wo die Geräte gebaut werden, steht unter Herkunft und Fertigung der elf Hersteller.",
+      "Neun der elf Hersteller verkaufen über Händler, Vertriebspartner oder Distributoren, meist",
+      "Eine eigene Gesellschaft in Deutschland haben sechs Hersteller: gym80, Technogym, Matrix F",
+      "DHZ Fitness, Matrix Fitness und Precor erwähnen Finanzierung, nennen aber keine Konditione",
+      "Die Tabelle zeigt Ja, Nein, Teilweise oder Nicht angegeben nach den Websites der Herstelle",
+      "Vergleichbar wird ein Angebot erst mit Lieferung, Montage, Garantie und dem Service an Ihr",
+      "Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stan",
+      "gym80, Technogym, Matrix Fitness, Life Fitness und Precor haben eine eigene Gesellschaft i",
+      "Telju Fitness repariert mit eigenen Technikern in den Niederlanden, in Belgien und in den ",
+      "Wer ist mein Vertragspartner, mit Firmenname und Sitz?"
+    ],
+    "passive": [
+      "Gebaut werden die Geräte seit 1985 in zwei Werken in Spanien, in Alcabón und Torrijos."
+    ],
+    "wh_openers": [
+      "Wer Ihr Vertragspartner ist, entscheidet, an wen Sie sich nach der Übe",
+      "Wo die Geräte gebaut werden, steht unter Herkunft und Fertigung der el",
+      "Wer ist mein Vertragspartner, mit Firmenname und Sitz?",
+      "Wer repariert die Geräte an meiner Adresse, und wie schnell meldet er ",
+      "Was enthält das Angebot außer den Geräten?"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "beleuchtung",
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "fertigung",
+      "finanzierung",
+      "gesellschaft",
+      "gewährleistung",
+      "haftung",
+      "lieferung",
+      "planung",
+      "vertriebsgesellschaft"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness bietet",
+      "Elf Hersteller im Einzelnen: Vertriebsweg und Vertragspartner",
+      "Übersichtstabelle: Direktvertrieb, Händler und Service"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.7,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.1,
+  "sd_sentence": 4.6,
+  "longest_sentence": 25,
+  "hard_failures": 1,
+  "pass": false
+}

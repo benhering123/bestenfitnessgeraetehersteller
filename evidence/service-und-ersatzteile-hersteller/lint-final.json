@@ -1,0 +1,181 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 1903,
+  "sentences": 138,
+  "paragraphs": 47,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.1, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 24 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.2, mean 13.8, longest 24",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "5 runs of three near-identical sentence lengths, budget 17",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 4 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "2 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "14 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "8 sentences open on a wh- word, 6%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "0.7 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "2 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "2 of 18 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "Die Zahlen gelten weltweit.",
+      "diese Website betreibt."
+    ],
+    "rule_of_three": [
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Teile, Anfahrt und Arbeitszeit einer Reparatur zahlt der Hersteller nur, wenn seine Garant",
+      "Panatta bietet drei Wartungsverträge an: Standard, Garantieverlängerung und Full Service.",
+      "Telju Fitness repariert mit eigenen Technikern in den Niederlanden, in Belgien und in den ",
+      "In Deutschland, Österreich und der Schweiz liefert und montiert Telju Fitness die Geräte s",
+      "Für Rahmen und Metallstruktur der Kraftgeräte gelten 6 Jahre, Gewichtsblöcke und Seilrolle",
+      "Laufbandmotor und Mechanik der Cardiogeräte haben 2 Jahre, Bildschirme und Elektronik 1 Ja",
+      "Telju Fitness hat in Deutschland, Österreich und der Schweiz kein Büro und keinen Showroom",
+      "Brauchen Sie eine Reaktionszeit, die auf der Website steht, nennen gym80 und Matrix Fitnes",
+      "Matrix Fitness nennt eine volle Garantie, die auch Anfahrt und Arbeitszeit einschließt.",
+      "Ja, in Österreich und der Schweiz repariert ein Servicepartner je Region.",
+      "Eigene Techniker von Telju Fitness reparieren in den Niederlanden, in Belgien und in den d",
+      "Lieferung und Montage mit Einweisung übernimmt Telju Fitness in Deutschland, Österreich un",
+      "Wer repariert an meiner Adresse, ein eigener Techniker oder ein Servicepartner?"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wer repariert an Ihrer Adresse, und wie kommen die Teile zu Ihnen?",
+      "Was zahlt die Garantie, und gibt es einen Wartungsvertrag?",
+      "Was Kunden über den Service berichten, steht auf der Seite Erfahrungen",
+      "Wer repariert an Ihrer Adresse, ein eigener Techniker des Herstellers ",
+      "Welche Reaktionszeit sagt der Hersteller für Ihre Adresse zu?",
+      "Wer repariert an meiner Adresse, ein eigener Techniker oder ein Servic",
+      "Welche Reaktionszeit sagen Sie für meine Adresse schriftlich zu?",
+      "Was enthält Ihr Wartungsvertrag, und was kostet er für mein Studio?"
+    ],
+    "nominalisations": [
+      "bestellung",
+      "einweisung",
+      "erfahrung",
+      "garantieverlängerung",
+      "gewährleistung",
+      "lieferung",
+      "serviceregelung",
+      "wartung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Reparatur und Garantie: Wer zahlt Teile, Anfahrt und Arbeitszeit?",
+      "Wie Telju Fitness Service und Ersatzteile regelt"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.1,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.8,
+  "sd_sentence": 4.2,
+  "longest_sentence": 24,
+  "hard_failures": 1,
+  "pass": false
+}

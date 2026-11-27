@@ -78,6 +78,14 @@ const RULES = {
   ItemList(n, errs) {
     listItems(n, errs, (it) => !(has(it.url) || has(it.name) || (it.item && has(it.item.name))));
   },
+  HowTo(n, errs) {
+    if (!has(n.name)) errs.push('name missing');
+    const steps = n.step;
+    if (!Array.isArray(steps) || steps.length === 0) return errs.push('step must be a non-empty array of HowToStep');
+    steps.forEach((s, i) => {
+      if (!types(s).includes('HowToStep') || !(has(s.text) || has(s.name))) errs.push(`step ${i + 1} needs @type HowToStep and text or name`);
+    });
+  },
   Article: article,
   BlogPosting: article,
   NewsArticle: article,

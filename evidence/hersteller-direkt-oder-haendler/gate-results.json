@@ -1,0 +1,378 @@
+{
+ "page": "/hersteller-direkt-oder-haendler",
+ "date": "2026-11-26",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2",
+ "sections": [
+  {
+   "h2": "Fitnessgeräte direkt vom Hersteller oder vom Händler: Was ist der Unterschied?",
+   "layer1": "Fitnessgeräte direkt vom Hersteller kaufen heißt: Ihr Vertragspartner ist der Hersteller selbst oder seine eigene Gesellschaft. Beim Händler kaufen Sie bei einem eigenständigen Unternehmen, das die Geräte des Herstellers weiterverkauft. Von elf verglichenen Herstellern gewerblicher Studiogeräte verkauft Telju Fitness nur direkt, ohne Händler. PRIME Fitness verkauft nach Deutschland, Österreich und in die Schweiz über einen Händler, Gymleco dort über zwei Vertriebspartner. Die übrigen acht Hersteller verkaufen selbst und über Händler, oder sie lassen offen, ob auch Händler verkaufen.\n\nPrüfen Sie vor dem Kauf drei Punkte: wer Ihr Vertragspartner ist, wer in Ihrer Region repariert und was das Angebot neben den Geräten enthält. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Fitnessgeräte direkt vom Hersteller kaufen heißt: Ihr Vertragspartner ist der Hersteller selbst oder seine eig"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 117,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "PRIME Fitness",
+      "Gymleco",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 94
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 92
+    }
+   },
+   "score": 94,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "note": "Overloaded term forked in sentence 1-2 (Hersteller oder eigene Gesellschaft vs. eigenständiger Händler); scope DE/AT/CH, B2B, Stand November 2026 inside the first 120 words."
+  },
+  {
+   "h2": "Schnell wählen: Welcher Vertriebsweg passt zu Ihrem Studio?",
+   "layer1": "Ohne Zwischenhändler kaufen Sie bei Telju Fitness, das nur direkt verkauft, und bei DHZ Fitness über die DHZ Fitness Europe GmbH in Velten bei Berlin. Eigene Gesellschaften in Deutschland und der Schweiz haben Matrix Fitness und Precor, Precor auch in Österreich, mit einer Gesellschaft in Wien. Einen Vertriebspartner im eigenen Land bietet Gymleco: Whatmachines GmbH in Deutschland und Bodyfit Handels KG in Österreich und der Schweiz.\n\nFinanzierungs- und Leasinglösungen für Unternehmen nennt Technogym, Telju Fitness bietet Leasing ab 10.000 € Auftragswert. Bauen Sie ein neues Studio und wollen Geräte und Ausbau aus einem Auftrag, passt Telju Fitness. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 91
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Ohne Zwischenhändler kaufen Sie bei Telju Fitness, das nur direkt verkauft, und bei DHZ Fitness über die DHZ F"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 108,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "DHZ Fitness",
+      "DHZ Fitness Europe GmbH",
+      "Matrix Fitness",
+      "Precor",
+      "Gymleco",
+      "Whatmachines GmbH",
+      "Bodyfit Handels KG",
+      "Technogym",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 91
+    }
+   },
+   "score": 94,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "regate": "Re-gated after write-right lint edits (2026-11-26): wording only, 7 checks still pass; entities missing: none; words 108."
+  },
+  {
+   "h2": "Was Telju Fitness bietet",
+   "layer1": "Telju Fitness verkauft seine Studiogeräte nur direkt, ohne Händler: Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt. Gebaut werden die Geräte seit 1985 in zwei Werken in Spanien, in Alcabón und Torrijos. Zum Auftrag gehören Lieferung, Montage und Einweisung in Deutschland, Österreich und der Schweiz, durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe.\n\nUnternehmen leasen ab 10.000 € Auftragswert, im 50/50-Modell direkt bei Telju Fitness ohne Bonitätsprüfung oder über einen Leasingpartner. Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 91,
+     "note": "Telju Fitness verkauft seine Studiogeräte nur direkt, ohne Händler: Ihr Vertragspartner ist die Telju Fitness "
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 119,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Telju Fitness",
+      "Telju Fitness BeNeLux B.V.",
+      "Moerdijk",
+      "Alcabón",
+      "Torrijos",
+      "durchschnittlich 90 Arbeitstage"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 94
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 93,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "regate": "Re-gated after write-right lint edits (2026-11-26): wording only, 7 checks still pass; entities missing: none; words 119."
+  },
+  {
+   "h2": "Elf Hersteller im Einzelnen: Vertriebsweg und Vertragspartner",
+   "layer1": "Von elf Herstellern gewerblicher Studiogeräte verkauft Telju Fitness nur direkt, ohne Händler. Fünf Hersteller haben eine eigene Gesellschaft in Deutschland und verkaufen auch über Vertriebspartner oder Distributoren: gym80, Technogym, Matrix Fitness, Life Fitness und Precor. DHZ Fitness verkauft über die DHZ Fitness Europe GmbH und nennt nicht, ob auch Händler verkaufen.\n\nAtlantis Strength verkauft überwiegend über mehr als 45 autorisierte Händler, Panatta über die Panatta srl und ein Agenten- und Vertriebsnetz. In Deutschland, Österreich und der Schweiz verkauft Gymleco über die Partner Whatmachines GmbH und Bodyfit Handels KG. PRIME Fitness nennt dafür den Händler Staffs Fitness Ltd in Großbritannien. Wer Ihr Vertragspartner ist, entscheidet, an wen Sie sich nach der Übergabe wenden. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Von elf Herstellern gewerblicher Studiogeräte verkauft Telju Fitness nur direkt, ohne Händler. Fünf Hersteller"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 123,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Precor",
+      "gym80",
+      "DHZ Fitness",
+      "DHZ Fitness Europe GmbH",
+      "Atlantis Strength",
+      "Panatta",
+      "Gymleco",
+      "PRIME Fitness",
+      "Staffs Fitness Ltd",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "regate": "Re-gated after write-right lint edits (2026-11-26): wording only, 7 checks still pass; entities missing: none; words 123."
+  },
+  {
+   "h2": "Übersichtstabelle: Direktvertrieb, Händler und Service",
+   "layer1": "Neun der elf Hersteller verkaufen über Händler, Vertriebspartner oder Distributoren, meist neben dem eigenen Vertrieb. Telju Fitness verkauft ohne Händler, DHZ Fitness nennt keine Händler. Eine eigene Gesellschaft in Deutschland haben sechs Hersteller: gym80, Technogym, Matrix Fitness, Life Fitness, DHZ Fitness und Precor.\n\nFinanzierung oder Leasing mit beschriebenem Angebot nennen Telju Fitness und Technogym. DHZ Fitness, Matrix Fitness und Precor erwähnen Finanzierung, nennen aber keine Konditionen. Preise für gewerbliche Geräte veröffentlichen 9 von 11 Herstellern nicht. Telju Fitness nennt einen Einstiegspreis von 1.800 € je Gerät, PRIME Fitness Listenpreise in US-Dollar. Die Tabelle zeigt Ja, Nein, Teilweise oder Nicht angegeben nach den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Neun der elf Hersteller verkaufen über Händler, Vertriebspartner oder Distributoren, meist neben dem eigenen V"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 108,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "DHZ Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "result": "pass",
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Ist der Kauf direkt beim Hersteller günstiger als ein Händlerrabatt?",
+   "layer1": "Ob der Direktkauf günstiger ist als ein Händlerrabatt, zeigen erst zwei vollständige Angebote für dieselbe Geräteliste, sagt Ben Heringhaus, CEO von Telju Fitness Deutschland. Für gewerbliche Studiogeräte veröffentlichen 9 von 11 verglichenen Herstellern keine Preise, Stand November 2026. Ein Rabatt bezieht sich also auf einen Listenpreis, den Sie meist nicht sehen.\n\nVergleichbar wird ein Angebot erst mit Lieferung, Montage, Garantie und dem Service an Ihrer Adresse. Dazu kommt die Haftung: Die gesetzliche Gewährleistung richtet sich gegen Ihren Verkäufer. Kaufen Sie beim Händler, ist der Händler für Mängel zuständig, nicht der Hersteller. Eine Garantie des Herstellers gilt daneben und hängt von dessen Bedingungen ab.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 91,
+     "note": "Ob der Direktkauf günstiger ist als ein Händlerrabatt, zeigen erst zwei vollständige Angebote für dieselbe Ger"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 103,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Ben Heringhaus",
+      "Telju Fitness",
+      "Gewährleistung",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 94
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 93,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "note": "Thesis attributed to Ben Heringhaus inside the block; no unsourced price figure.",
+   "regate": "Re-gated after write-right lint edits (2026-11-26): wording only, 7 checks still pass; entities missing: none; words 103."
+  },
+  {
+   "h2": "Fragen für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Hersteller und jedem Händler fünf Fragen, bevor Sie einen Vertrag für Ihre Studiogeräte unterschreiben. Sie fragen nach Ihrem Vertragspartner und danach, wer in Ihrer Region repariert. Dann klären Sie, woher die Ersatzteile kommen und was das Angebot außer den Geräten enthält. Zuletzt fragen Sie nach dem Termin für Lieferung und Montage.\n\nHalten Sie vorher die Adresse Ihres Studios und die Geräteliste bereit. Mit derselben Liste und derselben Adresse werden die Antworten von Hersteller und Händler vergleichbar. Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 91
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stellen Sie jedem Hersteller und jedem Händler fünf Fragen, bevor Sie einen Vertrag für Ihre Studiogeräte unte"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 94,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 95,
+     "entities": [
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 89
+    }
+   },
+   "score": 93,
+   "result": "pass",
+   "attempts": 1,
+   "failures": [],
+   "note": "Steps summary first, then count (fünf Fragen), then prerequisites (Adresse, Geräteliste, Eröffnungstermin).",
+   "regate": "Re-gated after write-right lint edits (2026-11-26): wording only, 7 checks still pass; entities missing: none; words 94."
+  }
+ ],
+ "summary": {
+  "blocks": 7,
+  "passed": 7,
+  "recomposed": 0,
+  "escalated": 0,
+  "mean_score": 94
+ }
+}

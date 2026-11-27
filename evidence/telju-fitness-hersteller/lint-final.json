@@ -1,0 +1,181 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2114,
+  "sentences": 200,
+  "paragraphs": 62,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 7.5, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 24 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.3, mean 10.6, longest 24",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "23 runs of three near-identical sentence lengths, budget 25",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 3 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "0 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "15 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "0 sentences open on a wh- word, 0%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.5 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "5 of 21 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [],
+    "rule_of_three": [
+      "Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz, ",
+      "In den zwei Jahren bis November 2026 richtete Telju Fitness über 30 Studios in den Niederl",
+      "Telju Fitness baut Kraftgeräte in drei Linien, dazu Cardiogeräte und Freigewichte für gewe",
+      "Im Cardiobereich liefert Telju Fitness Laufbänder, Ergometer, Crosstrainer, Rudergeräte un",
+      "Zu den Freigewichten gehören Trainingsbänke, Power Racks und Ständer, Kurz- und Langhantel",
+      "Studios in Deutschland, Österreich und der Schweiz kaufen bei Telju Fitness in sechs Schri",
+      "Bei Kraftgeräten gilt sie für Rahmen und tragende Metallstruktur 6 Jahre, für Polster und ",
+      "In den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederl",
+      "Die Mitglieder trainieren dort an Geräten mit dunkelgrauem Gestell, braunem Leder und weiß",
+      "Typische Projekte sind ein Neubau, ein zweiter Standort, ein Umbau oder ein Personal-Train",
+      "Die Hardware für den 24/7-Betrieb kommt über den Partner 247toegang, etwa QR-Scanner und S",
+      "Telju Fitness liefert und montiert die Geräte in Deutschland, Österreich und der Schweiz.",
+      "In Deutschland, Österreich und der Schweiz gibt es keinen Showroom.",
+      "Diese Seite richtet sich an Betreiber gewerblicher Studios in Deutschland, Österreich und ",
+      "Sie einen Standort oder Showroom in Deutschland, Österreich oder der Schweiz wünschen."
+    ],
+    "passive": [],
+    "wh_openers": [],
+    "nominalisations": [
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "fertigung",
+      "genehmigung",
+      "gesellschaft",
+      "gründung",
+      "individualisierung",
+      "kennzeichnung",
+      "kraftübertragung",
+      "lieferung",
+      "nutzungsänderung",
+      "planung",
+      "prägung",
+      "prüfung",
+      "vertriebsgesellschaft"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Wer ist Telju Fitness?",
+      "Telju Fitness in Zahlen",
+      "Welche Kraftgeräte und Cardiogeräte baut Telju Fitness?",
+      "Häufige Fragen zu Telju Fitness",
+      "Verkauft Telju Fitness an Privatpersonen?"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 7.5,
+    "direction": "lower"
+  },
+  "mean_sentence": 10.6,
+  "sd_sentence": 4.3,
+  "longest_sentence": 24,
+  "hard_failures": 1,
+  "pass": false
+}

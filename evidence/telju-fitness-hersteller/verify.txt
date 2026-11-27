@@ -1,0 +1,15 @@
+verify /telju-fitness-hersteller, 2026-11-26 (rendered with SHOW_DRAFTS=1 next dev, port 3417)
+
+H1: "Telju Fitness: Gerätehersteller aus Spanien seit 1985" (primary keyword "telju fitness" first) - PASS, one H1
+Title 55 chars, meta description 150 chars - PASS
+Disclosure: byline "Betrieben von Telju Fitness BeNeLux B.V., einem der verglichenen Hersteller." + footer + body data line naming the operator - PASS
+Internal in-body links (link-map anchors verbatim): /fitnessgeraete-hersteller-vergleich "Telju Fitness im Vergleich mit zehn anderen Herstellern"; /hersteller-mit-individuellen-farben "Hersteller mit individuellen Farben"; /telju-fitness-erfahrungen "Erfahrungen aus Telju-Projekten". Plus /ueber-uns, /kontakt (x2). 6 in-body. The two post targets render as plain text (SmartLink) until those posts publish - expected.
+related export = ["/telju-fitness-erfahrungen", "/hersteller-mit-individuellen-farben"] (link-map)
+Outbound authoritative: Wikipedia Provinz Toledo, ISO 9001, CE-Kennzeichnung (new tab, noopener). telju.de sources list: 5 followed links. No competitor links.
+Images: 7 (/img, manifest alt text, width/height, loading=lazy) for ~2100 words = 1 per ~300 words. Team photo used.
+Tables: 3 JSX tables (no remark-gfm in this repo, so markdown tables were converted to JSX with MAKER_TABLE_CSS)
+Schema: BlogPosting, BreadcrumbList, FAQPage (5 Q) - PASS
+Word count: 2114 lint words incl. FAQ
+Gate: 8/8 Layer 1 blocks pass, attempt 1 (gate-results.json)
+Lint: 1 hard fail (rule of three, 15 lists, all factual lists - Orwell rule 6, same status as sibling post); all else pass, Wiener Sachtextformel 7.4
+npm run build: PASS (draft excluded from production build by design; MDX compiled and rendered 200 in dev)

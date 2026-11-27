@@ -1,0 +1,11 @@
+verify /hersteller-direkt-oder-haendler 2026-11-26
+export const h1 = "Fitnessgeräte direkt vom Hersteller oder über den Händler kaufen?";
+H1 keyword-first: yes (Fitnessgeräte direkt vom Hersteller ...)
+internal links in body: ](/fitnessgeraete-angebote-vergleichen) ](/fitnessgeraete-hersteller-deutschland) ](/fitnessgeraete-hersteller-vergleich) ](/hersteller-fuer-24-7-studios) ](/hersteller-mit-individuellen-farben) 
+  rendered as <a>: /fitnessgeraete-hersteller-vergleich, /fitnessgeraete-hersteller-deutschland; 3 render as text until their targets publish (SmartLink)
+outbound: https://de.wikipedia.org/wiki/Distributionspolitik https://de.wikipedia.org/wiki/Gew%C3%A4hrleistung 
+images: 6, all width/height + loading=lazy: 6
+FAQ: 5 Q/A in faqs export, FAQPage JSON-LD rendered (dev page); ItemList on table; BlogPosting+BreadcrumbList from PostLayout
+draft=true: 1; dates 2026-11-26: 2
+word count (prose, lint): 1849; rendered body incl. cards/table ~4775
+npm run build: pass (12 static pages; draft not prerendered)

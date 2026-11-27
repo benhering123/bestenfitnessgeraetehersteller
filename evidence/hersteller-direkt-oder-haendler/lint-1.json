@@ -1,0 +1,232 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 1844,
+  "sentences": 140,
+  "paragraphs": 38,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.9, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": false,
+      "detail": "longest 28 words, cap 25, 3 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 5.1, mean 13.2, longest 28",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "10 runs of three near-identical sentence lengths, budget 17",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": false,
+      "detail": "2 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": false,
+      "detail": "1 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": false,
+      "detail": "6 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "29 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "1 passive sentences, 1% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "5 sentences open on a wh- word, 4%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.7 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "3 of 22 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [
+      {
+        "sentence": 28,
+        "words": 28,
+        "text": "Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen "
+      },
+      {
+        "sentence": 80,
+        "words": 27,
+        "text": "Ob der Kauf direkt beim Hersteller günstiger ist als ein Händlerrabatt, zeigen erst zwei v"
+      },
+      {
+        "sentence": 119,
+        "words": 28,
+        "text": "Telju Fitness repariert mit eigenen Technikern in den Niederlanden, in Belgien und in den "
+      }
+    ],
+    "fillers": [],
+    "words": [],
+    "phrases": [
+      {
+        "term": "zusätzlich",
+        "line": 13
+      },
+      {
+        "term": "zusätzlich",
+        "line": 59
+      }
+    ],
+    "structures": [],
+    "landing_sentences": [
+      "Stand November 2026."
+    ],
+    "fragments": [
+      "Ja.",
+      "Stand November 2026.",
+      "Der Händler.",
+      "in Moerdijk, Niederlande.",
+      "und 26.",
+      "November 2026."
+    ],
+    "rule_of_three": [
+      "PRIME Fitness verkauft nach Deutschland, Österreich und in die Schweiz über einen Händler,",
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "An Ihren Vertragspartner wenden Sie sich nach der Übergabe, bei Mängeln und wenn ein Gerät",
+      "Gebaut werden die Geräte seit 1985 in zwei Werken in Spanien, in Alcabón und Torrijos.",
+      "Zum Auftrag gehören Lieferung, Montage und Einweisung in Deutschland, Österreich und der S",
+      "Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen ",
+      "Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht.",
+      "Angebot, Lieferung, Montage und Garantie laufen über die Telju Fitness BeNeLux B.V.",
+      "Auf Wunsch plant Telju Fitness die Fläche und baut sie aus, mit Boden, Spiegeln und Beleuc",
+      "Teile, Anfahrt und Arbeitszeit sind darin enthalten.",
+      "Brauchen Sie einen Vertragspartner mit Sitz in Deutschland, Österreich oder der Schweiz, k",
+      "Fünf Hersteller haben eine eigene Gesellschaft in Deutschland und verkaufen zusätzlich übe",
+      "In Deutschland, Österreich und der Schweiz verkauft Gymleco über die Partner Whatmachines ",
+      "Jede Karte nennt den Vertriebsweg und den Vertragspartner, die der Hersteller für Deutschl",
+      "Wo die Geräte gebaut werden, steht unter Herkunft und Fertigung der elf Hersteller.",
+      "Neun der elf Hersteller verkaufen über Händler, Vertriebspartner oder Distributoren, meist",
+      "Eine eigene Gesellschaft in Deutschland haben sechs Hersteller: gym80, Technogym, Matrix F",
+      "DHZ Fitness, Matrix Fitness und Precor erwähnen Finanzierung, nennen aber keine Konditione",
+      "Die Tabelle zeigt Ja, Nein, Teilweise oder Nicht angegeben nach den Websites der Herstelle",
+      "Vergleichbar wird ein Angebot erst mit Lieferung, Montage, Garantie und dem Service an Ihr",
+      "Bitten Sie um ein Angebot, das Lieferung und Montage einzeln ausweist, ebenso Garantie und",
+      "Halten Sie vorher die Adresse Ihres Studios, die Geräteliste und den Eröffnungstermin bere",
+      "Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stan",
+      "gym80, Technogym, Matrix Fitness, Life Fitness und Precor haben eine eigene Gesellschaft i",
+      "Vergleichen Sie deshalb zwei vollständige Angebote für dieselbe Geräteliste, mit Lieferung",
+      "Kaufen Sie direkt beim Hersteller, sind Verkäufer und Garantiegeber dieselbe Firma.",
+      "Telju Fitness repariert mit eigenen Technikern in den Niederlanden, in Belgien und in den ",
+      "Wer ist mein Vertragspartner, mit Firmenname und Sitz?",
+      "Erst mit Lieferung, Montage, Einweisung und Garantie können Sie zwei Angebote gegeneinande"
+    ],
+    "passive": [
+      "Gebaut werden die Geräte seit 1985 in zwei Werken in Spanien, in Alcabón und Torrijos."
+    ],
+    "wh_openers": [
+      "Wer Ihr Vertragspartner ist, entscheidet, an wen Sie sich nach der Übe",
+      "Wo die Geräte gebaut werden, steht unter Herkunft und Fertigung der el",
+      "Wer ist mein Vertragspartner, mit Firmenname und Sitz?",
+      "Wer repariert die Geräte an meiner Adresse, und wie schnell meldet er ",
+      "Was enthält das Angebot außer den Geräten?"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "beleuchtung",
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "fertigung",
+      "finanzierung",
+      "gesellschaft",
+      "gewährleistung",
+      "haftung",
+      "lieferung",
+      "planung",
+      "vertriebsgesellschaft"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness bietet",
+      "Elf Hersteller im Einzelnen: Vertriebsweg und Vertragspartner",
+      "Übersichtstabelle: Direktvertrieb, Händler und Service"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.9,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.2,
+  "sd_sentence": 5.1,
+  "longest_sentence": 28,
+  "hard_failures": 5,
+  "pass": false
+}
