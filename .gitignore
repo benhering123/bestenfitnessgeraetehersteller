@@ -24,3 +24,7 @@ scripts/extract-excalidraw.mjs
 scripts/check-link-map.mjs
 AGENTS.md
 scripts/sync-to-sites.mjs
+
+# Publish runner: knows the paths of all three repos, so it stays local
+ops/publish.mjs
+ops/com.powerhaus.hersteller-sites-publish.plist

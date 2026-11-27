@@ -1,0 +1,91 @@
+{
+  "$comment": "Publish queue for this site. startDate null means not scheduled. An entry is due on its date, or on startDate + offsetDays when date is null. status: queued | published | failed. Ask before changing the order.",
+  "site": "https://xn--bestenfitnessgertehersteller-lnc.de",
+  "startDate": null,
+  "entries": [
+    {
+      "slug": "fitnessgeraete-hersteller-deutschland",
+      "week": 1,
+      "offsetDays": 0,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "service-und-ersatzteile-hersteller",
+      "week": 1,
+      "offsetDays": 3,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessgeraete-hersteller-auswaehlen",
+      "week": 2,
+      "offsetDays": 8,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "hersteller-direkt-oder-haendler",
+      "week": 2,
+      "offsetDays": 11,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "telju-fitness-hersteller",
+      "week": 3,
+      "offsetDays": 16,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "hersteller-mit-individuellen-farben",
+      "week": 4,
+      "offsetDays": 21,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "garantie-fitnessgeraete-hersteller",
+      "week": 4,
+      "offsetDays": 24,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "hersteller-fuer-24-7-studios",
+      "week": 5,
+      "offsetDays": 29,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessgeraete-angebote-vergleichen",
+      "week": 5,
+      "offsetDays": 32,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "lieferzeit-fitnessgeraete-hersteller",
+      "week": 6,
+      "offsetDays": 37,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "hersteller-fuer-boutique-und-pt-studios",
+      "week": 7,
+      "offsetDays": 42,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "telju-fitness-erfahrungen",
+      "week": 7,
+      "offsetDays": 45,
+      "date": null,
+      "status": "queued"
+    }
+  ]
+}
