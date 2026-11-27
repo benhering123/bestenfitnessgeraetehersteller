@@ -1,0 +1,185 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2009,
+  "sentences": 161,
+  "paragraphs": 62,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.9, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 25 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.9, mean 12.5, longest 25",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "14 runs of three near-identical sentence lengths, budget 20",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "1 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "15 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "4 sentences open on a wh- word, 2%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": false,
+      "detail": "2.6 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "5 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": true,
+      "detail": "0 of 18 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "betrieben."
+    ],
+    "rule_of_three": [
+      "Der Vergleich betrifft gewerbliche Studios in Deutschland, Österreich und der Schweiz und ",
+      "Keine Angabe zur Lieferzeit machen gym80, Life Fitness, Matrix Fitness, Panatta, Precor, P",
+      "Die Lieferzeit für Fitnessgeräte besteht aus sechs Phasen: Auftragsbestätigung, Freigabe v",
+      "Precor schreibt, dass eigene Rahmenfarben und weitere Polsterfarben eine längere Lieferzei",
+      "Atlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitness, Matrix Fitness, Panatta, PRI",
+      "Fragen Sie diese Hersteller vor der Bestellung, ob Farben und Logos die Lieferzeit verläng",
+      "Ihr Logo bringt Telju Fitness als Stickerei, Prägung oder Lasergravur an, ohne Aufpreis.",
+      "Telju Fitness rät, die Genehmigung oder Nutzungsänderung zu klären, bevor Sie bestellen.",
+      "Klären Sie dann die Genehmigung oder Nutzungsänderung und terminieren Sie den Mietbeginn u",
+      "Legen Sie neben dem Datum fest, was als Übergabe zählt: Geräte, die montiert sind und die ",
+      "Das gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand Novembe",
+      "Telju Fitness hat kein Büro und keinen Showroom in Deutschland, Österreich und der Schweiz",
+      "Precor gibt an, dass eigene Rahmenfarben und weitere Polsterfarben länger dauern.",
+      "Mietbeginn und Bauarbeiten an Boden, Strom und Lüftung terminieren.",
+      "Verlängern Sonderfarben, Polsterfarben oder ein Logo die Lieferzeit?"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wie lang die Lieferzeit ohne Sonderfarben ist, gibt Precor nicht an.",
+      "Wie groß Ihr Puffer ist, entscheiden Sie selbst.",
+      "Wer montiert die Geräte, und wer trägt bis wann das Risiko für Transpo",
+      "Was passiert, wenn der Termin nicht gehalten wird?"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "bestellung",
+      "ersatzteilversorgung",
+      "eröffnung",
+      "genehmigung",
+      "individualisierung",
+      "inneneinrichtung",
+      "lieferung",
+      "lüftung",
+      "mahnung",
+      "nutzungsänderung",
+      "offenlegung",
+      "planung",
+      "prägung",
+      "rechnung",
+      "rechtsberatung",
+      "verspätung",
+      "wirkung",
+      "änderung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": []
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.9,
+    "direction": "lower"
+  },
+  "mean_sentence": 12.5,
+  "sd_sentence": 4.9,
+  "longest_sentence": 25,
+  "hard_failures": 1,
+  "pass": false
+}

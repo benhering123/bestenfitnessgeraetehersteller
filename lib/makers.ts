@@ -263,13 +263,6 @@ export const COLUMNS: Column[] = [
     if (/Konditionen nicht angegeben|kein konkretes Angebot/.test(v)) return { verdict: "Teilweise", key: "financing_leasing" };
     return null;
   }),
-  column("dach_office", "Standort in DACH", (v) => {
-    if (/^Kein/.test(v)) return { verdict: "Nein", key: "dach_office" };
-    // Every other current value names an office in Germany, Austria or Switzerland.
-    if (/Deutschland|Österreich|Schweiz|\(DE\)|Berlin|Frankfurt|Wien|Unterschleißheim|Neu-Isenburg|Frechen/.test(v))
-      return { verdict: "Ja", key: "dach_office" };
-    return null;
-  }),
   column("price_publication", "Preise", (v) => {
     const from = v.match(/Geräte ab ([\d.]+\s?€)/)?.[1];
     if (from) return { short: `ab ${from} je Gerät`, key: "price_publication" };

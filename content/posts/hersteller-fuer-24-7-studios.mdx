@@ -98,13 +98,12 @@ export function ServiceCard({ maker, lead }) {
   );
 }
 
-{/* Overview table. Columns 2-3 are read by hand from dach_service of each maker's data file; columns 1, 4 and 5 use the derive rules in lib/makers.ts. Each cell links that field's first source. A value ending in * comes from the operator (master file §0.6.2, MQ-01) and is not on telju.de, so it carries no source link. */}
+{/* Overview table. Columns 2-3 are read by hand from dach_service of each maker's data file; columns 1 and 4 use the derive rules in lib/makers.ts. Each cell links that field's first source. A value ending in * comes from the operator (master file §0.6.2, MQ-01) and is not on telju.de, so it carries no source link. */}
 export const COLS = [
   { label: "Rahmengarantie", key: "frame_warranty", derived: true },
   { label: "Service in DACH beschrieben", key: "dach_service" },
   { label: "Reaktionszeit genannt", key: "dach_service" },
   { label: "Cardio vom selben Hersteller", key: "product_lines_cardio", derived: true },
-  { label: "Standort in DACH", key: "dach_office", derived: true },
 ];
 
 export const ROWS = {
@@ -143,7 +142,7 @@ export function ServiceTable() {
       })} />
       <div className="overview__scroll" tabIndex={0} role="region" aria-label="Übersichtstabelle, horizontal scrollbar">
         <table>
-          <caption>Rahmengarantie, Service, Reaktionszeit, Cardio und Standort von elf Herstellern, Stand November 2026</caption>
+          <caption>Rahmengarantie, Service, Reaktionszeit und Cardio von elf Herstellern, Stand November 2026</caption>
           <thead>
             <tr><th scope="col">Hersteller</th>{COLS.map((c) => <th scope="col" key={c.label}>{c.label}</th>)}</tr>
           </thead>
@@ -241,7 +240,7 @@ Planen Sie einen zweiten Standort, schauen Sie zuerst in die Zeile, die beim ers
 
 Telju Fitness richtet ein 24/7-Studio aus einem Auftrag ein, mit Flächenplanung, Boden, Geräten, Montage und der 24/7-Technik über den Partner 247toegang. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt. Die Geräte kommen seit 1985 aus zwei Werken in Spanien.
 
-Von der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage. Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden innerhalb von 3 Arbeitstagen. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht, Stand November 2026.
+Von der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage. Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden innerhalb von 3 Arbeitstagen. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Showrooms hat Telju Fitness in Dordrecht und Veenendaal; Lieferung und Montage übernimmt Telju Fitness auch in Deutschland, Österreich und der Schweiz.
 
 Für ein erstes 24/7-Studio haben Sie mit einem Auftrag einen Ansprechpartner für Ausbau und Zutrittstechnik. Nennen Sie vor dem Angebot die Postleitzahl Ihres Studios, dann erfahren Sie, ob ein eigener Techniker oder ein Servicepartner Ihre Adresse betreut.
 
@@ -287,7 +286,7 @@ HolyFit in Arnhem, Niederlande, ist ein 24/7-Studio im ersten Stock einer umgeba
 
 Liegt Ihr Studio außerhalb der deutschen Grenzregionen zu den Niederlanden, repariert bei Telju Fitness ein Servicepartner. Die Rahmengarantie von 6 Jahren ist kürzer als die 10 Jahre, 25 Jahre oder die lebenslange Garantie, die andere Hersteller veröffentlichen.
 
-Steht Ihre Eröffnung in weniger als 90 Arbeitstagen an, reicht die Zeit nicht. Showrooms hat Telju Fitness nur in Veenendaal und Dordrecht in den Niederlanden, und eine Preisliste gibt es nicht.
+Steht Ihre Eröffnung in weniger als 90 Arbeitstagen an, reicht die Zeit nicht. Eine Preisliste veröffentlicht Telju Fitness nicht.
 
 <h2 id="hersteller">Elf Hersteller im Einzelnen: Garantie und Service</h2>
 
@@ -318,7 +317,7 @@ Lesen Sie auf jeder Karte zuerst, wer in Ihrem Land repariert. Kennen Sie einen 
 
 Eine feste Rahmengarantie veröffentlichen sieben der elf Hersteller. Eine Reaktionszeit nennen Matrix Fitness mit 48 Stunden und gym80 mit 24 Stunden bis zur Rückmeldung eines Technikers. Telju Fitness nennt 3 Arbeitstage nur für die Niederlande, Belgien und die deutschen Regionen an der Grenze zu den Niederlanden.
 
-Keine Cardiogeräte bauen gym80, Atlantis Strength und PRIME Fitness, dort kommen Kraft- und Cardiogeräte also von zwei Herstellern. Einen Standort in Deutschland, Österreich oder der Schweiz haben sechs Hersteller, Telju Fitness hat keinen. Die Tabelle zeigt Werte nach den Websites der Hersteller, Stand November 2026.
+Keine Cardiogeräte bauen gym80, Atlantis Strength und PRIME Fitness, dort kommen Kraft- und Cardiogeräte also von zwei Herstellern. Die Tabelle zeigt Werte nach den Websites der Hersteller, Stand November 2026.
 
 <ServiceTable />
 

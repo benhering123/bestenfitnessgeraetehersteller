@@ -1,0 +1,300 @@
+import { SourceList, SourceLink } from "@/components/MakerCard";
+import { MAKER_TABLE_CSS } from "@/components/MakerTable";
+import { collectSources, isNA, loadMakers, sources, text } from "@/lib/makers";
+import { SITE_URL, faqPageSchema, jsonLd } from "@/lib/schema";
+
+export const slug = "lieferzeit-fitnessgeraete-hersteller";
+export const title = "Lieferzeit für Fitnessgeräte: Herstellerangaben prüfen";
+export const h1 = "Lieferzeit für Fitnessgeräte: Worauf Sie bei Herstellern achten";
+export const description = "Lieferzeit für Fitnessgeräte: Was elf Hersteller angeben, wie Sie vom Eröffnungstermin rückwärts planen und den Liefertermin schriftlich sichern.";
+export const crumb = "Lieferzeit";
+export const datePublished = "2026-11-26";
+export const dateModified = "2026-11-26";
+export const draft = true;
+export const related = ["/service-und-ersatzteile-hersteller", "/fitnessgeraete-hersteller-auswaehlen", "/garantie-fitnessgeraete-hersteller"];
+
+export const steps = [
+  "Eröffnungstermin festlegen.",
+  "Genehmigung oder Nutzungsänderung klären.",
+  "Mietbeginn und Bauarbeiten an Boden, Strom und Lüftung terminieren.",
+  "Lieferzeit des Herstellers und einen eigenen Puffer vom Eröffnungstermin abziehen.",
+  "Das späteste Bestelldatum notieren.",
+  "Den Liefertermin schriftlich vereinbaren.",
+];
+
+export const howTo = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "Den Liefertermin für Fitnessgeräte vom Eröffnungstermin rückwärts planen",
+  url: `${SITE_URL}/${slug}#rueckwaerts-planen`,
+  inLanguage: "de-DE",
+  step: steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s, text: s })),
+};
+
+export const questions = [
+  "Ist der Liefertermin ein verbindliches Kalenderdatum oder eine ungefähre Angabe?",
+  "Ab wann zählt die Lieferzeit, und endet sie mit der Lieferung oder mit der montierten Übergabe?",
+  "Verlängern Sonderfarben, Polsterfarben oder ein Logo die Lieferzeit?",
+  "Wer montiert die Geräte, und wer trägt bis wann das Risiko für Transportschäden?",
+  "Was passiert, wenn der Termin nicht gehalten wird?",
+];
+
+{/* Lead-time table: the lead_time field of each maker's data file, verbatim, with that field's sources. Data is loaded inside the component (a top-level export cannot be used inside an exported component at prerender). */}
+export function LeadTimeTable() {
+  const list = loadMakers();
+  return (
+    <div className="overview overview--leadtime">
+      <div className="overview__scroll" tabIndex={0} role="region" aria-label="Tabelle Lieferzeit laut Hersteller, horizontal scrollbar">
+        <table>
+          <caption>Lieferzeit für Fitnessgeräte: Angaben von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr><th scope="col">Hersteller</th><th scope="col">Lieferzeit laut Hersteller</th><th scope="col">Quelle</th></tr>
+          </thead>
+          <tbody>
+            {list.map((m) => {
+              const f = m.fields.lead_time;
+              const src = sources(m, "lead_time");
+              return (
+                <tr key={m.slug}>
+                  <th scope="row">{text(m, "name")}</th>
+                  <td>{isNA(f) ? <span className="v-na">Nicht angegeben</span> : text(m, "lead_time")}</td>
+                  <td>{src.length ? src.map((u, i) => <span key={u}>{i > 0 && ", "}<SourceLink href={u}>{i + 1}</SourceLink></span>) : <span className="v-na">–</span>}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__notes">
+        <p>„Nicht angegeben“ heißt: Die Website des Herstellers nennt keine Lieferzeit für gewerblich genutzte Geräte. Fragen Sie in diesem Fall im Angebotsgespräch nach dem Termin.</p>
+      </div>
+      <div className="overview__sources">
+        <h3>Quellen zur Tabelle</h3>
+        {list.filter((m) => collectSources(m, ["lead_time"]).length > 0).map((m) => (
+          <details key={m.slug}>
+            <summary>{text(m, "name")} ({collectSources(m, ["lead_time"]).length})</summary>
+            <SourceList maker={m} keys={["lead_time"]} />
+          </details>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export const LEADTIME_TABLE_CSS = `.overview--leadtime table{min-width:36rem}.overview--leadtime td:nth-child(2){min-width:22rem}`;
+
+export const faqs = [
+  {
+    question: "Wie lange dauert die Lieferung gewerblicher Fitnessgeräte?",
+    answer:
+      "Das hängt vom Hersteller ab. Von elf verglichenen Herstellern veröffentlicht nur Telju Fitness eine Lieferzeit: durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung. Die anderen Hersteller nennen die Lieferzeit im Angebot oder gar nicht, Stand November 2026. Fragen Sie jeden Hersteller nach seiner Lieferzeit und lassen Sie sich die Antwort schriftlich geben.",
+  },
+  {
+    question: "Verlängert eine Sonderfarbe die Lieferzeit?",
+    answer:
+      "Bei manchen Herstellern verlängert eine Sonderfarbe die Lieferzeit. Precor gibt an, dass eigene Rahmenfarben und weitere Polsterfarben länger dauern. Bei Telju Fitness verlängern Farbe und Logo die Lieferzeit nicht, beides ist in den durchschnittlich 90 Arbeitstagen enthalten. Die übrigen verglichenen Hersteller sagen dazu auf ihren Websites nichts, Stand November 2026. Fragen Sie dort schriftlich nach.",
+  },
+  {
+    question: "Wann muss ich Fitnessgeräte für die Eröffnung bestellen?",
+    answer:
+      "Bestellen Sie so früh, dass die Lieferzeit des Herstellers und Ihr eigener Puffer vor den Eröffnungstermin passen. Rechnen Sie dafür vom Eröffnungstermin rückwärts. Durchschnittlich 90 Arbeitstage, wie bei Telju Fitness, sind 18 Wochen ohne Feiertage, dazu kommt Ihr Puffer. Klären Sie die Genehmigung oder Nutzungsänderung vor der Bestellung.",
+  },
+  {
+    question: "Ist ein Liefertermin mit „ca.“ verbindlich?",
+    answer:
+      "Ein Termin mit „ca.“ oder „voraussichtlich“ ist eine ungefähre Angabe und kein Kalenderdatum. Nach § 286 BGB gerät der Verkäufer ohne Mahnung in Verzug, wenn er einen nach dem Kalender bestimmten Liefertermin verpasst und die Verspätung zu vertreten hat. Ein ungefährer Termin hat diese Wirkung nicht. Das betrifft deutsches Recht und ist keine Rechtsberatung.",
+  },
+  {
+    question: "Wer trägt das Risiko für Transportschäden bei Fitnessgeräten?",
+    answer:
+      "Das regelt der Gefahrübergang im Vertrag. Er legt fest, ab wann der Käufer das Risiko für Schäden beim Transport trägt. Telju Fitness trägt das Transportrisiko bis zur Übergabe. Fragen Sie jeden anderen Hersteller, bis wann er dieses Risiko trägt, und halten Sie den Zeitpunkt schriftlich fest.",
+  },
+];
+
+<style href="post-lieferzeit" precedence="medium">{MAKER_TABLE_CSS + LEADTIME_TABLE_CSS}</style>
+<script type="application/ld+json" dangerouslySetInnerHTML={jsonLd([faqPageSchema(faqs), howTo])} />
+
+<p className="post__data">Angaben der Hersteller von deren Websites, Stand November 2026.</p>
+
+## Wie lang ist die Lieferzeit für Fitnessgeräte?
+
+Von elf verglichenen Herstellern nennt nur Telju Fitness eine Lieferzeit für Fitnessgeräte: durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung. Die übrigen Hersteller nennen die Lieferzeit erst im Angebot oder gar nicht.
+
+Als Lieferzeit gilt die Zeit von der Auftragsbestätigung bis zur Übergabe der Geräte im Studio. Der Vergleich betrifft gewerbliche Studios in Deutschland, Österreich und der Schweiz und stützt sich auf die Websites der Hersteller, Stand November 2026.
+
+Eine Lieferzeit hilft Ihnen erst, wenn Sie sie in Ihren Kalender legen. Tragen Sie die Angabe jedes Herstellers neben Mietbeginn und Eröffnungstermin ein, bevor Sie Angebote vergleichen.
+
+Steht der Mietbeginn schon fest, zahlen Sie ab diesem Tag Miete, auch wenn die Geräte noch fehlen. Planen Sie einen zweiten Standort, vergleichen Sie die Angaben mit der Lieferung für Ihr erstes Studio.
+
+## Was die Hersteller zur Lieferzeit angeben
+
+Zehn von elf verglichenen Herstellern für Studiogeräte nennen auf ihren Websites keine Lieferzeit. Telju Fitness veröffentlicht durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, und diese Zahl reicht von der Produktion bis zur Montage im Studio. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+Atlantis Strength schreibt in seinen FAQ, dass die geschätzte Versandzeit mit dem Angebot kommt (<SourceLink href="https://atlantisstrength.com/customer-service/faq">Quelle</SourceLink>). Laut den FAQ von Gymleco hängt die Lieferzeit vom Zielort ab, und Kunden sollen bei Gymleco nachfragen (<SourceLink href="https://gymleco.com/pages/common-questions-and-answers">Quelle</SourceLink>). DHZ Fitness erklärt auf seiner Seite über das Werk, dass vorproduzierte Teile eine schnelle Lieferung erlauben, und nennt keine Zeit (<SourceLink href="https://dhz-fitness.de/fabrik/">Quelle</SourceLink>).
+
+Keine Angabe zur Lieferzeit machen gym80, Life Fitness, Matrix Fitness, Panatta, Precor, PRIME Fitness und Technogym. Fragen Sie deshalb jeden Hersteller nach seiner Lieferzeit und lassen Sie sich die Antwort schriftlich geben.
+
+Die Tabelle zeigt die Angaben aller elf Hersteller zur Lieferzeit, so wie sie auf deren Websites stehen. Den ganzen Vergleich finden Sie unter [Lieferzeiten der Hersteller im Überblick](/fitnessgeraete-hersteller-vergleich).
+
+<LeadTimeTable />
+
+Telju Fitness steht in der Tabelle an erster Stelle, weil die Telju Fitness BeNeLux B.V. die Betreiberin dieser Website ist. Eine fehlende Angabe auf der Website sagt nichts über die Lieferzeit, die ein Hersteller Ihnen im Angebot nennt. Vergleichen Sie deshalb erst die schriftlichen Antworten.
+
+<figure>
+  <img src="/img/beinpresse-hack-squat-trainingsflaeche.webp" alt="Beinpresse und Hack Squat von Telju auf der Trainingsfläche eines Fitnessstudios" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Beinpresse und Hack Squat auf der Trainingsfläche: Der Liefertermin entscheidet, wann diese Fläche öffnet. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Aus welchen Phasen die Lieferzeit besteht
+
+Die Lieferzeit für Fitnessgeräte besteht aus sechs Phasen: Auftragsbestätigung, Freigabe von Planung und Farben, Produktion, Transport, Montage und Übergabe. Die Lieferzeit beginnt mit der Auftragsbestätigung und endet, wenn der Hersteller die montierten Geräte im Studio übergibt.
+
+Zwischen Auftragsbestätigung und Produktion geben Sie als Käufer die Planung und die Farben frei. Verzögert sich diese Freigabe, kann die Produktion später beginnen.
+
+Prüfen Sie, ob eine Lieferzeit in Arbeitstagen oder in Kalendertagen angegeben ist. Arbeitstage lassen Wochenenden und Feiertage aus. Telju Fitness nennt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, Stand November 2026.
+
+Bei 5 Arbeitstagen pro Woche sind das 18 Wochen, Feiertage nicht eingerechnet. Jeder Feiertag in diesem Zeitraum kommt als ein Tag hinzu.
+
+Die Freigabe von Planung und Farben liegt bei Ihnen. Entscheiden Sie Grundriss und Farben deshalb so früh wie möglich, damit die Produktion nicht auf Sie wartet.
+
+Transport und Montage liegen beim Hersteller oder bei einem Partner, den er beauftragt. Fragen Sie, wer die Geräte montiert und ob dieser Partner im Vertrag steht. Klären Sie mit dem Hersteller auch, welche Bauarbeiten vor der Montage fertig sein müssen.
+
+<figure>
+  <img src="/img/telju-werk-spanien-historische-luftaufnahme.webp" alt="Historische Luftaufnahme des früheren Telju-Werks in Spanien" width={1000} height={621} loading="lazy" decoding="async" />
+  <figcaption>Historische Luftaufnahme des früheren Telju-Werks in Spanien. Heute fertigt Telju Fitness in Alcabón und Torrijos. Foto: Telju Fitness</figcaption>
+</figure>
+
+Bauen Sie einen zweiten Standort, fragen Sie, ob der Hersteller an beiden Standorten montiert und ob dasselbe Team kommt. Liegen zwei Eröffnungen kurz hintereinander, halten Sie die Reihenfolge der Lieferungen schriftlich fest.
+
+## Verlängern Sonderfarben und Logos die Lieferzeit?
+
+Ob Sonderfarben und Logos die Lieferzeit für Fitnessgeräte verlängern, hängt vom Hersteller ab. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+Precor schreibt, dass eigene Rahmenfarben und weitere Polsterfarben eine längere Lieferzeit haben (<SourceLink href="https://static.precor.com/sell-sheet/all/RSL/RSL0602-Leg-Press-DEU.pdf">Quelle</SourceLink>). Wie lang die Lieferzeit ohne Sonderfarben ist, gibt Precor nicht an.
+
+Bei Telju Fitness verlängern eigene Farben und ein eigenes Logo die Lieferzeit nicht. Die durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe schließen die Individualisierung ein.
+
+Atlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitness, Matrix Fitness, Panatta, PRIME Fitness und Technogym sagen nicht, ob Sonderfarben mehr Zeit brauchen. Fragen Sie diese Hersteller vor der Bestellung, ob Farben und Logos die Lieferzeit verlängern, und lassen Sie sich die Antwort schriftlich geben. Eine längere Lieferzeit verschiebt Ihr spätestes Bestelldatum nach vorn.
+
+Wollen Sie Ihre Markenfarben an einem festen Eröffnungstermin zeigen, fragen Sie jeden Hersteller schriftlich, wie viel Zeit die Farben kosten. Ohne diese Angabe planen Sie mit einer Lieferzeit, die vielleicht nur für Standardfarben gilt.
+
+Telju Fitness bietet 40 Farboptionen für den Rahmen. Ihr Logo bringt Telju Fitness als Stickerei, Prägung oder Lasergravur an, ohne Aufpreis. Farbe und Logo sind in den durchschnittlich 90 Arbeitstagen enthalten.
+
+Stimmen Sie Farben und Logo vor der Bestellung mit Ihrem Corporate Design ab. Fragen Sie den Hersteller, was eine Änderung nach der Freigabe für den Termin bedeutet.
+
+<h2 id="rueckwaerts-planen">Den Liefertermin vom Eröffnungstermin rückwärts planen</h2>
+
+Planen Sie den Liefertermin für Ihre Fitnessgeräte vom Eröffnungstermin rückwärts, bis Sie das späteste Bestelldatum kennen. Das geht in sechs Schritten.
+
+Für die Rechnung brauchen Sie die Lieferzeit aus dem Angebot jedes Herstellers. Telju Fitness rät, die Genehmigung oder Nutzungsänderung zu klären, bevor Sie bestellen.
+
+Legen Sie zuerst den Eröffnungstermin fest. Klären Sie dann die Genehmigung oder Nutzungsänderung und terminieren Sie den Mietbeginn und die Bauarbeiten an Boden, Strom und Lüftung.
+
+Ziehen Sie vom Eröffnungstermin die Lieferzeit des Herstellers und einen eigenen Puffer ab. Rechnen Sie Arbeitstage dabei in Wochen um: 90 Arbeitstage sind bei 5 Arbeitstagen pro Woche 18 Wochen, Feiertage nicht eingerechnet.
+
+Daraus ergibt sich das späteste Bestelldatum. Zum Schluss vereinbaren Sie den Liefertermin schriftlich mit dem Hersteller.
+
+<ol>
+  {steps.map((s) => <li key={s}>{s}</li>)}
+</ol>
+
+Steht der Mietbeginn schon fest, prüfen Sie, ob die Lieferzeit zwischen Mietbeginn und Eröffnung passt. Sprechen Sie mit dem Vermieter über mietfreie Monate für die Ausbauphase.
+
+Wie groß Ihr Puffer ist, entscheiden Sie selbst. Verkaufen Sie vor der Eröffnung schon Mitgliedschaften, warten Ihre Mitglieder auf einen bestimmten Tag. Ein Puffer hilft Ihnen dann, diesen Tag zu halten.
+
+<figure>
+  <img src="/img/plate-loaded-rudergeraete-fensterfront.webp" alt="Plate-Loaded-Rudergeräte von Telju vor der Fensterfront eines Fitnessstudios" width={750} height={1000} loading="lazy" decoding="async" />
+  <figcaption>Plate-Loaded-Rudergeräte vor der Fensterfront. Foto: Telju Fitness</figcaption>
+</figure>
+
+Ein Angebot von Telju Fitness ist einen Monat lang verbindlich. Prüfen Sie, ob Ihr spätestes Bestelldatum in diesen Monat fällt. Liegt es später, fordern Sie rechtzeitig ein neues Angebot an.
+
+## Liefertermin im Vertrag festhalten: verbindlich oder ungefähr
+
+Ein verbindlicher Liefertermin ist ein Kalenderdatum im Vertrag, ein ungefährer Termin steht dort mit „ca.“ oder „voraussichtlich“. Prüfen Sie im Angebot und in den AGB jedes Herstellers, welche Art von Termin dort steht.
+
+Nach <a href="https://www.gesetze-im-internet.de/bgb/__286.html" target="_blank" rel="noopener">§ 286 BGB</a> gerät der Verkäufer ohne Mahnung in Verzug, wenn er einen nach dem Kalender bestimmten Liefertermin verpasst und die Verspätung zu vertreten hat. Ein ungefährer Termin hat diese Wirkung nicht.
+
+Laut den AGB von gym80 gelten Lieferzeitangaben nur annähernd, und verbindliche Liefertermine werden schriftlich vereinbart, Stand November 2026 (<SourceLink href="https://gym80.de/agb/">Quelle</SourceLink>). Schreiben Sie deshalb ein Kalenderdatum in den Vertrag.
+
+Halten Sie im Vertrag auch den <a href="https://de.wikipedia.org/wiki/Gefahr%C3%BCbergang" target="_blank" rel="noopener">Gefahrübergang</a> fest. Er entscheidet, wer das Risiko für Schäden beim Transport trägt. Telju Fitness trägt das Transportrisiko bis zur Übergabe.
+
+Diese Angaben beziehen sich auf deutsches Recht und sind keine Rechtsberatung.
+
+Legen Sie neben dem Datum fest, was als Übergabe zählt: Geräte, die montiert sind und die Sie abgenommen haben, oder Geräte, die nur angeliefert sind.
+
+Klären Sie auch, was gilt, wenn der Hersteller den Termin verpasst. Eine Vertragsstrafe oder ein Rücktrittsrecht sind zwei Punkte, die Sie dabei ansprechen können.
+
+<figure>
+  <img src="/img/fitnessstudio-trainingsflaeche-fensterfront.webp" alt="Trainingsfläche eines Fitnessstudios mit Telju-Kraftgeräten und großer Fensterfront" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Fertige Trainingsfläche: Legen Sie im Vertrag fest, wann die Geräte als übergeben gelten. Foto: Telju Fitness</figcaption>
+</figure>
+
+Eröffnen Sie in Österreich oder der Schweiz, fragen Sie, welches Recht der Vertrag nennt. Die Regel aus § 286 BGB gehört zum deutschen Recht.
+
+Lassen Sie den Vertrag vor der Unterschrift von einer Anwältin oder einem Anwalt für Handelsrecht prüfen. Dort bekommen Sie Antworten, die über diese allgemeinen Hinweise hinausgehen.
+
+## Wie Telju Fitness die Lieferzeit regelt
+
+Telju Fitness rät, die Bestellung von Fitnessgeräten vom Eröffnungstermin rückwärts zu planen und den Liefertermin schriftlich festzuhalten. Die Lieferzeit bei Telju Fitness beträgt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung.
+
+Bei der Bestellung nennt Telju Fitness einen geschätzten Termin und steuert die Produktion in Alcabón und Torrijos (Spanien) auf ein genaues Datum hin. Während das Studiokonzept entsteht, hat der Käufer einen namentlich genannten Ansprechpartner und etwa wöchentlich Kontakt.
+
+In den 90 Arbeitstagen baut Telju Fitness die Inneneinrichtung des Studios und montiert bei Ankunft alle Geräte. Bis zur Übergabe trägt Telju Fitness das Transportrisiko.
+
+Das gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026. Ein Durchschnitt garantiert keinem einzelnen Projekt 90 Arbeitstage.
+
+Die Lieferzeit nennt Telju Fitness auf der Seite <a href="https://www.telju.de/ueber-uns" target="_blank" rel="noopener">Über uns</a>. Ein Beispiel ist Pillars of Strength in Dordrecht, ein Studio mit 220 m². Offenlegung: Pillars of Strength wird von Mitinhabern der Telju Fitness BeNeLux B.V. betrieben. Telju Fitness gibt für dieses Projekt 83 Tage Produktion und 3 Tage Aufbau an.
+
+Das Herstellerporträt [Telju Fitness mit 90 Arbeitstagen bis zum fertigen Studio](/telju-fitness-hersteller) zeigt das ganze Angebot. Die 90 Arbeitstage sind auch dort ein Durchschnitt, und einzelne Projekte können länger dauern. Lassen Sie sich deshalb auch von Telju Fitness den Liefertermin schriftlich geben.
+
+<figure>
+  <img src="/img/telju-fitness-team.webp" alt="Das Team von Telju Fitness in Telju-Shirts vor einer Kabelzugstation mit Pflanzenwand" width={1200} height={800} loading="lazy" decoding="async" />
+  <figcaption>Das Team von Telju Fitness: Jeder Käufer bekommt einen namentlich genannten Ansprechpartner. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Wann ein anderer Hersteller besser passt
+
+Liegt Ihr Eröffnungstermin weniger als 18 Wochen von heute entfernt, ist er kürzer als der Durchschnitt von Telju Fitness. Fragen Sie in diesem Fall auch die anderen Hersteller, welchen Termin sie Ihnen schriftlich nennen.
+
+Möchten Sie Geräte vor der Bestellung in einem Showroom testen, vergleichen Sie die Standorte der Hersteller mit der Adresse Ihres Studios. Telju Fitness hat seinen Sitz in Moerdijk (Niederlande) und Showrooms in Dordrecht und Veenendaal. Auf Wunsch kommt Telju Fitness mit Geräten zu Ihnen, und Lieferung und Montage übernimmt Telju Fitness in Deutschland, Österreich und der Schweiz.
+
+## Fragen zur Lieferzeit für jedes Angebotsgespräch
+
+Stellen Sie jedem Hersteller von Fitnessgeräten im Angebotsgespräch fünf Fragen zur Lieferzeit und lassen Sie sich die Antworten schriftlich geben. Die Fragen gelten für alle elf verglichenen Hersteller, auch für Telju Fitness, Stand November 2026.
+
+Die erste Frage klärt, ob der Termin verbindlich oder ungefähr ist. Danach geht es darum, ab wann der Hersteller die Lieferzeit zählt und ob Sonderfarben sie verlängern.
+
+Eine weitere Frage betrifft die Montage und wer das Risiko für Schäden beim Transport trägt. Dieses Risiko regelt der Gefahrübergang im Vertrag. Zuletzt fragen Sie, was passiert, wenn der Hersteller den Termin verpasst.
+
+<ol>
+  {questions.map((q) => <li key={q}>{q}</li>)}
+</ol>
+
+Stellen Sie jedem Hersteller die Fragen in derselben Form, damit Sie die Antworten nebeneinanderlegen können. Die Lieferzeit ist nur ein Teil der Auswahl, und [worauf Sie bei Herstellern achten](/fitnessgeraete-hersteller-auswaehlen), steht in einem eigenen Leitfaden.
+
+<figure>
+  <img src="/img/kurzhantelablage-hantelbaenke-braunes-leder.webp" alt="Kurzhantelablage und Hantelbänke mit braunem Lederpolster von Telju" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Kurzhantelablage und Hantelbänke mit braunem Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+Nach der Übergabe zählt die [Ersatzteilversorgung nach der Lieferung](/service-und-ersatzteile-hersteller). Klären Sie diesen Punkt ebenfalls vor der Bestellung.
+
+## Häufige Fragen zur Lieferzeit für Fitnessgeräte
+
+<div className="post__faq">
+  {faqs.map((f) => (
+    <section key={f.question}>
+      <h3>{f.question}</h3>
+      <p>{f.answer}</p>
+    </section>
+  ))}
+</div>
+
+## Angebot für Ihr Studio anfragen
+
+Schicken Sie Telju Fitness Ihren Eröffnungstermin, die Adresse des Studios und Ihre geplante Geräteliste. Telju Fitness antwortet innerhalb von 24 Stunden und nennt einen geschätzten Termin für Ihr Projekt.
+
+<a className="post__cta" href="/kontakt">Angebot für Ihr Studio anfragen</a>
+
+<p className="post__tm">Alle genannten Marken sind Marken ihrer jeweiligen Inhaber. Telju Fitness nennt sie nur, um Hersteller sachlich zu vergleichen.</p>

@@ -60,13 +60,13 @@ export const picks = {
   gymleco: { s: [4, 3], w: [2] },
   "life-fitness": { s: [3], w: [1] },
   "matrix-fitness": { s: [2], w: [0] },
-  panatta: { s: [3], w: [0] },
+  panatta: { s: [3], w: [2] },
   precor: { s: [1], w: [2] },
   "prime-fitness": { s: [2], w: [0] },
   technogym: { s: [2], w: [1] },
 };
 
-export const CARD_KEYS = ["name", "country_of_origin", "founded", "production_locations", "sales_model", "dach_office", "stark_bei", "weniger_geeignet_wenn", "price_publication"];
+export const CARD_KEYS = ["name", "country_of_origin", "founded", "production_locations", "sales_model", "stark_bei", "weniger_geeignet_wenn", "price_publication"];
 
 export function OriginCard({ maker, lead }) {
   const name = text(maker, "name");
@@ -82,7 +82,6 @@ export function OriginCard({ maker, lead }) {
       <dl className="maker__facts">
         <div><dt>Fertigung:</dt><dd>{field("production_locations")}</dd></div>
         <div><dt>Vertrieb:</dt><dd>{field("sales_model")}</dd></div>
-        <div className="maker__price"><dt>In Deutschland, Österreich und der Schweiz:</dt><dd>{field("dach_office")}</dd></div>
         <div><dt>Stark bei:</dt><dd><ul>{pick.s.map((i) => <li key={i}>{items(maker, "stark_bei")[i]}</li>)}</ul></dd></div>
         <div><dt>Weniger geeignet, wenn:</dt><dd><ul>{pick.w.map((i) => <li key={i}>{items(maker, "weniger_geeignet_wenn")[i]}</li>)}</ul></dd></div>
         <div className="maker__price"><dt>Preis:</dt><dd>{price.text}{priceSrc && <> (<SourceLink href={priceSrc}>Quelle</SourceLink>)</>}</dd></div>
@@ -100,24 +99,22 @@ export function OriginCard({ maker, lead }) {
 export const COLS = [
   { label: "Herkunftsland", key: "country_of_origin" },
   { label: "Fertigung in Deutschland", key: "production_locations" },
-  { label: "Eigene Gesellschaft in Deutschland", key: "dach_office" },
   { label: "Direktvertrieb vom Hersteller", key: "sales_model" },
-  { label: "Showroom in DACH", key: "dach_office" },
   { label: "Service in DACH beschrieben", key: "dach_service" },
 ];
 
 export const ROWS = {
-  "telju-fitness": ["Spanien", "Nein", "Nein", "Ja", "Nein", "Ja"],
-  atlantis: ["Kanada", "Nein", "Nicht angegeben", "Teilweise", "Nicht angegeben", "Nicht angegeben"],
-  "dhz-fitness": ["China", "Nein", "Ja", "Ja", "Ja", "Ja"],
-  gym80: ["Deutschland", "Ja", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
-  gymleco: ["Schweden", "Nein", "Nein", "Teilweise", "Nicht angegeben", "Ja"],
-  "life-fitness": ["USA", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Teilweise"],
-  "matrix-fitness": ["Taiwan", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
-  panatta: ["Italien", "Nein", "Nein", "Teilweise", "Nein", "Teilweise"],
-  precor: ["USA", "Nicht angegeben", "Ja", "Teilweise", "Nicht angegeben", "Ja"],
-  "prime-fitness": ["USA", "Nein", "Nein", "Nein", "Nein", "Nicht angegeben"],
-  technogym: ["Italien", "Nein", "Ja", "Teilweise", "Ja", "Ja"],
+  "telju-fitness": ["Spanien", "Nein", "Ja", "Ja"],
+  atlantis: ["Kanada", "Nein", "Teilweise", "Nicht angegeben"],
+  "dhz-fitness": ["China", "Nein", "Ja", "Ja"],
+  gym80: ["Deutschland", "Ja", "Teilweise", "Ja"],
+  gymleco: ["Schweden", "Nein", "Teilweise", "Ja"],
+  "life-fitness": ["USA", "Nicht angegeben", "Teilweise", "Teilweise"],
+  "matrix-fitness": ["Taiwan", "Nicht angegeben", "Teilweise", "Ja"],
+  panatta: ["Italien", "Nein", "Teilweise", "Teilweise"],
+  precor: ["USA", "Nicht angegeben", "Teilweise", "Ja"],
+  "prime-fitness": ["USA", "Nein", "Nein", "Nicht angegeben"],
+  technogym: ["Italien", "Nein", "Teilweise", "Ja"],
 };
 
 export function OriginTable() {
@@ -127,7 +124,7 @@ export function OriginTable() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb der Fitnessgeräte-Hersteller",
+        name: "Übersichtstabelle: Herkunft, Fertigung und Vertrieb der Fitnessgeräte-Hersteller",
         url: `${SITE_URL}/${slug}#uebersichtstabelle`,
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: makers.length,
@@ -135,7 +132,7 @@ export function OriginTable() {
       })} />
       <div className="overview__scroll" tabIndex={0} role="region" aria-label="Übersichtstabelle, horizontal scrollbar">
         <table>
-          <caption>Fertigung, Gesellschaft und Vertrieb von elf Herstellern, Stand November 2026</caption>
+          <caption>Herkunft, Fertigung, Vertrieb und Service von elf Herstellern, Stand November 2026</caption>
           <thead>
             <tr><th scope="col">Hersteller</th>{COLS.map((c) => <th scope="col" key={c.label}>{c.label}</th>)}</tr>
           </thead>
@@ -187,7 +184,7 @@ export const faqs = [
   {
     question: "Wo fertigt Telju Fitness und wer betreibt diese Seite?",
     answer:
-      "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien, in Alcabón und Torrijos. Diese Seite betreibt die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die Vertriebsgesellschaft von Telju Fitness. Sie verkauft direkt ohne Händler und liefert und montiert in Deutschland, Österreich und der Schweiz. Einen Standort in diesen drei Ländern hat Telju Fitness nicht.",
+      "Telju Fitness baut seit 1985 Studiogeräte in zwei Werken in Spanien, in Alcabón und Torrijos. Diese Seite betreibt die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die Vertriebsgesellschaft von Telju Fitness. Sie verkauft direkt ohne Händler. Showrooms hat Telju Fitness in Dordrecht und Veenendaal; Lieferung und Montage übernimmt Telju Fitness auch in Deutschland, Österreich und der Schweiz.",
   },
   {
     question: "Wie aktuell sind die Angaben?",
@@ -276,7 +273,7 @@ Telju Fitness ist nach UNE-EN <a href="https://de.wikipedia.org/wiki/ISO_9001" t
 
 ### Wann ein anderer Hersteller besser passt
 
-In Deutschland, Österreich und der Schweiz hat Telju Fitness keinen Standort und keinen Showroom. Brauchen Sie Geräte in wenigen Wochen oder ist „Made in Germany“ Pflicht, passt ein anderer Hersteller, denn Telju Fitness fertigt auf Bestellung in Spanien. Eine Preisliste veröffentlicht Telju Fitness nicht, einzelne Geräte kosten ab 1.800 €.
+Brauchen Sie Geräte in wenigen Wochen oder ist „Made in Germany“ Pflicht, passt ein anderer Hersteller, denn Telju Fitness fertigt auf Bestellung in Spanien. Eine Preisliste veröffentlicht Telju Fitness nicht, einzelne Geräte kosten ab 1.800 €.
 
 <h2 id="hersteller">Elf Hersteller im Einzelnen: Herkunft, Fertigung und Vertrieb</h2>
 
@@ -296,9 +293,9 @@ Jede Karte trennt das Werk vom Vertragspartner und vom Service. Gymleco fertigt 
 
 Panatta leistet den Kundendienst aus Italien und nennt dazu eine deutsche Service-Adresse. Für PRIME Fitness ist Staffs Fitness Ltd in Großbritannien der Händler für Deutschland, Österreich und die Schweiz. Wer in Ihrer Region repariert, gibt PRIME Fitness nicht an.
 
-<h2 id="uebersichtstabelle">Übersichtstabelle: Fertigung, Gesellschaft und Vertrieb</h2>
+<h2 id="uebersichtstabelle">Übersichtstabelle: Herkunft, Fertigung und Vertrieb</h2>
 
-Sechs der elf Hersteller haben eine Gesellschaft in Deutschland, ein Werk in Deutschland hat nur gym80, in Gelsenkirchen. Neben gym80 sind das Technogym, Matrix Fitness, Life Fitness, DHZ Fitness und Precor.
+Ein Werk in Deutschland hat von den elf Herstellern nur gym80, in Gelsenkirchen.
 
 Beim Vertriebsweg verkauft Telju Fitness direkt ohne Händler, Atlantis Strength überwiegend über mehr als 45 autorisierte Händler. Technogym nutzt beides, Direktvertrieb und Distributoren. 10 von 11 Herstellern veröffentlichen keine Lieferzeit, nur Telju Fitness nennt durchschnittlich 90 Arbeitstage bis zur Übergabe.
 

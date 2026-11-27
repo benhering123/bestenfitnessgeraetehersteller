@@ -1,0 +1,17 @@
+verify /lieferzeit-fitnessgeraete-hersteller, 2026-11-27
+
+PASS H1 keyword-first: "Lieferzeit für Fitnessgeräte: Worauf Sie bei Herstellern achten" (one H1, PostLayout)
+PASS title 54 chars, description 145 chars, keyword-first
+PASS internal links in body: 4 link-map anchors verbatim + /kontakt CTA; related = link-map related (3)
+PASS outbound authoritative: 2 (§ 286 BGB, Wikipedia Gefahrübergang), target _blank rel noopener
+PASS competitor sources: 5 SourceLinks (Atlantis Strength, Gymleco, DHZ Fitness, Precor, gym80), rel "nofollow noopener", new tab; telju.de followed
+PASS table: JSX lead-time table of 11 makers from data/manufacturers lead_time, "Nicht angegeben" footnote, data loaded inside the component
+PASS images: 6 from pool site=hersteller, manifest alt, width/height, lazy, decoding async
+PASS FAQ 5 Q/A with FAQPage JSON-LD; HowTo (6 steps); BlogPosting + BreadcrumbList from layout; check-schema PASS
+PASS word count: 2,019 lint words incl. FAQ and lists
+PASS gate: 8/8 Layer 1 blocks pass on first attempt, 0 escalated
+NOTE lint: 1 hard check open after two rounds: "no rule of three" (15 hits, sourced lists); Wiener 9.0 (cap 9), longest sentence 25 (cap 25)
+PASS Telju 90 Arbeitstage always as "durchschnittlich"; no claim Telju always meets its date; no "no site in DACH" sentence (rule 2026-11-27)
+PASS draft = true; dev render with SHOW_DRAFTS=1 returned 200, robots noindex,nofollow
+PASS npm run build exit 0
+FAIL SHOW_DRAFTS=1 npm run build: prerender error in content/posts/hersteller-fuer-24-7-studios.mdx:127 ("reading 'derive'"), another agent's file during the DACH-column change; the same command passed earlier today with this post included

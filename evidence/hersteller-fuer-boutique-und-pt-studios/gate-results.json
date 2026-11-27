@@ -1,0 +1,373 @@
+{
+ "page": "/hersteller-fuer-boutique-und-pt-studios",
+ "date": "2026-11-27",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2; budgets are ceilings",
+ "sections": [
+  {
+   "h2": "Welcher Fitnessgeräte-Hersteller passt zu einem Boutique- oder PT-Studio?",
+   "layer1": "Für ein Boutique- oder PT-Studio wählen Sie den Fitnessgeräte-Hersteller zuerst nach seinen Bedingungen für kleine Aufträge und erst danach nach dem Preis. Mit wenigen Geräten blockiert ein defektes Gerät einen großen Teil Ihrer Trainingsfläche. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.\n\nPrüfen Sie bei jedem Hersteller vier Punkte. Kosten Farbe und Logo bei wenigen Geräten einen Aufpreis? Was kostet die Planung bei einem kleinen Auftrag? Ab welchem Auftragswert bietet der Hersteller Leasing an? Wer repariert an der Adresse Ihres Studios?",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Für ein Boutique- oder PT-Studio wählen Sie den Fitnessgeräte-Hersteller zuerst nach seinen Bedingungen für kleine Aufträge und erst danach nach dem Preis."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 88,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Boutique- oder PT-Studio",
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "definitional (PSB)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Schnell wählen: Welcher Hersteller passt zu Ihrem Boutique- oder PT-Studio?",
+   "layer1": "Für ein kleines Budget mit Farbe und Logo auf wenigen Geräten passt Telju Fitness. Der Mindestauftrag ist dort ein Gerät, und Farbe und Logo kosten keinen Aufpreis. Rahmen- und Polsterfarben nach Corporate Design veröffentlichen auch gym80, Panatta mit über 2.000 Farbkombinationen und Atlantis Strength mit 13 Rahmenfarben.\n\nEine kostenlose Planung bieten DHZ Fitness mit der 3D-Software GymDesigner, Gymleco mit einem 3D-Layout und Life Fitness mit einem Grundriss auf Anfrage. Eine Garantie mit Anfahrt und Arbeitszeit und ein Reaktionszeitfenster von 48 Stunden nennt Matrix Fitness, Technogym nennt Support rund um die Uhr. Leasing für Unternehmen nennen Technogym und Telju Fitness, Telju Fitness ab 10.000 € Auftragswert. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Für ein kleines Budget mit Farbe und Logo auf wenigen Geräten passt Telju Fitness."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 116,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Panatta",
+      "Atlantis Strength",
+      "DHZ Fitness",
+      "GymDesigner",
+      "Gymleco",
+      "Life Fitness",
+      "Technogym",
+      "Stand November 2026",
+      "Matrix Fitness"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 1,
+   "note": ""
+  },
+  {
+   "h2": "Was Telju Fitness bietet",
+   "layer1": "Telju Fitness gestaltet Farbe und Logo schon ab einem Gerät ohne Aufpreis und passt damit zu Studios, die wenige Geräte kaufen. Nach Angabe der Telju Fitness BeNeLux B.V. verlängern Farbe und Logo die Lieferzeit nicht.\n\nTelju Fitness verkauft direkt, ohne Händler. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt. Die Geräte fertigt Telju Fitness seit 1985 in eigenen Werken in Spanien.\n\nEinzelne Geräte gibt es laut telju.de ab 1.800 €. Leasing bietet Telju Fitness ab 10.000 € Auftragswert an, und die professionelle 3D-Planung kostet 1.500 €. Von der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage, und jeder Kunde hat einen festen Ansprechpartner. Lieferung und Montage übernimmt Telju Fitness auch in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Telju Fitness gestaltet Farbe und Logo schon ab einem Gerät ohne Aufpreis und passt damit zu Studios, die wenige Geräte kaufen."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 127,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "Telju Fitness BeNeLux B.V.",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first → recommendation fuel"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Elf Hersteller im Einzelnen: Individualisierung, Planung und Service",
+   "layer1": "Von den elf Herstellern veröffentlicht nur Telju Fitness eine Mindestbestellung und sagt, dass Farbe und Logo schon ab einem Gerät keinen Aufpreis kosten. Gymleco nennt 10 % Aufpreis für Sonderfarben am Rahmen, die übrigen neun Hersteller geben keinen Aufpreis an. Panatta veröffentlicht über 2.000 Farbkombinationen für Rahmen und Polster, Atlantis Strength 13 Rahmenfarben.\n\nEin kostenloses Layout oder einen kostenlosen Grundriss bieten DHZ Fitness, Gymleco und Life Fitness. Bei DHZ Fitness kommt der erste Entwurf aus der Software GymDesigner 1 bis 3 Tage nach Eingang des Grundrisses.\n\nMatrix Fitness nennt ein Reaktionszeitfenster von 48 Stunden, Precor einen deutschen Kundendienst. PRIME Fitness nennt für diese Länder nur den Händler Staffs Fitness Ltd in Großbritannien. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Von den elf Herstellern veröffentlicht nur Telju Fitness eine Mindestbestellung und sagt, dass Farbe und Logo schon ab einem Gerät keinen Aufpreis kosten."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 123,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "Gymleco",
+      "Panatta",
+      "Atlantis Strength",
+      "DHZ Fitness",
+      "GymDesigner",
+      "Life Fitness",
+      "Matrix Fitness",
+      "Precor",
+      "PRIME Fitness",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Übersichtstabelle: Farbe, Logo, Planung und Leasing",
+   "layer1": "Einen Aufpreis für Farbe oder Logo nennt nur Gymleco, mit 10 % für Sonderfarben am Rahmen. Telju Fitness berechnet für Farbe und Logo keinen Aufpreis, die übrigen neun Hersteller machen dazu keine Angabe.\n\nEin kostenloses Layout oder einen kostenlosen Grundriss veröffentlichen DHZ Fitness, Gymleco und Life Fitness. Bei Telju Fitness ist der Gym-Konfigurator im Browser kostenlos, die professionelle 3D-Planung kostet 1.500 €.\n\nEin Leasing- oder Finanzierungsangebot für Unternehmen nennen Telju Fitness und Technogym. DHZ Fitness, Matrix Fitness und Precor erwähnen eine Finanzierung ohne Konditionen. Die Tabelle zeigt die Angaben der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Einen Aufpreis für Farbe oder Logo nennt nur Gymleco, mit 10 % für Sonderfarben am Rahmen."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 94,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Gymleco",
+      "Telju Fitness",
+      "DHZ Fitness",
+      "Life Fitness",
+      "Technogym",
+      "Matrix Fitness",
+      "Precor",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 1,
+   "note": "Draft failed entity_consistency against the derived financing column (Precor missing, 'Konditionen nennt nur Telju'). Recomposed once; passed."
+  },
+  {
+   "h2": "Worauf kommt es bei kleinen Aufträgen an?",
+   "layer1": "Bei kleinen Aufträgen hängen Aufpreis und Planungskosten an der Auftragssumme, sagt Ben Heringhaus, CEO von Telju Fitness Deutschland. Telju Fitness rechnet die 3D-Planung von 1.500 € bei Bestellungen über 50.000 € voll an, darunter 1.000 €. Gymleco nennt 10 % Aufpreis für Sonderfarben am Rahmen, die anderen Hersteller außer Telju Fitness veröffentlichen ihre Aufpreise nicht.\n\nAuch Leasing kann an einer Mindestsumme hängen. Telju Fitness least ab 10.000 € Auftragswert, Technogym veröffentlicht keine Mindestsumme.\n\nNach Heringhaus wiegt ein defektes Gerät in einem kleinen Studio schwerer, weil es einen großen Teil der Fläche blockiert. Fragen Sie deshalb vor dem Vertrag, wer an Ihrer Adresse repariert und in welcher Frist. Matrix Fitness nennt ein Reaktionszeitfenster von 48 Stunden, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Bei kleinen Aufträgen hängen Aufpreis und Planungskosten an der Auftragssumme, sagt Ben Heringhaus, CEO von Telju Fitness Deutschland."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 118,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Ben Heringhaus",
+      "Telju Fitness",
+      "Gymleco",
+      "Technogym",
+      "Matrix Fitness",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Fragen für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Hersteller vor dem Vertrag dieselben fünf Fragen zu Aufpreis, Mindestbestellung, Planung, Leasing und Service, und lassen Sie sich die Antworten schriftlich geben. Bei wenigen Geräten fällt jeder Aufpreis stärker ins Gewicht als bei einem großen Studio.\n\nNennen Sie in jeder Anfrage die Zahl der Geräte, Ihre Wunschfarben und die Adresse des Studios. Dann vergleichen Sie die Angebote Punkt für Punkt. Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stellen Sie jedem Hersteller vor dem Vertrag dieselben fünf Fragen zu Aufpreis, Mindestbestellung, Planung, Leasing und Service, und lassen Sie sich die Antworten schriftlich geben."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 78,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  }
+ ],
+ "summary": {
+  "blocks": 7,
+  "passed": 7,
+  "recomposed_once": 2,
+  "escalated": 0
+ },
+ "rerun": "2026-11-27: Layer 1 of H2 2, 3, 4, 5 edited for the NEW no-DACH-location rule; re-gated, all pass."
+}

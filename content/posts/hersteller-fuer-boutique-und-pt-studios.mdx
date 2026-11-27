@@ -1,0 +1,408 @@
+import { QuickPick } from "@/components/QuickPick";
+import { MAKER_CARD_CSS, SourceList, SourceLink, CorrectionLine } from "@/components/MakerCard";
+import { MAKER_TABLE_CSS } from "@/components/MakerTable";
+import { COLUMNS, collectSources, description as makerDescription, isNA, items, loadMakers, priceLine, sources, text } from "@/lib/makers";
+import { SITE_URL, faqPageSchema, jsonLd } from "@/lib/schema";
+
+export const slug = "hersteller-fuer-boutique-und-pt-studios";
+export const title = "Fitnessgeräte-Hersteller für Boutique- und PT-Studios";
+export const h1 = "Fitnessgeräte-Hersteller für Boutique- und PT-Studios im Vergleich";
+export const description = "Fitnessgeräte-Hersteller für Boutique- und PT-Studios: Farbe, Logo, Planung, Leasing und Service bei kleinen Aufträgen. Elf Marken mit Quellen.";
+export const crumb = "Hersteller für Boutique- und PT-Studios";
+export const datePublished = "2026-11-26";
+export const dateModified = "2026-11-26";
+export const draft = true;
+export const related = ["/fitnessgeraete-hersteller-deutschland", "/hersteller-direkt-oder-haendler", "/hersteller-mit-individuellen-farben"];
+
+export const makers = loadMakers();
+
+export const quickRows = [
+  {
+    type: "Boutique-Studio mit eigenem Corporate Design auf den Geräten",
+    need: "Rahmen- und Polsterfarben, Nähte und Logo nach Wunsch",
+    makers: [
+      { slug: "gym80", basis: "stark_bei:4" },
+      { slug: "panatta", basis: "stark_bei:1" },
+      { slug: "atlantis", basis: "stark_bei:3" },
+    ],
+  },
+  {
+    type: "PT-Studio mit wenigen Geräten und eigenem Look",
+    need: "Farbe und Logo ohne Aufpreis schon ab einem Gerät",
+    makers: [{ slug: "telju-fitness", basis: "stark_bei:0" }],
+  },
+  {
+    type: "Studio, das den Grundriss vor dem Kauf planen lassen will",
+    need: "Kostenloses 3D-Layout oder ein schneller erster Entwurf",
+    makers: [
+      { slug: "dhz-fitness", basis: "stark_bei:2" },
+      { slug: "gymleco", basis: "stark_bei:3" },
+      { slug: "life-fitness", basis: "stark_bei:4" },
+    ],
+  },
+  {
+    type: "PT-Studio, das bei einem Ausfall rasch Hilfe braucht",
+    need: "Garantie mit Anfahrt und Arbeitszeit, Reaktionszeit oder Support rund um die Uhr",
+    makers: [
+      { slug: "matrix-fitness", basis: "stark_bei:3" },
+      { slug: "technogym", basis: "stark_bei:1" },
+    ],
+  },
+  {
+    type: "Studio, das die Geräte leasen oder finanzieren will",
+    need: "Finanzierung oder Leasing direkt beim Hersteller",
+    makers: [
+      { slug: "technogym", basis: "stark_bei:4" },
+      { slug: "telju-fitness", basis: "stark_bei:3" },
+    ],
+  },
+];
+
+
+{/* Card picks: the stark_bei and weniger_geeignet_wenn items about customisation, planning, financing and service. */}
+
+export function SmallStudioCard({ maker, lead }) {
+  const CARD_KEYS = ["name", "country_of_origin", "founded", "customisation", "planning_turnkey", "dach_service", "stark_bei", "weniger_geeignet_wenn", "price_publication"];
+  const picks = {
+    "telju-fitness": { s: [0, 3], w: [2, 3] },
+    atlantis: { s: [3], w: [2] },
+    "dhz-fitness": { s: [2, 1], w: [2] },
+    gym80: { s: [4], w: [1] },
+    gymleco: { s: [3, 4], w: [1] },
+    "life-fitness": { s: [4, 3], w: [3] },
+    "matrix-fitness": { s: [2], w: [1] },
+    panatta: { s: [1, 3], w: [2] },
+    precor: { s: [1], w: [1] },
+    "prime-fitness": { s: [0], w: [0, 2] },
+    technogym: { s: [4, 2], w: [0] },
+  };
+  const name = text(maker, "name");
+  const pick = picks[maker.slug];
+  const price = priceLine(maker);
+  const priceSrc = sources(maker, "price_publication")[0];
+  const id = `hersteller-${maker.slug}`;
+  const field = (key) => (isNA(maker.fields[key]) ? "Nicht angegeben" : text(maker, key));
+  return (
+    <article className={lead ? "maker maker--lead" : "maker"} aria-labelledby={id}>
+      <h3 className="maker__name" id={id}>{name}</h3>
+      <p className="maker__desc">{makerDescription(maker)}</p>
+      <dl className="maker__facts">
+        <div><dt>Individualisierung:</dt><dd>{field("customisation")}</dd></div>
+        <div className="maker__price"><dt>Planung:</dt><dd>{field("planning_turnkey")}</dd></div>
+        <div><dt>Service in DACH:</dt><dd>{field("dach_service")}</dd></div>
+        <div><dt>Stark bei:</dt><dd><ul>{pick.s.map((i) => <li key={i}>{items(maker, "stark_bei")[i]}</li>)}</ul></dd></div>
+        <div><dt>Weniger geeignet, wenn:</dt><dd><ul>{pick.w.map((i) => <li key={i}>{items(maker, "weniger_geeignet_wenn")[i]}</li>)}</ul></dd></div>
+        <div className="maker__price"><dt>Preis:</dt><dd>{price.text}{priceSrc && <> (<SourceLink href={priceSrc}>Quelle</SourceLink>)</>}</dd></div>
+      </dl>
+      <details className="maker__more">
+        <summary>Quellen ({collectSources(maker, CARD_KEYS).length})</summary>
+        <SourceList maker={maker} keys={CARD_KEYS} />
+      </details>
+      <CorrectionLine maker={maker} />
+    </article>
+  );
+}
+
+{/* Overview table. Columns 1-4 are read by hand from customisation and planning_turnkey of each maker's data file; column 5 uses the derive rule in lib/makers.ts. Each cell links that field's first source. */}
+export function SmallStudioTable() {
+  const makers = loadMakers();
+  const COLS = [
+    { label: "Rahmenfarbe nach Wunsch", key: "customisation" },
+    { label: "Logo auf dem Gerät", key: "customisation" },
+    { label: "Aufpreis für Farbe oder Logo", key: "customisation" },
+    { label: "Kostenlose Planung", key: "planning_turnkey" },
+    { label: "Finanzierung oder Leasing beim Hersteller", key: "financing_leasing", derived: true },
+  ];
+  const ROWS = {
+    "telju-fitness": ["Ja", "Ja", "Nein", "Teilweise"],
+    atlantis: ["Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+    "dhz-fitness": ["Teilweise", "Ja", "Nicht angegeben", "Ja"],
+    gym80: ["Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+    gymleco: ["Ja", "Nicht angegeben", "Ja: 10 % für Sonderfarben", "Ja"],
+    "life-fitness": ["Auf Anfrage", "Nicht angegeben", "Nicht angegeben", "Ja"],
+    "matrix-fitness": ["Teilweise", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+    panatta: ["Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+    precor: ["Ja", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+    "prime-fitness": ["Nicht angegeben", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+    technogym: ["Auf Anfrage", "Auf Anfrage", "Nicht angegeben", "Nicht angegeben"],
+  };
+  function cellValue(m, i) {
+    const col = COLS[i];
+    if (!col.derived) return ROWS[m.slug][i];
+    const cell = COLUMNS.find((c) => c.key === col.key).derive(m);
+    return [cell.verdict, cell.short].filter(Boolean).join(": ");
+  }
+  const keys = ["name", ...new Set(COLS.map((c) => c.key))];
+  return (
+    <div className="overview">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Übersichtstabelle: Farbe, Logo, Planung und Leasing der Fitnessgeräte-Hersteller für Boutique- und PT-Studios",
+        url: `${SITE_URL}/hersteller-fuer-boutique-und-pt-studios#uebersichtstabelle`,
+        itemListOrder: "https://schema.org/ItemListUnordered",
+        numberOfItems: makers.length,
+        itemListElement: makers.map((m, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Organization", name: text(m, "name"), url: sources(m, "name")[0] } })),
+      })} />
+      <div className="overview__scroll" tabIndex={0} role="region" aria-label="Übersichtstabelle, horizontal scrollbar">
+        <table>
+          <caption>Farbe, Logo, Aufpreis, Planung und Leasing von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr><th scope="col">Hersteller</th>{COLS.map((c) => <th scope="col" key={c.label}>{c.label}</th>)}</tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => (
+              <tr key={m.slug}>
+                <th scope="row">{text(m, "name")}</th>
+                {COLS.map((c, i) => {
+                  const v = cellValue(m, i);
+                  const src = sources(m, c.key)[0];
+                  const plain = v.startsWith("Nicht angegeben") || !src;
+                  return <td key={i}>{plain ? <span className={v.startsWith("Nicht angegeben") ? "v-na" : undefined}>{v}</span> : <SourceLink href={src}>{v}</SourceLink>}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__notes">
+        <p>„Nicht angegeben“ heißt: Die Website des Herstellers nennt den Wert nicht. „Teilweise“ heißt bei der Rahmenfarbe: Der Hersteller bietet eine feste Auswahl je Serie, aber keine Farbe nach Wunsch. Bei der Planung heißt „Teilweise“: Ein Werkzeug ist kostenlos, die professionelle Planung kostet Geld. „Auf Anfrage“ heißt: Der Hersteller nennt die Möglichkeit, aber keine Auswahl. Beim Leasing heißt „Teilweise“: Der Hersteller erwähnt eine Finanzierung, nennt aber kein konkretes Angebot oder keine Konditionen.</p>
+      </div>
+      <div className="overview__sources">
+        <h3>Quellen zur Tabelle</h3>
+        {makers.map((m) => (
+          <details key={m.slug}>
+            <summary>{text(m, "name")} ({collectSources(m, keys).length})</summary>
+            <SourceList maker={m} keys={keys} />
+          </details>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+{/* FAQ answers also feed the FAQPage schema. */}
+export const faqs = [
+  {
+    "question": "Gibt es bei Telju Fitness eine Mindestbestellung?",
+    "answer": "Der Mindestauftrag bei Telju Fitness ist ein Gerät. Einzelne Geräte gibt es laut telju.de ab 1.800 €. Für ein PT-Studio rät Telju Fitness als Erfahrungswert zu einem Budget ab etwa 10.000 €. Eine Preisliste gibt es nicht. Den genauen Preis nennt das Angebot, und es bleibt einen Monat verbindlich."
+  },
+  {
+    "question": "Kosten Farbe und Logo bei wenigen Geräten einen Aufpreis?",
+    "answer": "Bei Telju Fitness kosten Farbe und Logo auch bei einem einzigen Gerät keinen Aufpreis. Gymleco nennt 10 % Aufpreis für Sonderfarben am Rahmen. Die übrigen neun Hersteller veröffentlichen nicht, ob ein Aufpreis anfällt, Stand November 2026. Fragen Sie im Angebot danach und lassen Sie den Betrag je Gerät ausweisen."
+  },
+  {
+    "question": "Was kostet die Planung für ein kleines Studio?",
+    "answer": "Bei Telju Fitness ist der Gym-Konfigurator im Browser kostenlos, die professionelle 3D-Planung kostet 1.500 €. Bei Bestellungen über 50.000 € rechnet Telju Fitness den vollen Betrag an, darunter 1.000 €. DHZ Fitness, Gymleco und Life Fitness bieten ein kostenloses Layout. Die übrigen Hersteller veröffentlichen keine Kosten für eine Planung, Stand November 2026."
+  },
+  {
+    "question": "Kann ein PT-Studio Geräte leasen?",
+    "answer": "Ja, ein PT-Studio kann als Unternehmen bei Telju Fitness ab 10.000 € Auftragswert leasen. Im 50/50-Modell zahlen Sie 50 % an und den Rest in festen Monatsraten, ohne Bonitätsprüfung. Alternativ gibt es ein Finanzierungsleasing über einen Partner, auch für individuell gestaltete Geräte. Technogym nennt Leasing für Unternehmen, veröffentlicht aber keine Konditionen."
+  },
+  {
+    "question": "Wie lange dauert die Einrichtung eines Boutique-Studios mit Telju Fitness?",
+    "answer": "Telju Fitness übergibt ein Studio durchschnittlich 90 Arbeitstage nach der Auftragsbestätigung, mit Individualisierung, Lieferung und Montage. Ein Boutique-Studio mit 80 m² eröffnete nach einem Erfahrungswert von Telju Fitness innerhalb von 90 Arbeitstagen. Nach Angabe der Telju Fitness BeNeLux B.V. verlängern Farbe und Logo die Lieferzeit nicht. Rechnen Sie von Ihrem Eröffnungstermin 90 Arbeitstage zurück."
+  }
+];
+
+<style href="post-boutique-pt" precedence="medium">{MAKER_CARD_CSS + MAKER_TABLE_CSS}</style>
+<script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqPageSchema(faqs))} />
+
+<p className="post__data">Daten der Fitnessgeräte-Hersteller von deren Websites, Stand November 2026.</p>
+
+## Welcher Fitnessgeräte-Hersteller passt zu einem Boutique- oder PT-Studio?
+
+Für ein Boutique- oder PT-Studio wählen Sie den Fitnessgeräte-Hersteller zuerst nach seinen Bedingungen für kleine Aufträge und erst danach nach dem Preis. Mit wenigen Geräten blockiert ein defektes Gerät einen großen Teil Ihrer Trainingsfläche. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+Prüfen Sie bei jedem Hersteller vier Punkte. Kosten Farbe und Logo bei wenigen Geräten einen Aufpreis? Was kostet die Planung bei einem kleinen Auftrag? Ab welchem Auftragswert bietet der Hersteller Leasing an? Wer repariert an der Adresse Ihres Studios?
+
+Für Ihr erstes PT-Studio kaufen Sie wenige Geräte und kennen noch keinen Techniker in der Region. Fragen Sie deshalb zuerst nach der Mindestbestellung und danach, wer an Ihrer Adresse repariert.
+
+Ziehen Sie mit Ihrem PT-Studio auf eine größere Fläche um, wissen Sie schon, welche Geräte Ihre Kunden nutzen. Dann zählt, ob neue Geräte in Farbe und Logo zu den vorhandenen passen und ob der Hersteller auch die neue Adresse betreut.
+
+Als <a href="https://de.wikipedia.org/wiki/Personal_Trainer" target="_blank" rel="noopener">Personal Trainer</a> planen Sie jeden Termin um bestimmte Geräte herum. Fällt eines davon aus, ändern Sie den Plan vor den Augen Ihres Kunden. Für andere Studiotypen finden Sie die passenden Marken im [Vergleich der elf Hersteller](/fitnessgeraete-hersteller-vergleich).
+
+<figure>
+  <img src="/img/logo-stickerei-lederpolster.webp" alt="Gesticktes Studio-Logo auf braunem Lederpolster, gefertigt von Telju" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Gesticktes Studio-Logo auf einem Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+<h2 id="schnell-waehlen">Schnell wählen: Welcher Hersteller passt zu Ihrem Boutique- oder PT-Studio?</h2>
+
+Für ein kleines Budget mit Farbe und Logo auf wenigen Geräten passt Telju Fitness. Der Mindestauftrag ist dort ein Gerät, und Farbe und Logo kosten keinen Aufpreis. Rahmen- und Polsterfarben nach Corporate Design veröffentlichen auch gym80, Panatta mit über 2.000 Farbkombinationen und Atlantis Strength mit 13 Rahmenfarben.
+
+Eine kostenlose Planung bieten DHZ Fitness mit der 3D-Software GymDesigner, Gymleco mit einem 3D-Layout und Life Fitness mit einem Grundriss auf Anfrage. Eine Garantie mit Anfahrt und Arbeitszeit und ein Reaktionszeitfenster von 48 Stunden nennt Matrix Fitness, Technogym nennt Support rund um die Uhr. Leasing für Unternehmen nennen Technogym und Telju Fitness, Telju Fitness ab 10.000 € Auftragswert. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+<QuickPick rows={quickRows} caption="Schnell wählen: Studiotyp und passende Hersteller für Boutique- und PT-Studios, Stand November 2026" />
+
+In jeder Zeile stehen die Hersteller, deren Angaben auf ihrer Website zu diesem Bedarf passen. Telju Fitness steht in zwei Zeilen, beim kleinen Budget und beim Leasing.
+
+Für Ihr erstes PT-Studio lesen Sie zuerst die Zeile zum kleinen Budget, weil dort die Mindestbestellung steht. Wollen Sie die Geräte nicht auf einmal bezahlen, folgt die Zeile zum Leasing.
+
+Bei einem Umzug auf eine größere Fläche beginnen Sie mit der Zeile zur Planung. Mit dem Grundriss der neuen Fläche bekommen Sie bei DHZ Fitness laut Hersteller 1 bis 3 Tage nach Eingang einen ersten Entwurf.
+
+## Was Telju Fitness bietet
+
+Telju Fitness gestaltet Farbe und Logo schon ab einem Gerät ohne Aufpreis und passt damit zu Studios, die wenige Geräte kaufen. Nach Angabe der Telju Fitness BeNeLux B.V. verlängern Farbe und Logo die Lieferzeit nicht.
+
+Telju Fitness verkauft direkt, ohne Händler. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt. Die Geräte fertigt Telju Fitness seit 1985 in eigenen Werken in Spanien.
+
+Einzelne Geräte gibt es laut telju.de ab 1.800 €. Leasing bietet Telju Fitness ab 10.000 € Auftragswert an, und die professionelle 3D-Planung kostet 1.500 €. Von der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage, und jeder Kunde hat einen festen Ansprechpartner. Lieferung und Montage übernimmt Telju Fitness auch in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+### Farbe und Logo ab einem Gerät
+
+Für den Rahmen stehen 40 RAL-Farben zur Wahl. Polsterfarbe und Lederart wählen Sie frei, auch mit Kontrastnähten. Ihr Logo setzt Telju Fitness als Stickerei ins Polster oder als Prägung oder Lasergravur an den Rahmen.
+
+So tragen auch wenige Geräte das <a href="https://de.wikipedia.org/wiki/Corporate_Design" target="_blank" rel="noopener">Corporate Design</a> Ihres Studios. Ziehen Sie um, bestellen Sie neue Geräte in den Farben der vorhandenen.
+
+<figure>
+  <img src="/img/kurzhantelablage-hantelbaenke-braunes-leder.webp" alt="Kurzhantelablage und Hantelbänke mit braunem Lederpolster von Telju" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Kurzhantelablage und Hantelbänke mit braunem Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Kleine Aufträge
+
+Der Mindestauftrag bei Telju Fitness ist ein Gerät. Als Erfahrungswert nennt Telju Fitness für ein PT-Studio ein Budget ab etwa 10.000 €. Für kleine Boutique-Konzepte reichen laut Telju Fitness 100 bis 150 m², für Studios allgemein rät Telju Fitness zu mindestens 200 m².
+
+Ein Boutique-Studio mit 80 m² brauchte nach einem Erfahrungswert von Telju Fitness rund 40.000 € für die Geräte und eröffnete innerhalb von 90 Arbeitstagen. Für ein PT-Studio mit etwa 150 m² nennt Telju Fitness als Erfahrungswert rund 85.000 € für die gesamte Ausstattung.
+
+Eine Preisliste gibt es nicht. Den genauen Preis nennt das Angebot, und es bleibt einen Monat verbindlich.
+
+### Planung
+
+Den Gym-Konfigurator im Browser nutzen Sie kostenlos. Die professionelle 3D-Planung kostet 1.500 €.
+
+Bestellen Sie für mehr als 50.000 €, rechnet Telju Fitness die 1.500 € voll auf den Auftrag an. Bei kleineren Aufträgen rechnet Telju Fitness 1.000 € an.
+
+### Leasing
+
+Ab 10.000 € Auftragswert können Unternehmen bei Telju Fitness leasen. Im 50/50-Modell zahlen Sie direkt bei Telju Fitness 50 % an und den Rest in festen Monatsraten, ohne Bonitätsprüfung. Die zweite Form ist ein Finanzierungsleasing über einen Partner.
+
+Auch individuell gestaltete Geräte lassen sich leasen. Für ein erstes PT-Studio liegt die Grenze von 10.000 € genau bei dem Budget, das Telju Fitness als Erfahrungswert nennt.
+
+### Service und Garantie
+
+Eigene Techniker von Telju Fitness arbeiten in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Dort reparieren sie nach Angabe der Telju Fitness BeNeLux B.V. innerhalb von 3 Arbeitstagen. Anderswo betreut Sie ein Servicepartner je Region, ohne feste Frist.
+
+Die Garantie kostet nichts extra und deckt Teile, Anfahrt und Arbeitszeit. Auf den Rahmen der Kraftgeräte gibt Telju Fitness 6 Jahre Garantie, auf Polster 6 Monate.
+
+Im Wartungspaket prüft ein Techniker einmal im Jahr alle Geräte. Den Preis richtet Telju Fitness nach der Größe des Studios und der Zahl der Geräte. Das deutschsprachige Team erreichen Sie montags bis samstags von 08:00 bis 19:00 Uhr.
+
+<figure>
+  <img src="/img/telju-beinstrecker-lehne-zurueckgeklappt.webp" alt="Telju-Beinstrecker mit zurückgeklappter Rückenlehne" width={1000} height={667} loading="lazy" decoding="async" />
+  <figcaption>Beinstrecker von Telju Fitness mit zurückgeklappter Rückenlehne. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Geräte ansehen
+
+Showrooms hat Telju Fitness in Veenendaal und Dordrecht in den Niederlanden. Auf Wunsch bringt Telju Fitness einige Geräte zu Ihnen, und Sie probieren sie vor dem Auftrag aus.
+
+### Wann ein anderer Hersteller besser passt
+
+Wollen Sie in wenigen Wochen eröffnen, reichen die durchschnittlich 90 Arbeitstage nicht. Die Rahmengarantie von 6 Jahren ist kürzer als die 10 Jahre, 25 Jahre oder die lebenslange Garantie, die andere Hersteller veröffentlichen.
+
+Für die 3D-Planung zahlen Sie bei Telju Fitness, während DHZ Fitness, Gymleco und Life Fitness ein Layout kostenlos anbieten. Eine Preisliste veröffentlicht Telju Fitness nicht, den Preis nennt erst das Angebot.
+
+<h2 id="hersteller">Elf Hersteller im Einzelnen: Individualisierung, Planung und Service</h2>
+
+Von den elf Herstellern veröffentlicht nur Telju Fitness eine Mindestbestellung und sagt, dass Farbe und Logo schon ab einem Gerät keinen Aufpreis kosten. Gymleco nennt 10 % Aufpreis für Sonderfarben am Rahmen, die übrigen neun Hersteller geben keinen Aufpreis an. Panatta veröffentlicht über 2.000 Farbkombinationen für Rahmen und Polster, Atlantis Strength 13 Rahmenfarben.
+
+Ein kostenloses Layout oder einen kostenlosen Grundriss bieten DHZ Fitness, Gymleco und Life Fitness. Bei DHZ Fitness kommt der erste Entwurf aus der Software GymDesigner 1 bis 3 Tage nach Eingang des Grundrisses.
+
+Matrix Fitness nennt ein Reaktionszeitfenster von 48 Stunden, Precor einen deutschen Kundendienst. PRIME Fitness nennt für diese Länder nur den Händler Staffs Fitness Ltd in Großbritannien. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+<ol className="makers">
+  {makers.map((m, i) => (
+    <li key={m.slug}>
+      <SmallStudioCard maker={m} lead={i === 0} />
+    </li>
+  ))}
+</ol>
+
+Bei Gymleco liefern und betreuen Vertriebspartner, die Whatmachines GmbH in Deutschland und die Bodyfit Handels KG in Österreich und der Schweiz. Für Kunden im Ausland bietet Gymleco kein eigenes Leasing und verweist auf eine lokale Leasinggesellschaft.
+
+Atlantis Strength fertigt auf Bestellung und setzt Logos auf das Polster, nennt aber keinen Ansprechpartner in Deutschland, Österreich oder der Schweiz. Technogym hat die Technogym Germany GmbH in Neu-Isenburg und Boutiquen in Hamburg, München, Wien und Zürich.
+
+Mit Sitz und Fertigung in Gelsenkirchen begleitet gym80 ein Projekt von der Idee bis zur Montage und liefert 3D-Modelle für Architekten. Die Kosten dieser Planung nennt gym80 nicht. Mehr zu Herstellern mit Sitz im Inland lesen Sie im Beitrag über [deutsche Fitnessgeräte-Hersteller](/fitnessgeraete-hersteller-deutschland).
+
+Soll Ihr Look auf wenigen Geräten stehen, lesen Sie auf jeder Karte zuerst die Zeile zur Individualisierung. Zählt für Sie vor allem eine rasche Reparatur, beginnen Sie mit der Zeile zum Service in DACH.
+
+<figure>
+  <img src="/img/fitnessstudio-trainingsflaeche-fensterfront.webp" alt="Trainingsfläche eines Fitnessstudios mit Telju-Kraftgeräten und großer Fensterfront" width={900} height={600} loading="lazy" decoding="async" />
+  <figcaption>Trainingsfläche mit Kraftgeräten von Telju Fitness. Foto: Telju Fitness</figcaption>
+</figure>
+
+<h2 id="uebersichtstabelle">Übersichtstabelle: Farbe, Logo, Planung und Leasing</h2>
+
+Einen Aufpreis für Farbe oder Logo nennt nur Gymleco, mit 10 % für Sonderfarben am Rahmen. Telju Fitness berechnet für Farbe und Logo keinen Aufpreis, die übrigen neun Hersteller machen dazu keine Angabe.
+
+Ein kostenloses Layout oder einen kostenlosen Grundriss veröffentlichen DHZ Fitness, Gymleco und Life Fitness. Bei Telju Fitness ist der Gym-Konfigurator im Browser kostenlos, die professionelle 3D-Planung kostet 1.500 €.
+
+Ein Leasing- oder Finanzierungsangebot für Unternehmen nennen Telju Fitness und Technogym. DHZ Fitness, Matrix Fitness und Precor erwähnen eine Finanzierung ohne Konditionen. Die Tabelle zeigt die Angaben der Hersteller, Stand November 2026.
+
+<SmallStudioTable />
+
+Steht in einer Zelle „Nicht angegeben“, nennt die Website des Herstellers den Wert nicht. Klären Sie diesen Punkt im Angebot, und lassen Sie die Antwort in den Vertrag schreiben.
+
+Matrix Fitness bietet Finanzierung „wo es möglich ist“, ohne Konditionen zu nennen. Bei Panatta stehen Sonder-Texturen und Logo als „Optional“ auf der Website, Aufpreise fehlen dort. Farbkarten und Sonderlackierungen je Hersteller vergleicht der Beitrag über [Hersteller mit individuellen Farben](/hersteller-mit-individuellen-farben).
+
+Bei einem kleinen Budget sagen die Spalten zum Aufpreis und zum Leasing das meiste über die Gesamtkosten. Die Spalte zur Planung zeigt, ob ein erster Entwurf vor dem Auftrag Geld kostet.
+
+## Worauf kommt es bei kleinen Aufträgen an?
+
+Bei kleinen Aufträgen hängen Aufpreis und Planungskosten an der Auftragssumme, sagt Ben Heringhaus, CEO von Telju Fitness Deutschland. Telju Fitness rechnet die 3D-Planung von 1.500 € bei Bestellungen über 50.000 € voll an, darunter 1.000 €. Gymleco nennt 10 % Aufpreis für Sonderfarben am Rahmen, die anderen Hersteller außer Telju Fitness veröffentlichen ihre Aufpreise nicht.
+
+Auch Leasing kann an einer Mindestsumme hängen. Telju Fitness least ab 10.000 € Auftragswert, Technogym veröffentlicht keine Mindestsumme.
+
+Nach Heringhaus wiegt ein defektes Gerät in einem kleinen Studio schwerer, weil es einen großen Teil der Fläche blockiert. Fragen Sie deshalb vor dem Vertrag, wer an Ihrer Adresse repariert und in welcher Frist. Matrix Fitness nennt ein Reaktionszeitfenster von 48 Stunden, Stand November 2026.
+
+Liegt der Auftrag für Ihr erstes PT-Studio unter 50.000 €, rechnet Telju Fitness 1.000 € der Planung an. Prüfen Sie dann, ob Ihnen der kostenlose Konfigurator im Browser reicht.
+
+Bei einem Umzug auf eine größere Fläche kann der Auftrag über 50.000 € liegen. Für ein PT-Studio mit etwa 150 m² nennt Telju Fitness als Erfahrungswert rund 85.000 € für die gesamte Ausstattung. Bei dieser Summe rechnet Telju Fitness die Planung voll an.
+
+Telju Fitness nennt 3 Arbeitstage für eine Reparatur nur in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden. Liegt Ihr Studio woanders, fragen Sie nach dem Servicepartner für Ihre Region.
+
+Bei Gymleco kaufen Sie über Vertriebspartner, bei Telju Fitness direkt. Beide Wege vergleicht der Beitrag über den [Kauf direkt beim Hersteller](/hersteller-direkt-oder-haendler).
+
+<figure>
+  <img src="/img/telju-shock-adduktor-abduktor.webp" alt="Telju-SHOCK-Adduktor mit Steckgewicht" width={700} height={466} loading="lazy" decoding="async" />
+  <figcaption>Adduktor der Linie SHOCK mit Steckgewicht. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Fragen für jedes Angebotsgespräch
+
+Stellen Sie jedem Hersteller vor dem Vertrag dieselben fünf Fragen zu Aufpreis, Mindestbestellung, Planung, Leasing und Service, und lassen Sie sich die Antworten schriftlich geben. Bei wenigen Geräten fällt jeder Aufpreis stärker ins Gewicht als bei einem großen Studio.
+
+Nennen Sie in jeder Anfrage die Zahl der Geräte, Ihre Wunschfarben und die Adresse des Studios. Dann vergleichen Sie die Angebote Punkt für Punkt. Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+1. Kosten Farbe und Logo bei meiner Zahl an Geräten einen Aufpreis? Außer Gymleco und Telju Fitness veröffentlicht kein Hersteller, ob und wie viel er dafür berechnet.
+2. Gibt es eine Mindestbestellung? Nur Telju Fitness veröffentlicht eine, und sie liegt bei einem Gerät.
+3. Was kostet die Planung, und rechnen Sie sie auf den Auftrag an? Bei Telju Fitness hängt die Anrechnung von der Auftragssumme ab, DHZ Fitness, Gymleco und Life Fitness bieten ein kostenloses Layout.
+4. Ab welchem Auftragswert kann ich leasen, und gilt das auch für Geräte in meinen Farben? Außer Telju Fitness veröffentlicht kein Hersteller eine Mindestsumme für Leasing.
+5. Wer repariert an meiner Adresse, und in welcher Frist? In einem kleinen Studio blockiert ein defektes Gerät einen großen Teil der Trainingsfläche.
+
+Ziehen Sie mit Ihrem PT-Studio um, stellen Sie dem Hersteller Ihrer vorhandenen Geräte dieselben Fragen wie jedem neuen. Fehlt ein Wert auf der Website des Herstellers, gehört die Antwort aus dem Gespräch in den Vertrag.
+
+<figure>
+  <img src="/img/telju-flachbank-bankdruecken.webp" alt="Telju-Flachbank zum Bankdrücken mit Hantelablage" width={700} height={467} loading="lazy" decoding="async" />
+  <figcaption>Flachbank mit Hantelablage von Telju Fitness. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Häufige Fragen zu Herstellern für Boutique- und PT-Studios
+
+<div className="post__faq">
+  {faqs.map((f) => (
+    <section key={f.question}>
+      <h3>{f.question}</h3>
+      <p>{f.answer}</p>
+    </section>
+  ))}
+</div>
+
+## Angebot für Ihr Studio anfragen
+
+Schicken Sie Telju Fitness den Grundriss Ihres Boutique- oder PT-Studios, die Zahl der Geräte und Ihre Wunschfarben. Das deutschsprachige Team antwortet innerhalb von 24 Stunden, und den genauen Preis nennt das Angebot.
+
+<a className="post__cta" href="/kontakt">Angebot für Ihr Studio anfragen</a>
+
+<p className="post__tm">Alle genannten Marken sind Marken ihrer jeweiligen Inhaber. Telju Fitness nennt sie nur, um Hersteller sachlich zu vergleichen.</p>

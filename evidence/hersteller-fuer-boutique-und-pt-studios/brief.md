@@ -1,0 +1,38 @@
+# Drafting brief, /hersteller-fuer-boutique-und-pt-studios (2026-11-27)
+
+Profile: blog. Language: de, "Sie" for the reader, third person about makers. Reader: B2B owner of a small studio in Deutschland, Österreich und der Schweiz: a Boutique-Studio (about 100–150 m²) or a PT-Studio (first own studio, or a PT-Studio that has outgrown its space and moves). Claim: with few machines, the manufacturer's terms for small orders decide the deal: whether colour and logo cost extra on a few machines, what planning and leasing cost below a certain order size, and who repairs at the studio's address, because one broken machine in a small studio blocks a large share of the floor. Check these per maker before comparing prices.
+Structure, answer types and locked entities: outline.md (same folder). Do not change heading order. Angle is the manufacturer, not which machines to buy.
+
+Each H2: Layer 1 first (answer in sentence 1, self-contained, entities spelled in full, "Stand November 2026" where a figure appears; H2 1 ≤ 120 words, others ≤ 150), then Layer 2 (nuance, first PT-Studio vs PT-Studio moving into a bigger space, decision help). Paragraphs 2–3 sentences. No meta intro.
+
+## Facts allowed (nothing else; no rankings, no superlatives, no "beste", no "günstigste")
+Competitors (data files, Stand November 2026):
+- gym80: 5 Standardfarben für Rahmen und Verkleidung, frei kombinierbar, Sonderlackierungen auf Anfrage; 18 Standard-Polsterfarben mit Wunsch-Nahtfarbe; Logos gestickt oder gelasert; ob Aufpreis anfällt, nicht angegeben. Begleitung von der Idee bis zur Montage, 3D-Modelle für Architekten; Kosten der Planung nicht angegeben. Kein eigenes Finanzierungsangebot veröffentlicht. Sitz und Fertigung Gelsenkirchen. Keine Gerätepreise veröffentlicht. Nothing negative about gym80 service or warranty.
+- Panatta: über 2.000 Farbkombinationen für Rahmen und Polster, Logo-Stickerei; Sonder-Texturen und Logo als „Optional“, Aufpreise nicht genannt; architektonische Planung des ganzen Studios; kein Standort in DACH (Sitz Apiro, Italien); Finanzierung nicht angegeben.
+- Atlantis Strength: 13 Rahmenfarben, 12 Standard-Polsterfarben (44 weitere auf Anfrage), Logos auf dem Polster, Fertigung auf Bestellung; Aufpreis nicht angegeben; kein Ansprechpartner in DACH genannt.
+- DHZ Fitness: Logo-Branding, Farben je Serie (z. B. S FORCE: 5 Rahmen-, 7 Applikations-, 5 Polsterfarben), Aufpreise nicht angegeben; kostenlose 3D-Planungssoftware GymDesigner, erster Entwurf 1–3 Tage nach Eingang des Grundrisses; Leasing erwähnt, Konditionen nicht angegeben; Sitz bei Berlin, Showroom in Berlin über 700 m².
+- Gymleco: Standard Polster Schwarz, Rot oder Braun, Rahmen Schwarz oder Weiß; Sonderfarben für den Rahmen gegen 10 % Aufpreis; Logo-Optionen nicht angegeben; kostenloses 3D-Layout; kein eigenes Leasing für Auslandskunden (lokale Leasinggesellschaft); Vertriebspartner Whatmachines GmbH (DE), Bodyfit Handels KG (AT, CH).
+- Life Fitness: Farbe, Material und weitere Optionen auf Anfrage über einen Vertriebsmitarbeiter, Aufpreis nicht angegeben; Studiodesign mit 2D- und 3D-Visualisierung, Grundriss kostenlos auf Anfrage; Finanzierung auf der deutschen Website nicht angegeben; Life Fitness Europe GmbH, Unterschleißheim.
+- Matrix Fitness: 5 Rahmenfarben (je nach Markt), Polsterfarben und Aufpreise nicht angegeben; Planung von Geräteauswahl bis Raumaufteilung; Finanzierung „wo es möglich ist“, ohne Konditionen; Gesellschaften in Frechen (DE) und Regensdorf (CH); Reaktionszeitfenster 48 Stunden.
+- Precor: Rahmen Standard Black Pearl oder Gloss Metallic Silver; kundenindividuelle Rahmenfarben mit längerer Vorlaufzeit; weitere Polsterfarben mit längerer Lieferzeit; Planungshilfen (2D-Symbole, Beratung); eigene Gesellschaften in DE, AT, CH mit deutschem Kundendienst.
+- Technogym: Technogym Atelier für individuelle Ausführungen passend zur Markenidentität; Aufpreise nicht angegeben; Raumplanung mit 3D-Modellen (Kosten nicht angegeben); Finanzierungs- und Leasinglösungen für Unternehmen (keine Mindestsumme veröffentlicht); Technogym Germany GmbH in Neu-Isenburg, Boutiquen in Hamburg, München, Wien, Zürich.
+- PRIME Fitness: Farbauswahl, Garantie und Lieferzeit nicht veröffentlicht; für DACH nur Händler Staffs Fitness Ltd in Großbritannien; Listenpreise in US-Dollar im Onlineshop.
+- Across all eleven: no maker except Telju Fitness publishes a minimum order or says that its customisation is free from one machine. Write "nennt keine Mindestbestellmenge" only as "veröffentlicht nicht", never "verlangt".
+
+Telju Fitness (master §0.6 and data file, publishable):
+- Sells direct, no dealers; contract partner Telju Fitness BeNeLux B.V., Moerdijk (NL), which runs this website. Werke in Spanien seit 1985.
+- Individualisierung ohne Aufpreis, ab einem Gerät: 40 RAL-Farben für den Rahmen, Polsterfarbe und Lederart frei, Kontrastnähte, Logo als Stickerei im Polster oder als Prägung oder Lasergravur am Rahmen. Farbe und Logo verlängern die Lieferzeit nicht (Angabe der Telju Fitness BeNeLux B.V.).
+- Mindestauftrag: ein Gerät. Einzelne Geräte ab 1.800 € (telju.de). Für ein PT-Studio rät Telju Fitness zu einem Budget ab etwa 10.000 € (Erfahrungswert). Für kleine Boutique-Konzepte reichen laut Telju Fitness 100–150 m²; für Studios allgemein rät Telju zu mindestens 200 m².
+- Erfahrungswerte Telju Fitness: ein Boutique-Studio mit 80 m² ≈ 40.000 € für die Geräte, eröffnet innerhalb von 90 Arbeitstagen; ein PT-Studio mit etwa 150 m² ≈ 85.000 € für die komplette Ausstattung.
+- Angebot ist einen Monat verbindlich. Keine Preisliste; genauer Preis im Angebot.
+- Planung: Gym-Konfigurator im Browser kostenlos; professionelle 3D-Planung 1.500 €; bei Bestellungen über 50.000 € voll angerechnet, darunter werden 1.000 € angerechnet.
+- Leasing ab 10.000 € Auftragswert, nur für Unternehmen: 50/50-Modell direkt über Telju (50 % Anzahlung, Rest in festen Monatsraten, ohne Bonitätsprüfung) oder Finanzierungsleasing über einen Partner. Individuell gestaltete Geräte lassen sich leasen. NO interest rate, NO installation percentage.
+- Durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung, Lieferung und Montage. Ein fester Ansprechpartner je Kunde.
+- Service: eigene Techniker in NL, BE und den deutschen Regionen an der Grenze zu den Niederlanden, Reparatur dort innerhalb von 3 Arbeitstagen; anderswo ein Servicepartner je Region, ohne feste Frist. Garantie kostenlos, deckt Teile, Anfahrt und Arbeitszeit; Rahmen Kraftgeräte 6 Jahre, Polster 6 Monate. Wartungspaket: ein Techniker prüft einmal im Jahr alle Geräte; Preis nach Größe und Geräteanzahl (no price).
+- Geräte ansehen: Showrooms in Veenendaal und Dordrecht (NL); auf Wunsch kommt Telju Fitness mit einigen Geräten zum Kunden. Kein Standort in DACH.
+- Deutschsprachiges Team Mo–Sa 08:00–19:00; Antwort innerhalb von 24 Stunden.
+- Honest weak points: 90 Arbeitstage (too long for an opening in a few weeks); 6-year frame warranty shorter than the 10, 25 years or lifetime others publish; 3D planning costs money where DHZ Fitness, Gymleco and Life Fitness offer a free layout; no showroom or location in DACH; no price list.
+- Ben Heringhaus, CEO von Telju Fitness Deutschland (thesis attribution in H2 6 only).
+
+## Change 2026-11-27 (extra-rules NEW rule, Ben)
+No "Standort in DACH" column, row or quick-pick rule; no sentence that Telju has no site in DACH. Telju location stated positively (Sitz Moerdijk, Showrooms Veenendaal and Dordrecht, Lieferung und Montage in DE/AT/CH). QuickPick row "Ansprechpartner im Inland" replaced by a service row (Matrix Fitness stark_bei:3, Technogym stark_bei:1).

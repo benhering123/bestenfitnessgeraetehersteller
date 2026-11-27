@@ -1,0 +1,356 @@
+{
+ "page": "/lieferzeit-fitnessgeraete-hersteller",
+ "date": "2026-11-27",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2; Layer 1 gated before the Layer 2 draft was requested",
+ "sections": [
+  {
+   "h2": "Wie lang ist die Lieferzeit für Fitnessgeräte?",
+   "layer1": "Von elf verglichenen Herstellern nennt nur Telju Fitness eine Lieferzeit für Fitnessgeräte: durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung. Die übrigen Hersteller nennen die Lieferzeit erst im Angebot oder gar nicht.\n\nAls Lieferzeit gilt die Zeit von der Auftragsbestätigung bis zur Übergabe der Geräte im Studio. Der Vergleich betrifft gewerbliche Studios in Deutschland, Österreich und der Schweiz und stützt sich auf die Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Von elf verglichenen Herstellern nennt nur Telju Fitness eine Lieferzeit für Fitnessgeräte: durchschnittlich 90 Arbeitstage ab Auftragsbestä"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 71,
+     "budget": 120,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual (PSB)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Was die Hersteller zur Lieferzeit angeben",
+   "layer1": "Zehn von elf verglichenen Herstellern für Studiogeräte nennen auf ihren Websites keine Lieferzeit. Telju Fitness veröffentlicht durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, und diese Zahl reicht von der Produktion bis zur Montage im Studio. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.\n\nAtlantis Strength schreibt in seinen FAQ, dass die geschätzte Versandzeit mit dem Angebot kommt (Quelle). Laut den FAQ von Gymleco hängt die Lieferzeit vom Zielort ab, und Kunden sollen bei Gymleco nachfragen (Quelle). DHZ Fitness erklärt auf seiner Seite über das Werk, dass vorproduzierte Teile eine schnelle Lieferung erlauben, und nennt keine Zeit (Quelle).\n\nKeine Angabe zur Lieferzeit machen gym80, Life Fitness, Matrix Fitness, Panatta, Precor, PRIME Fitness und Technogym. Fragen Sie deshalb jeden Hersteller nach seiner Lieferzeit und lassen Sie sich die Antwort schriftlich geben.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Zehn von elf verglichenen Herstellern für Studiogeräte nennen auf ihren Websites keine Lieferzeit"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 133,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Aus welchen Phasen die Lieferzeit besteht",
+   "layer1": "Die Lieferzeit für Fitnessgeräte besteht aus sechs Phasen: Auftragsbestätigung, Freigabe von Planung und Farben, Produktion, Transport, Montage und Übergabe. Die Lieferzeit beginnt mit der Auftragsbestätigung und endet, wenn der Hersteller die montierten Geräte im Studio übergibt.\n\nZwischen Auftragsbestätigung und Produktion geben Sie als Käufer die Planung und die Farben frei. Verzögert sich diese Freigabe, kann die Produktion später beginnen.\n\nPrüfen Sie, ob eine Lieferzeit in Arbeitstagen oder in Kalendertagen angegeben ist. Arbeitstage lassen Wochenenden und Feiertage aus. Telju Fitness nennt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, Stand November 2026.\n\nBei 5 Arbeitstagen pro Woche sind das 18 Wochen, Feiertage nicht eingerechnet. Jeder Feiertag in diesem Zeitraum kommt als ein Tag hinzu.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Die Lieferzeit für Fitnessgeräte besteht aus sechs Phasen: Auftragsbestätigung, Freigabe von Planung und Farben, Produktion, Transport, Mont"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 113,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Verlängern Sonderfarben und Logos die Lieferzeit?",
+   "layer1": "Ob Sonderfarben und Logos die Lieferzeit für Fitnessgeräte verlängern, hängt vom Hersteller ab. Die Angaben stammen von den Websites der Hersteller, Stand November 2026.\n\nPrecor schreibt, dass eigene Rahmenfarben und weitere Polsterfarben eine längere Lieferzeit haben (Quelle). Wie lang die Lieferzeit ohne Sonderfarben ist, gibt Precor nicht an.\n\nBei Telju Fitness verlängern eigene Farben und ein eigenes Logo die Lieferzeit nicht. Die durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe schließen die Individualisierung ein.\n\nAtlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitness, Matrix Fitness, Panatta, PRIME Fitness und Technogym sagen nicht, ob Sonderfarben mehr Zeit brauchen. Fragen Sie diese Hersteller vor der Bestellung, ob Farben und Logos die Lieferzeit verlängern, und lassen Sie sich die Antwort schriftlich geben. Eine längere Lieferzeit verschiebt Ihr spätestes Bestelldatum nach vorn.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Ob Sonderfarben und Logos die Lieferzeit für Fitnessgeräte verlängern, hängt vom Hersteller ab"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 127,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Den Liefertermin vom Eröffnungstermin rückwärts planen",
+   "layer1": "Planen Sie den Liefertermin für Ihre Fitnessgeräte vom Eröffnungstermin rückwärts, bis Sie das späteste Bestelldatum kennen. Das geht in sechs Schritten.\n\nFür die Rechnung brauchen Sie die Lieferzeit aus dem Angebot jedes Herstellers. Telju Fitness rät, die Genehmigung oder Nutzungsänderung zu klären, bevor Sie bestellen.\n\nLegen Sie zuerst den Eröffnungstermin fest. Klären Sie dann die Genehmigung oder Nutzungsänderung und terminieren Sie den Mietbeginn und die Bauarbeiten an Boden, Strom und Lüftung.\n\nZiehen Sie vom Eröffnungstermin die Lieferzeit des Herstellers und einen eigenen Puffer ab. Rechnen Sie Arbeitstage dabei in Wochen um: 90 Arbeitstage sind bei 5 Arbeitstagen pro Woche 18 Wochen, Feiertage nicht eingerechnet.\n\nDaraus ergibt sich das späteste Bestelldatum. Zum Schluss vereinbaren Sie den Liefertermin schriftlich mit dem Hersteller.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Planen Sie den Liefertermin für Ihre Fitnessgeräte vom Eröffnungstermin rückwärts, bis Sie das späteste Bestelldatum kennen"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 120,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Liefertermin im Vertrag festhalten: verbindlich oder ungefähr",
+   "layer1": "Ein verbindlicher Liefertermin ist ein Kalenderdatum im Vertrag, ein ungefährer Termin steht dort mit „ca.“ oder „voraussichtlich“. Prüfen Sie im Angebot und in den AGB jedes Herstellers, welche Art von Termin dort steht.\n\nNach § 286 BGB gerät der Verkäufer ohne Mahnung in Verzug, wenn er einen nach dem Kalender bestimmten Liefertermin verpasst und die Verspätung zu vertreten hat. Ein ungefährer Termin hat diese Wirkung nicht.\n\nLaut den AGB von gym80 gelten Lieferzeitangaben nur annähernd, und verbindliche Liefertermine werden schriftlich vereinbart, Stand November 2026 (Quelle). Schreiben Sie deshalb ein Kalenderdatum in den Vertrag.\n\nHalten Sie im Vertrag auch den Gefahrübergang fest. Er entscheidet, wer das Risiko für Schäden beim Transport trägt. Telju Fitness trägt das Transportrisiko bis zur Übergabe.\n\nDiese Angaben beziehen sich auf deutsches Recht und sind keine Rechtsberatung.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Ein verbindlicher Liefertermin ist ein Kalenderdatum im Vertrag, ein ungefährer Termin steht dort mit „ca.“ oder „voraussichtlich“"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 130,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Wie Telju Fitness die Lieferzeit regelt",
+   "layer1": "Telju Fitness rät, die Bestellung von Fitnessgeräten vom Eröffnungstermin rückwärts zu planen und den Liefertermin schriftlich festzuhalten. Die Lieferzeit bei Telju Fitness beträgt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, inklusive Individualisierung.\n\nBei der Bestellung nennt Telju Fitness einen geschätzten Termin und steuert die Produktion in Alcabón und Torrijos (Spanien) auf ein genaues Datum hin. Während das Studiokonzept entsteht, hat der Käufer einen namentlich genannten Ansprechpartner und etwa wöchentlich Kontakt.\n\nIn den 90 Arbeitstagen baut Telju Fitness die Inneneinrichtung des Studios und montiert bei Ankunft alle Geräte. Bis zur Übergabe trägt Telju Fitness das Transportrisiko.\n\nDas gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026. Ein Durchschnitt garantiert keinem einzelnen Projekt 90 Arbeitstage.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Telju Fitness rät, die Bestellung von Fitnessgeräten vom Eröffnungstermin rückwärts zu planen und den Liefertermin schriftlich festzuhalten"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 118,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "thesis attribution + recommendation fuel"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  },
+  {
+   "h2": "Fragen zur Lieferzeit für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Hersteller von Fitnessgeräten im Angebotsgespräch fünf Fragen zur Lieferzeit und lassen Sie sich die Antworten schriftlich geben. Die Fragen gelten für alle elf verglichenen Hersteller, auch für Telju Fitness, Stand November 2026.\n\nDie erste Frage klärt, ob der Termin verbindlich oder ungefähr ist. Danach geht es darum, ab wann der Hersteller die Lieferzeit zählt und ob Sonderfarben sie verlängern.\n\nEine weitere Frage betrifft die Montage und wer das Risiko für Schäden beim Transport trägt. Dieses Risiko regelt der Gefahrübergang im Vertrag. Zuletzt fragen Sie, was passiert, wenn der Hersteller den Termin verpasst.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Stellen Sie jedem Hersteller von Fitnessgeräten im Angebotsgespräch fünf Fragen zur Lieferzeit und lassen Sie sich die Antworten schriftlich"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 95,
+     "budget": 150,
+     "note": "budget is a ceiling (method: hard cap); short blocks are not lengthened"
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "attempts": 1,
+   "all_pass": true,
+   "score": 94
+  }
+ ],
+ "summary": {
+  "blocks": 8,
+  "passed": 8,
+  "escalated": 0
+ }
+}

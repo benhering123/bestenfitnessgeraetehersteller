@@ -1,0 +1,191 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2156,
+  "sentences": 164,
+  "paragraphs": 57,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 7.7, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 25 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.5, mean 13.1, longest 25",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "15 runs of three near-identical sentence lengths, budget 20",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "1 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "22 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "4 sentences open on a wh- word, 2%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.8 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "3 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "4 of 22 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "innerhalb von 3 Arbeitstagen."
+    ],
+    "rule_of_three": [
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Der Mindestauftrag ist dort ein Gerät, und Farbe und Logo kosten keinen Aufpreis.",
+      "Telju Fitness steht in zwei Zeilen, beim kleinen Budget und beim Leasing.",
+      "Lieferung und Montage übernimmt Telju Fitness auch in Deutschland, Österreich und der Schw",
+      "Eigene Techniker von Telju Fitness arbeiten in den Niederlanden, in Belgien und in den deu",
+      "Die Garantie kostet nichts extra und deckt Teile, Anfahrt und Arbeitszeit.",
+      "Die Rahmengarantie von 6 Jahren ist kürzer als die 10 Jahre, 25 Jahre oder die lebenslange",
+      "Für die 3D-Planung zahlen Sie bei Telju Fitness, während DHZ Fitness, Gymleco und Life Fit",
+      "Von den elf Herstellern veröffentlicht nur Telju Fitness eine Mindestbestellung und sagt, ",
+      "Ein kostenloses Layout oder einen kostenlosen Grundriss bieten DHZ Fitness, Gymleco und Li",
+      "Atlantis Strength fertigt auf Bestellung und setzt Logos auf das Polster, nennt aber keine",
+      "Technogym hat die Technogym Germany GmbH in Neu-Isenburg und Boutiquen in Hamburg, München",
+      "Ein kostenloses Layout oder einen kostenlosen Grundriss veröffentlichen DHZ Fitness, Gymle",
+      "DHZ Fitness, Matrix Fitness und Precor erwähnen eine Finanzierung ohne Konditionen.",
+      "Telju Fitness nennt 3 Arbeitstage für eine Reparatur nur in den Niederlanden, in Belgien u",
+      "Stellen Sie jedem Hersteller vor dem Vertrag dieselben fünf Fragen zu Aufpreis, Mindestbes",
+      "Nennen Sie in jeder Anfrage die Zahl der Geräte, Ihre Wunschfarben und die Adresse des Stu",
+      "Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stan",
+      "DHZ Fitness, Gymleco und Life Fitness bieten ein kostenloses Layout.",
+      "Telju Fitness übergibt ein Studio durchschnittlich 90 Arbeitstage nach der Auftragsbestäti",
+      "Außer Gymleco und Telju Fitness veröffentlicht kein Hersteller, ob und wie viel er dafür b",
+      "Bei Telju Fitness hängt die Anrechnung von der Auftragssumme ab, DHZ Fitness, Gymleco und "
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Was kostet die Planung bei einem kleinen Auftrag?",
+      "Wer repariert an der Adresse Ihres Studios?",
+      "Was kostet die Planung, und rechnen Sie sie auf den Auftrag an?",
+      "Wer repariert an meiner Adresse, und in welcher Frist?"
+    ],
+    "nominalisations": [
+      "anrechnung",
+      "auftragsbestätigung",
+      "ausstattung",
+      "bestellung",
+      "bonitätsprüfung",
+      "fertigung",
+      "finanzierung",
+      "individualisierung",
+      "leasinggesellschaft",
+      "lieferung",
+      "mindestbestellung",
+      "planung",
+      "prägung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness bietet",
+      "Elf Hersteller im Einzelnen: Individualisierung, Planung und Service",
+      "Übersichtstabelle: Farbe, Logo, Planung und Leasing",
+      "Häufige Fragen zu Herstellern für Boutique- und PT-Studios"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 7.7,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.1,
+  "sd_sentence": 4.5,
+  "longest_sentence": 25,
+  "hard_failures": 1,
+  "pass": false
+}

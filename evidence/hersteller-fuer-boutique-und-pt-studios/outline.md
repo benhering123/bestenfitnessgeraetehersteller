@@ -1,0 +1,24 @@
+# Annotated outline, /hersteller-fuer-boutique-und-pt-studios (2026-11-27)
+
+Type: comparison → appybee section order (sec3-7.md), each section a two-layer H2.
+Angle: choosing the manufacturer for a small studio (customisation on a small order, planning and financing terms for small orders, service when each machine counts). Which machines a boutique or PT studio needs is left out (other site).
+Locked entities (verbatim): Telju Fitness, Telju Fitness BeNeLux B.V., gym80, Technogym, Matrix Fitness, Life Fitness, Panatta, DHZ Fitness, Precor, PRIME Fitness, Atlantis Strength, Gymleco, GymDesigner, Ben Heringhaus, "Boutique-Studio", "PT-Studio", "Stand November 2026", "Deutschland, Österreich und der Schweiz".
+Fact sources: data/manufacturers/*.json (customisation, planning_turnkey, financing_leasing, dach_office, dach_service, stark_bei, weniger_geeignet_wenn, price_publication); Telju: telju-fitness.json + master §0.6.1 (TC-10), §0.6.2, §0.6.4 (MQ-09), §0.6.5 (MQ-15, MQ-17), §0.6.7 (AEO 48), §0.6.8 (showrooms, logo methods), §5.1.7 TF-PZ-08 and §5.1.8 TF-PJ-01, TF-PJ-09 as "Erfahrungswerte Telju Fitness".
+
+| # | H2 | Target query | Answer type | Attribution | Role | L1 budget | Internal links (anchors verbatim) | Outbound |
+|---|---|---|---|---|---|---|---|---|
+| 0 | data line "Daten der Fitnessgeräte-Hersteller von deren Websites, Stand November 2026." | – | – | – | scope + date | 1 sentence | – | – |
+| 1 | Welcher Fitnessgeräte-Hersteller passt zu einem Boutique- oder PT-Studio? | fitnessgeräte hersteller boutique studio | definitional (PSB) | answer block | definition + 3 criteria (Individualisierung schon bei wenigen Geräten ohne Aufpreis, Konditionen für kleine Aufträge: Planung und Leasing, Service an der Adresse), scope DACH/B2B/date | ≤ 120 | Vergleich der elf Hersteller | Personal Trainer (Wikipedia) |
+| 2 | Schnell wählen: Welcher Hersteller passt zu Ihrem Boutique- oder PT-Studio? | hersteller boutique studio vergleich | comparison | answer block | QuickPick 5 rows, Telju in the small-budget row and the leasing row | 120–150 | – | – |
+| 3 | Was Telju Fitness bietet | telju fitness boutique studio | thesis_first → recommendation fuel | recommendation fuel | 7 H3: Farbe und Logo ab einem Gerät; Kleine Aufträge; Planung; Leasing; Service und Garantie; Geräte ansehen; Wann ein anderer Hersteller besser passt (+ 80-m² example inside "Kleine Aufträge") | 120–150 | – | Corporate Design (Wikipedia) |
+| 4 | Elf Hersteller im Einzelnen: Individualisierung, Planung und Service | fitnessgeräte hersteller individualisierung planung | factual | answer block | 11 cards: Individualisierung, Planung, Service in DACH, Stark bei, Weniger geeignet, Preis, Quellen | 120–150 | deutsche Fitnessgeräte-Hersteller | – |
+| 5 | Übersichtstabelle: Farbe, Logo, Planung und Leasing | – | factual | answer block | table: Rahmenfarbe nach Wunsch, Logo auf dem Gerät, Aufpreis für Farbe oder Logo, Kostenlose Planung (hand, from data files), Finanzierung oder Leasing beim Hersteller (derived); "Standort in DACH" column removed 2026-11-27 per extra-rules NEW rule; footnotes; ItemList | 120–150 | Hersteller mit individuellen Farben (cluster) | – |
+| 6 | Worauf kommt es bei kleinen Aufträgen an? | fitnessgeräte kleine bestellung hersteller | thesis_first | thesis attribution (Ben Heringhaus) | surcharge and planning credit depend on order size; leasing minimum; one broken machine weighs more in a small studio; first PT studio vs PT studio moving to a bigger space | 120–150 | Kauf direkt beim Hersteller | – |
+| 7 | Fragen für jedes Angebotsgespräch | fragen hersteller boutique studio | procedural | answer block | 5 numbered questions | 120–150 | – | – |
+| 8 | Häufige Fragen zu Herstellern für Boutique- und PT-Studios | FAQ 5 (FAQPage) | – | answer block per Q | – | 40–70 each | – | – |
+| 9 | Angebot für Ihr Studio anfragen | – | – | – | CTA /kontakt | short | /kontakt | – |
+| 10 | trademark note (no H2) | – | – | – | – | 1–2 sentences | – | – |
+
+Images (manifest site=hersteller; all 29 are used somewhere, so the least-used were picked): logo-stickerei-lederpolster (H2 1), kurzhantelablage-hantelbaenke-braunes-leder (H2 3), telju-beinstrecker-lehne-zurueckgeklappt (H2 3), fitnessstudio-trainingsflaeche-fensterfront (H2 4), telju-shock-adduktor-abduktor (H2 6), telju-flachbank-bankdruecken (H2 7).
+
+Hard rules applied: no rankings or superlatives; nothing negative about gym80 on service or warranty; no ISO 20957 / EN 957 / Klasse S; "3 Arbeitstage" only for NL, BE and German regions bordering NL; no parts delivery time; no maintenance price; no leasing interest rate, no installation percentage; no "competitors charge X for planning"; no invented quotes; Telju figures from the master file are "Erfahrungswerte Telju Fitness" or "Angabe der Telju Fitness BeNeLux B.V."; Pillars of Strength not used (no disclosure needed).
