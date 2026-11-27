@@ -1,0 +1,387 @@
+{
+ "page": "/garantie-fitnessgeraete-hersteller",
+ "date": "2026-11-27",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2",
+ "sections": [
+  {
+   "h2": "Was bedeutet die Garantie bei Fitnessgeräten für ein Studio?",
+   "layer1": "Die Garantie bei Fitnessgeräten ist eine freiwillige Zusage des Herstellers für Teile, die innerhalb einer Frist defekt werden. Inhalt und Fristen legt jeder Hersteller selbst fest, oft mit einer eigenen Frist für jedes Bauteil. Der Rahmen eines Kraftgeräts hat dann meist eine längere Frist als Polster oder Seile.\n\nDieser Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026. Er zeigt die Angaben von elf Herstellern zur Garantie auf den Rahmen und auf einzelne Bauteile. Für Ihr Studio zählt, wie lange jedes Bauteil abgesichert ist und welche Kosten der Hersteller im Garantiefall trägt.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Die Garantie bei Fitnessgeräten ist eine freiwillige Zusage des Herstellers für Teile, die innerhalb einer Frist defekt "
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 97,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "definitional (PSB)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Gewährleistung bei gewerblichen Fitnessgeräten: der Unterschied zur Garantie",
+   "layer1": "Die Gewährleistung bei gewerblichen Fitnessgeräten ist Ihr gesetzliches Recht gegenüber dem Verkäufer, die Garantie gibt der Hersteller freiwillig. Die Gewährleistung gilt für Mängel, die das Gerät schon bei der Übergabe hatte. Verkäufer ist der Händler oder der Hersteller, je nachdem, wer Ihnen das Gerät verkauft.\n\nBei der Garantie legt der Hersteller Inhalt und Fristen selbst fest. Mängel, die erst nach der Übergabe entstehen, deckt sie in dem Umfang, den der Hersteller zusagt.\n\nKaufen Sie als Unternehmen, gilt unter Kaufleuten § 377 HGB. Danach untersuchen Sie die Ware nach der Ablieferung unverzüglich und rügen Mängel unverzüglich. Versäumen Sie das, gilt die Ware als genehmigt. Unter Unternehmen kann der Vertrag die Gewährleistung auch anders regeln, deshalb lesen Sie die AGB des Verkäufers vor der Bestellung.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Die Gewährleistung bei gewerblichen Fitnessgeräten ist Ihr gesetzliches Recht gegenüber dem Verkäufer, die Garantie gibt"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 123,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "§ 377 HGB"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "definitional"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Worauf Sie bei der Garantie von Fitnessgeräten achten sollten",
+   "layer1": "Achten Sie bei der Garantie von Fitnessgeräten auf sechs Punkte und lassen Sie sich jeden davon im Angebot schriftlich bestätigen.\n\n1. Wie lange gilt die Garantie auf den Rahmen, auf Polster, Seile und bewegliche Teile, und bei Cardiogeräten auf die Elektronik?\n2. Beginnt die Frist mit der Lieferung, mit der Übergabe oder mit dem Datum der Rechnung?\n3. Zahlt der Garantiefall nur das Teil oder auch die Anfahrt und die Arbeitszeit des Technikers?\n4. Welche Schäden schließt der Hersteller aus, zum Beispiel Verschleiß nach Ablauf der Frist oder falsche Nutzung?\n5. Hängt die Garantie an Bedingungen wie einer jährlichen Wartung oder der Montage durch den Hersteller?\n6. Gilt die Garantie unverändert im 24/7-Betrieb und auch für geleaste Geräte?\n\nJeder Hersteller legt diese Punkte in seinen eigenen Bedingungen fest, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Achten Sie bei der Garantie von Fitnessgeräten auf sechs Punkte und lassen Sie sich jeden davon im Angebot schriftlich b"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 131,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Was die Hersteller zur Garantie auf den Rahmen angeben",
+   "layer1": "Die elf verglichenen Hersteller nennen auf ihren Websites Fristen zwischen 5 Jahren und lebenslang für den Rahmen, Stand November 2026. Vier Hersteller nennen keine Standardfrist für den Rahmen.\n\nGymleco gibt lebenslang Garantie auf Stahlrahmen und Schweißteile (Quelle). Bei gym80 gelten 25 Jahre auf die Stabilität des Rahmens und die Schweißnaht des Rahmens, für die Linien SYGNUM und PURE KRAFT (Quelle). Die Zusage von gym80 gilt für Lieferungen ab Juli 2021. Atlantis Strength, Life Fitness und Precor nennen je 10 Jahre auf den Rahmen (Quellen: Atlantis Strength, Life Fitness, Precor).\n\nTelju Fitness gibt 6 Jahre auf Rahmen und Metallstruktur der Kraftgeräte. DHZ Fitness nennt 5 Jahre auf Rahmen und Schweißnähte (Quelle). Panatta veröffentlicht keine Standardgarantie auf den Rahmen. Matrix Fitness, Technogym und PRIME Fitness geben keine Dauer für den Rahmen an.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Die elf verglichenen Hersteller nennen auf ihren Websites Fristen zwischen 5 Jahren und lebenslang für den Rahmen, Stand"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 130,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Gymleco",
+      "gym80",
+      "SYGNUM",
+      "PURE KRAFT",
+      "Atlantis Strength",
+      "Life Fitness",
+      "Precor",
+      "Telju Fitness",
+      "DHZ Fitness",
+      "Panatta",
+      "Matrix Fitness",
+      "Technogym",
+      "PRIME Fitness",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Warum Polster, Seile und Elektronik kürzere Garantien haben",
+   "layer1": "Polster, Seile und Elektronik haben kürzere Garantien, weil die Hersteller sie als Verschleißteile behandeln, die sich im Betrieb abnutzen. Für diese Teile nennen die Hersteller Fristen zwischen 180 Tagen und 1 Jahr, Stand November 2026.\n\nAtlantis Strength gibt 180 Tage auf Polster und 1 Jahr auf Seile, Riemen und Steckstifte. Rollen, Lager, Bronzebuchsen und Führungsstangen deckt Atlantis Strength 5 Jahre ab (Quelle). DHZ Fitness gibt 6 Monate auf Polster und 1 Jahr auf sonstige Komponenten (Quelle).\n\nBei Gymleco gelten 10 Jahre auf mechanische Teile wie Rollen, Griffe, Lager und PowerBand (300-Serie). Für Polster und PowerBand (200-Serie) gibt Gymleco 1 Jahr (Quelle). Telju Fitness gibt 6 Monate auf Polster und Seile der Kraftgeräte. Bei den Cardiogeräten von Telju Fitness gelten 1 Jahr auf Bildschirme und Elektronik und 2 Jahre auf den Laufbandmotor.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Polster, Seile und Elektronik haben kürzere Garantien, weil die Hersteller sie als Verschleißteile behandeln, die sich i"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 131,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Atlantis Strength",
+      "DHZ Fitness",
+      "Gymleco",
+      "Telju Fitness",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Was die Garantie ausschließt und an welche Bedingungen sie gebunden ist",
+   "layer1": "Die Garantie schließt die Schäden aus, die der Hersteller in seinen Garantiebedingungen nennt, und sie kann an Wartung oder Montage gebunden sein. Bei Telju Fitness fallen fünf Fälle aus der Garantie: normaler Verschleiß nach Ablauf der Frist, unsachgemäße Nutzung, Montage durch Dritte, fehlende Wartung und Umbauten.\n\nDie Garantie von Telju Fitness setzt eine Wartung nach Herstellervorgabe voraus, also einmal pro Jahr. Telju Fitness montiert alle Geräte selbst, und auf Selbstmontage gibt es keine Garantie.\n\nMatrix Fitness nennt auf der Support-Seite eine volle Garantie auf alle Produkte, auch auf Verschleiß- und Ersatzteile, dazu Anfahrt und Arbeitszeit. Matrix Fitness bietet dazu Optionen zur Verlängerung an (Quelle). Panatta verlängert die Garantie per Servicevertrag auf alle Produkte bis 5 Jahre (Quelle). Die Angaben gelten mit Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Die Garantie schließt die Schäden aus, die der Hersteller in seinen Garantiebedingungen nennt, und sie kann an Wartung o"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 124,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "Matrix Fitness",
+      "Panatta",
+      "Stand November 2026"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Wie Telju Fitness die Garantie regelt",
+   "layer1": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Garantien nicht nur nach den Jahren auf den Rahmen zu vergleichen. Er rät, auch zu prüfen, welche Posten der Garantiefall bezahlt und wie schnell ein Techniker an Ihrer Adresse repariert.\n\nTelju Fitness gibt auf jedes Gerät ein kostenloses Standard-Garantiepaket. Die Garantie zahlt Teile, die Anfahrt des Technikers und die Arbeitszeit. Sie beginnt mit der Übergabe und gilt unverändert im 24/7-Betrieb, außer bei Schäden durch Dritte. Auch für geleaste Geräte gilt die Garantie, den Garantiefall meldet der Betreiber oder Leasingnehmer.\n\nAuf Rahmen und Metallstruktur der Kraftgeräte gibt Telju Fitness 6 Jahre, auf die Struktur der Cardiogeräte unbegrenzt. Den Garantiefall melden Sie per E-Mail an info@telju.de, mit Fotos des Schadens. Die Garantie auf den Rahmen steht in den AGB von Telju Fitness.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Garantien nicht nur nach den Jahren auf den Rahmen zu vergleiche"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 128,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Ben Heringhaus",
+      "Telju Fitness"
+     ]
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "thesis attribution + recommendation fuel"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  },
+  {
+   "h2": "Fragen zur Garantie für jedes Angebotsgespräch",
+   "layer1": "Stellen Sie jedem Hersteller im Angebotsgespräch fünf Fragen zur Garantie und lassen Sie sich die Antworten schriftlich geben. Nennen Sie dabei die Adresse Ihres Studios, denn davon hängt ab, wer im Garantiefall repariert.\n\n1. Wie lange gilt die Garantie für jedes Bauteil, vom Rahmen bis zu Polstern, Seilen und Elektronik?\n2. Ab wann läuft die Frist, und zahlt der Garantiefall Teile, Anfahrt und Arbeitszeit?\n3. Welche Schäden schließen Sie aus, und an welche Wartung ist die Garantie gebunden?\n4. Gilt die Garantie im 24/7-Betrieb und für geleaste Geräte, und wer meldet den Garantiefall?\n5. Wer repariert an meiner Adresse, und wie schnell?\n\nBekommen Sie eine Antwort nur mündlich, fragen Sie nach der Stelle im Vertrag oder in den AGB. Legen Sie die Antworten aller Hersteller nebeneinander, bevor Sie über den Preis verhandeln.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "Stellen Sie jedem Hersteller im Angebotsgespräch fünf Fragen zur Garantie und lassen Sie sich die Antworten schriftlich "
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 132,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90,
+     "mode": "answer block"
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1
+  }
+ ]
+}

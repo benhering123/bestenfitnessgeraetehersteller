@@ -1,0 +1,11 @@
+verify /hersteller-mit-individuellen-farben 2026-11-26
+export const h1 = "Fitnessgeräte in individueller Farbe: Welche Hersteller fertigen nach Wunsch?";
+H1 keyword-first: yes (Fitnessgeräte in individueller Farbe ...)
+internal links in body: ](/fitnessgeraete-hersteller-vergleich) ](/hersteller-direkt-oder-haendler) ](/hersteller-fuer-24-7-studios) ](/hersteller-fuer-boutique-und-pt-studios) ](/telju-fitness-hersteller) 
+  rendered as <a> (SHOW_DRAFTS dev): /fitnessgeraete-hersteller-vergleich, /telju-fitness-hersteller, /hersteller-fuer-24-7-studios, /hersteller-direkt-oder-haendler; /hersteller-fuer-boutique-und-pt-studios renders as text until it exists (SmartLink)
+outbound: href="https://de.wikipedia.org/wiki/Corporate_Design" href="https://de.wikipedia.org/wiki/RAL-Farbe" 
+images: 7, with width/height + loading=lazy: 7
+FAQ: 5 Q/A in faqs export, FAQPage JSON-LD rendered; ItemList on table; BlogPosting+BreadcrumbList from PostLayout; check-schema.mjs PASS
+draft=true: 1; dates 2026-11-26: 2
+word count (prose, lint): 2139; rendered HTML 281 KB incl. cards/table
+npm run build: pass; SHOW_DRAFTS=1 npm run build: pass (20 static pages)

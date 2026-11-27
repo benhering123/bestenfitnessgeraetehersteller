@@ -1,0 +1,16 @@
+verify /hersteller-fuer-24-7-studios, 2026-11-26
+
+PASS H1 keyword-first: "Fitnessgeräte-Hersteller für 24/7-Studios: Welche Marke passt zum Betrieb ohne Personal?" (one H1, PostLayout)
+PASS title 54 chars, description 152 chars, both keyword-first
+PASS internal links in body: 4 link-map anchors verbatim + /kontakt CTA; 3 render now, "Geräte für kleine PT-Studios" renders as text until its post publishes (SmartLink)
+PASS related export copied from link-map.json (3 paths)
+PASS outbound: Wikipedia Wartung, Zutrittskontrolle; partners 247toegang, Openpoort; target _blank, rel noopener
+PASS competitor sources via SourceLink, rel "nofollow noopener", target _blank
+PASS images: 6, pool site=hersteller, manifest alt, width/height, lazy, async (1 per ~310 words)
+PASS FAQ: 5 Q/A, FAQPage JSON-LD; ItemList on overview table; BlogPosting + BreadcrumbList from layout
+PASS word count: 1,865 prose words incl. FAQ (lint-final.json), 47 paragraphs
+PASS gate: 7/7 Layer 1 blocks pass, 1 recomposed once (H2 6, sentence length), 0 escalated
+NOTE Layer 1 blocks run 79–107 words; spec range 120–150 treated as a ceiling (write-right: never lengthen to satisfy a check)
+NOTE lint: "no rule of three" 35 hits after two rounds, all factual lists (maker names, DACH scope, warranty components, Telju repair regions); German noun capitalisation flagged as title case (false positive); reading level 8.4, longest sentence 24
+PASS draft = true; dev render (SHOW_DRAFTS=1) 200 with robots noindex,nofollow
+PASS npm run build and SHOW_DRAFTS=1 npm run build both exit 0

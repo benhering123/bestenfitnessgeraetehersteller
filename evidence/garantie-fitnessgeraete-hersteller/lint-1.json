@@ -1,0 +1,199 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2117,
+  "sentences": 154,
+  "paragraphs": 55,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 7.7, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": false,
+      "detail": "longest 26 words, cap 25, 1 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.4, mean 13.7, longest 26",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "17 runs of three near-identical sentence lengths, budget 19",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": false,
+      "detail": "1 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "2 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "24 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "6 sentences open on a wh- word, 4%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.4 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "3 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": true,
+      "detail": "0 of 16 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [
+      {
+        "sentence": 129,
+        "words": 26,
+        "text": "Bei anderen Herstellern fragen Sie vor dem Kauf schriftlich, ob die Garantie den Betrieb r"
+      }
+    ],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [
+      "April 2026 (Quelle)."
+    ],
+    "fragments": [
+      "April 2026 (Quelle).",
+      "diese Website betreibt."
+    ],
+    "rule_of_three": [
+      "Dieser Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, ",
+      "Atlantis Strength, Life Fitness und Precor nennen je 10 Jahre auf den Rahmen (Quellen: Atl",
+      "Matrix Fitness, Technogym und PRIME Fitness geben keine Dauer für den Rahmen an.",
+      "Precor nennt die 10 Jahre für die Kraftgeräte Resolute, Discovery, Vitality, Glutebuilder ",
+      "Polster, Seile und Elektronik haben kürzere Garantien, weil die Hersteller sie als Verschl",
+      "Atlantis Strength gibt 180 Tage auf Polster und 1 Jahr auf Seile, Riemen und Steckstifte.",
+      "Rollen, Lager, Bronzebuchsen und Führungsstangen deckt Atlantis Strength 5 Jahre ab (Quell",
+      "Bei Gymleco gelten 10 Jahre auf mechanische Teile wie Rollen, Griffe, Lager und PowerBand ",
+      "Fragen Sie den Hersteller, ob Sie Seile und Polster auf Vorrat kaufen können.",
+      "Kaufen Sie viele Laufbänder, lassen Sie sich die Fristen für Motor, Mechanik und Elektroni",
+      "Bei Telju Fitness fallen fünf Fälle aus der Garantie: normaler Verschleiß nach Ablauf der ",
+      "Matrix Fitness nennt auf der Support-Seite eine volle Garantie auf alle Produkte, auch auf",
+      "Atlantis Strength, Life Fitness und Precor nennen je 10 Jahre.",
+      "Eigene Techniker von Telju Fitness reparieren in den Niederlanden, in Belgien und in den d",
+      "Zählt für Sie vor allem die Frist auf den Rahmen, veröffentlichen gym80, Gymleco, Atlantis",
+      "Liegt Ihr Studio weit von der niederländischen Grenze, etwa in München oder Wien, reparier",
+      "Telju Fitness hat in Deutschland, Österreich und der Schweiz kein Büro und keinen Showroom",
+      "Die Garantie ist eine freiwillige Zusage des Herstellers, der Inhalt und Fristen selbst fe",
+      "Atlantis Strength, Life Fitness und Precor nennen je 10 Jahre, Telju Fitness 6 Jahre und D",
+      "Panatta, Matrix Fitness, Technogym und PRIME Fitness veröffentlichen keine Dauer für den R",
+      "Wie lange gilt die Garantie auf den Rahmen, auf Polster, Seile und bewegliche Teile, und b",
+      "Beginnt die Frist mit der Lieferung, mit der Übergabe oder mit dem Datum der Rechnung?",
+      "Wie lange gilt die Garantie für jedes Bauteil, vom Rahmen bis zu Polstern, Seilen und Elek",
+      "Ab wann läuft die Frist, und zahlt der Garantiefall Teile, Anfahrt und Arbeitszeit?"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wie Sie das machen, steht unter Garantie im Angebot festhalten.",
+      "Wie lange gilt die Garantie auf den Rahmen, auf Polster, Seile und bew",
+      "Welche Schäden schließt der Hersteller aus, zum Beispiel Verschleiß na",
+      "Wie lange gilt die Garantie für jedes Bauteil, vom Rahmen bis zu Polst",
+      "Welche Schäden schließen Sie aus, und an welche Wartung ist die Garant",
+      "Wer repariert an meiner Adresse, und wie schnell?"
+    ],
+    "nominalisations": [
+      "ablieferung",
+      "bedingung",
+      "bestellung",
+      "erfahrung",
+      "gewährleistung",
+      "leasinggesellschaft",
+      "lieferung",
+      "materialermüdung",
+      "nutzung",
+      "rechnung",
+      "stabilität",
+      "verlängerung",
+      "wartung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": []
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 7.7,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.7,
+  "sd_sentence": 4.4,
+  "longest_sentence": 26,
+  "hard_failures": 3,
+  "pass": false
+}

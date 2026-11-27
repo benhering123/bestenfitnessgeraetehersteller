@@ -1,0 +1,198 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2144,
+  "sentences": 165,
+  "paragraphs": 51,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 7.3, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": false,
+      "detail": "longest 26 words, cap 25, 1 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.3, mean 13.0, longest 26",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "14 runs of three near-identical sentence lengths, budget 20",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "3 fragments, budget 5",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "26 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "3 sentences open on a wh- word, 2%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "0.9 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "4 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "5 of 22 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [
+      {
+        "sentence": 86,
+        "words": 26,
+        "text": "Die Rahmenfarbe wählen Sie laut Website bei sieben von elf Herstellern, bei Matrix Fitness"
+      }
+    ],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "in Moerdijk, Niederlande.",
+      "und 26.",
+      "November 2026."
+    ],
+    "rule_of_three": [
+      "Ein Logo auf dem Gerät nennen fünf Hersteller: Telju Fitness, gym80, Panatta, Atlantis Str",
+      "Individuell heißt dabei meist, dass Sie Rahmen- und Polsterfarbe aus der Liste des Herstel",
+      "Eine Sonderfarbe außerhalb dieser Liste nennen gym80, Atlantis Strength, Gymleco und Preco",
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Farbe kann bei einem Studiogerät fünf Teile meinen: Rahmen, Verkleidung, Polster, Naht und",
+      "Für Rahmen, Polster, Nähte und Logo im Corporate Design Ihres Studios nennen gym80 und Pan",
+      "Für zwei Standorte mit einem Markenauftritt fragen Sie Hersteller, die Rahmen, Polster und",
+      "Die Individualisierung gilt für die Linien SHOCK, Heavy Lifters und PEAK sowie für Racks.",
+      "Sie verlängert die Lieferzeit nicht: Ab Auftragsbestätigung bis zur Übergabe dauert es dur",
+      "Telju Fitness baut seit 1985 Geräte in zwei Werken in Spanien, in Alcabón und Torrijos, un",
+      "Die Auswahl gilt für SHOCK, Heavy Lifters, PEAK, Custom Racks und weitere Racks.",
+      "Rahmenfarbe, Polster, Nähte und Logo bekommen Sie bei Telju Fitness ohne Aufpreis.",
+      "Von der Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, In",
+      "Einen Showroom in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht, DHZ Fi",
+      "Liegt Ihr Farbton außerhalb der 40 RAL-Farben, nennen gym80, Atlantis Strength, Gymleco un",
+      "Die Rahmenfarbe wählen Sie laut Website bei sieben von elf Herstellern, bei Matrix Fitness",
+      "Ein Logo auf dem Gerät nennen fünf Hersteller: Telju Fitness, gym80, Panatta, Atlantis Str",
+      "Jede Zelle nennt Ja, Nein, Teilweise, Auf Anfrage oder Nicht angegeben, nach den Websites ",
+      "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Aufpreis und Liefertermin für die ",
+      "Die Farbwahl ist Teil des Auftrags, legen Sie Farben und Logo also fest, bevor Sie bestell",
+      "Sie fragen, welche Rahmen- und Polsterfarben zur Wahl stehen und ob Ihr Farbton aus der Li",
+      "Dann klären Sie, wie Ihr Logo auf das Gerät kommt, als Stickerei, Prägung oder Gravur.",
+      "Nur Telju Fitness und Gymleco nennen den Preis der Farbwahl, nur Telju Fitness und Precor ",
+      "Das sind Telju Fitness, gym80, Panatta, Atlantis Strength, DHZ Fitness, Gymleco, Precor, M",
+      "Ein Logo auf dem Gerät nennen fünf von elf verglichenen Herstellern: Telju Fitness, gym80,",
+      "Telju Fitness liefert 40 RAL-Farben, Polster, Nähte und Logo ohne Aufpreis, schon ab einem"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Was die Farbe kostet, veröffentlichen nur zwei Hersteller.",
+      "Wie kommt mein Logo auf das Gerät?",
+      "Was kostet die Farbe je Gerät, und gilt das schon ab einem Gerät?"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "bestellung",
+      "bonitätsprüfung",
+      "individualisierung",
+      "lieferung",
+      "prägung",
+      "verkleidung",
+      "wirkung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness bietet",
+      "Fitnessgeräte mit Logo: Stickerei, Prägung oder Lasergravur",
+      "Elf Hersteller im Einzelnen: Rahmen, Polster und Logo",
+      "Übersichtstabelle: Farbe, Logo, Aufpreis und Lieferzeit",
+      "Kostet eine Sonderfarbe Aufpreis?"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 7.3,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.0,
+  "sd_sentence": 4.3,
+  "longest_sentence": 26,
+  "hard_failures": 2,
+  "pass": false
+}

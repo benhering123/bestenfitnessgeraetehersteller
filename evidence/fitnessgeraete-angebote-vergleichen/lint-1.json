@@ -1,0 +1,203 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 2477,
+  "sentences": 175,
+  "paragraphs": 69,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 9.3, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 25 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.3, mean 14.2, longest 25",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "10 runs of three near-identical sentence lengths, budget 21",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "2 fragments, budget 6",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "28 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "4 sentences open on a wh- word, 2%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": false,
+      "detail": "2.2 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": false,
+      "detail": "4 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "3 of 17 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "in Moerdijk, Niederlande.",
+      "in Moerdijk, ohne Händler."
+    ],
+    "rule_of_three": [
+      "Fitnessgeräte-Angebote vergleichen Sie in fünf Schritten: gleiche Geräteliste und Adresse,",
+      "Die schriftlichen Zusagen betreffen Liefertermin, Garantie und Service.",
+      "Bevor Sie anfragen, legen Sie Geräteliste, Adresse und Eröffnungstermin fest und schicken ",
+      "Die fünf Schritte gelten für gewerbliche Studios in Deutschland, Österreich und der Schwei",
+      "Legen Sie die Angebote in eine Tabelle mit denselben Zeilen: Geräte, Lieferung, Montage, P",
+      "Stand November 2026 veröffentlicht keiner der elf Hersteller eine Preisliste für Studioger",
+      "Neben dem Preis zählen die Kriterien der Herstellerwahl, etwa Service und Garantie.",
+      "In ein Angebot für Fitnessgeräte gehören fünf Positionen: die Geräte mit Modell, Ausführun",
+      "Bei Atlantis Strength stellen Berater das Angebot aus einer Projektliste zusammen, inklusi",
+      "Bei einem Umbau notieren Sie, welche vorhandenen Geräte bleiben, damit Farbe und Aufstellu",
+      "Stand November 2026 veröffentlicht keiner der elf Hersteller eine Preisliste für Studioger",
+      "Telju Fitness nennt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergab",
+      "Das Transportrisiko trägt Telju Fitness bis zur Übergabe, Farbe und Logo verlängern die Ze",
+      "Atlantis Strength nennt 10 Jahre, Life Fitness und Precor je 10 Jahre auf Kraftgeräte.",
+      "Technogym, Matrix Fitness und PRIME Fitness veröffentlichen keine Rahmengarantie.",
+      "Bei Telju Fitness deckt die Garantie Teile, Arbeitszeit und Anfahrt.",
+      "Bei einem zweiten Standort fragen Sie, ob derselbe Techniker oder Partner auch die neue Ad",
+      "Rahmenfarbe aus 40 RAL-Farben, Polster und Logo kosten ab einem Gerät keinen Aufpreis.",
+      "Die Montage steht als eigene Position darin, die Positionen Lieferung und Planung prüfen S",
+      "Telju Fitness hat keinen Standort in Deutschland, Österreich und der Schweiz.",
+      "Halten Sie Geräteliste, Grundriss und Eröffnungstermin bereit, und stellen Sie die Fragen ",
+      "Holen Sie Angebote von mehreren Herstellern ein, alle für dieselbe Geräteliste, dieselbe A",
+      "Stand November 2026 veröffentlicht keiner der elf verglichenen Hersteller eine Preisliste ",
+      "Günstig ist das Angebot mit der niedrigsten Summe bis zur Übergabe der montierten Geräte, ",
+      "Prüfen Sie danach Liefertermin, Garantie, Service und Zahlung.",
+      "Die Herstellerangaben stammen von den Websites der Hersteller, Stand November 2026, und je",
+      "Gilt Ihr Angebot für meine Geräteliste, meine Adresse und meinen Eröffnungstermin?",
+      "Für welche Bauteile gilt die Garantie wie lange, und deckt sie Teile, Arbeitszeit und Anfa"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Welche Positionen stehen einzeln im Angebot, und was kostet extra?",
+      "Wie hoch ist die Summe bis zur Übergabe der montierten Geräte?",
+      "Wer repariert an meinem Standort, und woher kommen die Ersatzteile?",
+      "Wann ist welche Zahlung fällig, und wie lange gilt das Angebot?"
+    ],
+    "nominalisations": [
+      "anzahlung",
+      "aufstellung",
+      "auftragsbestätigung",
+      "ausführung",
+      "auslieferung",
+      "bestellung",
+      "bonitätsprüfung",
+      "einweisung",
+      "eröffnung",
+      "finanzierung",
+      "fälligkeit",
+      "gültigkeit",
+      "leasinggesellschaft",
+      "leistung",
+      "lieferung",
+      "planung",
+      "stabilität",
+      "verlängerung",
+      "zahlung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Wie vergleichen Sie Fitnessgeräte-Angebote verschiedener Hersteller?",
+      "Anzahlung, Leasing, Gültigkeit: Wie vergleichen Sie die Zahlungsbedingungen?",
+      "Häufige Fragen zum Vergleich von Fitnessgeräte-Angeboten"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 9.3,
+    "direction": "lower"
+  },
+  "mean_sentence": 14.2,
+  "sd_sentence": 4.3,
+  "longest_sentence": 25,
+  "hard_failures": 1,
+  "pass": false
+}

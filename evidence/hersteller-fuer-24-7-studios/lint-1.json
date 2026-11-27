@@ -1,0 +1,217 @@
+{
+  "language": "de",
+  "profile": "blog",
+  "words": 1865,
+  "sentences": 137,
+  "paragraphs": 47,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 8.5, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": false,
+      "detail": "longest 28 words, cap 25, 1 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.5, mean 13.6, longest 28",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "9 runs of three near-identical sentence lengths, budget 17",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": false,
+      "detail": "1 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "0 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "38 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "8 sentences open on a wh- word, 6%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.0 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "4 of 21 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [
+      {
+        "sentence": 84,
+        "words": 28,
+        "text": "In einem Studio ohne Personal entscheiden Service, Garantie und Wartung des Herstellers, w"
+      }
+    ],
+    "fillers": [
+      {
+        "term": "komplett",
+        "line": 59
+      }
+    ],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [],
+    "rule_of_three": [
+      "Schließt die Garantie Verschleißteile, Anfahrt und Arbeitszeit ein?",
+      "Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Sta",
+      "Ein Reaktionszeitfenster von 48 Stunden und eine Garantie mit Verschleißteilen, Anfahrt un",
+      "Eine Rahmengarantie von 10 Jahren oder mehr veröffentlichen gym80 mit 25 Jahren, Gymleco l",
+      "Bauen Sie neu und wollen Fläche, Geräte und 24/7-Technik aus einem Auftrag, passt Telju Fi",
+      "Telju Fitness richtet ein 24/7-Studio aus einem Auftrag ein, mit Flächenplanung, Boden, Ge",
+      "Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen ",
+      "Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht, Stand ",
+      "Für ein erstes 24/7-Studio haben Sie mit einem Auftrag einen Ansprechpartner für Boden, Ge",
+      "Die Zutrittskontrolle liefert der feste Partner 247toegang mit QR-Scannern, Drehkreuzen, N",
+      "Für einen Neubau plant Telju Fitness die Fläche, verlegt den Boden, liefert die Geräte und",
+      "Außerhalb der Niederlande, Belgiens und der deutschen Grenzregionen betreut Sie ein Servic",
+      "Auf Rahmen und tragende Metallstruktur der Kraftgeräte gibt Telju Fitness 6 Jahre Garantie",
+      "Für bewegliche Teile und Griffe gilt 1 Jahr, für Polster und Seile gelten 6 Monate.",
+      "Bei Cardiogeräten ist die Struktur unbegrenzt abgedeckt, Laufbandmotor und Mechanik 2 Jahr",
+      "Die Standardgarantie kostet nichts extra und deckt Teile, Anfahrt und Arbeitszeit.",
+      "Telju Fitness hat den Neubau komplett eingerichtet, mit Boden, Beleuchtung und Logo.",
+      "Auf der Fläche stehen 8 Steckgewicht-Stationen, eine horizontale Beinpresse mit 200 kg Ste",
+      "Die Rahmengarantie von 6 Jahren ist kürzer als die 10 Jahre, 25 Jahre oder die lebenslange",
+      "gym80 gibt 25 Jahre, Gymleco lebenslang, Atlantis Strength, Life Fitness und Precor je 10 ",
+      "Matrix Fitness nennt die Dauer auf der deutschen Website nicht, Technogym und PRIME Fitnes",
+      "PRIME Fitness nennt für Deutschland, Österreich und die Schweiz nur den Händler Staffs Fit",
+      "Bei Gymleco übernehmen die Whatmachines GmbH in Deutschland und die Bodyfit Handels KG in ",
+      "Telju Fitness nennt 3 Arbeitstage nur für die Niederlande, Belgien und die deutschen Regio",
+      "Keine Cardiogeräte bauen gym80, Atlantis Strength und PRIME Fitness, dort kommen Kraft- un",
+      "Einen Standort in Deutschland, Österreich oder der Schweiz haben sechs Hersteller, Telju F",
+      "In einem Studio ohne Personal entscheiden Service, Garantie und Wartung des Herstellers, w",
+      "Für Seile, Rollen und Polster gelten meist kürzere Fristen, bei Atlantis Strength etwa 1 J",
+      "Auf mechanische Teile wie Rollen, Griffe, Lager und das PowerBand der 300-Serie gibt Gymle",
+      "Stellen Sie jedem Hersteller vor dem Vertrag fünf Fragen zu Service, Garantie und Wartung,",
+      "Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stan",
+      "Für ein 24/7-Studio liefert 247toegang, der Partner von Telju Fitness, QR-Scanner, Drehkre",
+      "Telju Fitness repariert in den Niederlanden, in Belgien und in den deutschen Regionen an d",
+      "Telju Fitness übergibt ein 24/7-Studio durchschnittlich 90 Arbeitstage nach der Auftragsbe",
+      "Zum Auftrag können Flächenplanung, Boden, Geräte und die 24/7-Technik über den Partner 247",
+      "Wer repariert die Geräte an meiner Adresse, ein eigener Techniker oder ein Servicepartner?",
+      "Wie lange deckt die Garantie Seile, Rollen und Polster ab?",
+      "Für diese Teile nennen Atlantis Strength, DHZ Fitness und Telju Fitness kürzere Fristen al"
+    ],
+    "passive": [],
+    "wh_openers": [
+      "Wer repariert an Ihrer Adresse, und mit welcher Reaktionszeit?",
+      "Welche Wartung bietet der Hersteller an?",
+      "Welche Hersteller eine Gesellschaft im Inland haben, steht im Beitrag ",
+      "Wie die Hersteller Reparaturen und Ersatzteile regeln, zeigt der Beitr",
+      "Wer repariert die Geräte an meiner Adresse, ein eigener Techniker oder",
+      "Wie schnell meldet sich der Techniker, und steht diese Frist im Vertra",
+      "Wie lange deckt die Garantie Seile, Rollen und Polster ab?",
+      "Welche Wartung bieten Sie an, und was kostet sie für meine Geräteliste"
+    ],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "beleuchtung",
+      "betreuung",
+      "eröffnung",
+      "flächenplanung",
+      "gesellschaft",
+      "lieferung",
+      "renovierung",
+      "rückmeldung",
+      "wartung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness bietet",
+      "Beispiel: das 24/7-Studio HolyFit",
+      "Elf Hersteller im Einzelnen: Garantie und Service",
+      "Übersichtstabelle: Garantie, Service und Sortiment"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 8.5,
+    "direction": "lower"
+  },
+  "mean_sentence": 13.6,
+  "sd_sentence": 4.5,
+  "longest_sentence": 28,
+  "hard_failures": 3,
+  "pass": false
+}

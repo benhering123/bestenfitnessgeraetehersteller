@@ -1,0 +1,14 @@
+verify /fitnessgeraete-angebote-vergleichen  (2026-11-27)
+H1 keyword-first: PASS  "Fitnessgeräte-Angebote vergleichen: Worauf Sie bei Herstellerangeboten achten"
+Title 50 chars, description 152 chars: PASS
+Internal in-body links: 6 (4 link-map anchors verbatim + 2 cluster siblings) + /kontakt CTA: PASS (>=3, 3-10). /lieferzeit-fitnessgeraete-hersteller unpublished -> plain text via SmartLink.
+related: ["/service-und-ersatzteile-hersteller","/fitnessgeraete-hersteller-auswaehlen","/garantie-fitnessgeraete-hersteller"] copied from link map: PASS
+Images: 6, all width/height + loading="lazy", alt from manifest: PASS (one per ~410 words of lint prose)
+FAQ: 5 Q&A, FAQPage JSON-LD; HowTo JSON-LD for the 7-question checklist; BlogPosting + BreadcrumbList from layout: PASS (rendered page checked on dev server :65191, stopped)
+Outbound: 2 Wikipedia (Gefahrübergang, Leasing); competitor sources nofollow noopener _blank; telju.de followed
+Gate: 9/9 Layer 1 blocks pass, mean 95 (section 8 on attempt 2)
+Lint: 1 hard failure left (rule of three, 20 factual lists), reading level 9.2, longest sentence 25
+AEO: 66/100
+Word count: 2441 prose words (lint input, captions excluded)
+draft = true, dates 2026-11-26: PASS
+npm run build: exit 0 (prod, route not listed as draft); SHOW_DRAFTS=1 npm run build: exit 0, prerenders this route (run last)

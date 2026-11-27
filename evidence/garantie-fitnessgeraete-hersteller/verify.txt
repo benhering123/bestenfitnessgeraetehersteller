@@ -1,0 +1,16 @@
+verify /garantie-fitnessgeraete-hersteller, 2026-11-27
+
+PASS H1 keyword-first: "Garantie bei Fitnessgeräten: Worauf Sie bei Herstellerangaben achten" (one H1, rendered by PostLayout)
+PASS title 60 chars, description 133 chars, both keyword-first
+PASS internal links in body: 3 link-map anchors verbatim + /kontakt CTA (hub renders; 2 render as plain text until their target posts publish, SmartLink by design)
+PASS related export copied from link-map.json (3 paths)
+PASS outbound authoritative: 2 (Wikipedia Gewährleistung, gesetze-im-internet.de § 377 HGB), target _blank, rel noopener
+PASS competitor sources: all via SourceLink, rel "nofollow noopener", target _blank; telju.de/agb followed
+PASS tables: 2 JSX tables (frame warranty of 11 makers from data/manufacturers frame_warranty with sources and "Nicht angegeben" footnote; Telju per component)
+PASS images: 5, pool site=hersteller (all previously unused), manifest alt text, width/height, loading=lazy, decoding=async (1 per ~425 words)
+PASS FAQ: 5 Q/A, FAQPage JSON-LD; BlogPosting + BreadcrumbList from layout
+PASS word count: 2,124 lint words incl. FAQ and lists (lint-final.json), 55 paragraphs
+PASS gate: 8/8 Layer 1 blocks pass on first attempt, 0 escalated (gate-results.json)
+NOTE lint: 1 hard check open after two rounds: "no rule of three" 24 hits, all sourced fact lists (see humanizer-pass.md); reading level 7.7 (cap 9), longest sentence 24 (cap 25)
+PASS draft = true; dev render with SHOW_DRAFTS=1 returned 200 with robots noindex,nofollow
+PASS SHOW_DRAFTS=1 npm run build exit 0; npm run build exit 0

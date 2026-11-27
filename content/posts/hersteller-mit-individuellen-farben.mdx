@@ -1,0 +1,388 @@
+import { QuickPick } from "@/components/QuickPick";
+import { MAKER_CARD_CSS, SourceList, SourceLink, CorrectionLine } from "@/components/MakerCard";
+import { MAKER_TABLE_CSS } from "@/components/MakerTable";
+import { collectSources, description as makerDescription, isNA, items, loadMakers, priceLine, sources, text } from "@/lib/makers";
+import { SITE_URL, faqPageSchema, jsonLd } from "@/lib/schema";
+
+export const slug = "hersteller-mit-individuellen-farben";
+export const title = "Fitnessgeräte in individueller Farbe: Herstellervergleich";
+export const h1 = "Fitnessgeräte in individueller Farbe: Welche Hersteller fertigen nach Wunsch?";
+export const description = "Fitnessgeräte in individueller Farbe und mit Logo: Elf Hersteller mit Rahmen- und Polsterfarben, Logo, Aufpreis und Lieferzeit im Vergleich, mit Quellen.";
+export const crumb = "Individuelle Farben";
+export const datePublished = "2026-11-26";
+export const dateModified = "2026-11-26";
+export const draft = true;
+export const related = ["/fitnessgeraete-hersteller-deutschland", "/hersteller-direkt-oder-haendler", "/hersteller-fuer-24-7-studios"];
+
+export const makers = loadMakers();
+
+export const quickRows = [
+  {
+    type: "Studio mit eigenem Corporate Design im Kraftbereich",
+    need: "Rahmen, Polster, Nähte und Logo in den Farben des Studios",
+    makers: [
+      { slug: "gym80", basis: "stark_bei:4" },
+      { slug: "panatta", basis: "stark_bei:1" },
+    ],
+  },
+  {
+    type: "Neubau-Studio mit eigener Farbe und festem Budget",
+    need: "Farbe und Logo ohne Aufpreis, auch für ein einzelnes Gerät",
+    makers: [{ slug: "telju-fitness", basis: "stark_bei:0" }],
+  },
+  {
+    type: "Kraftstudio, das aus vielen Standardfarben wählen will",
+    need: "Große Auswahl an Rahmen- und Polsterfarben ab Werk",
+    makers: [{ slug: "atlantis", basis: "stark_bei:3" }],
+  },
+  {
+    type: "Studio, das Geräte vor dem Kauf in Deutschland ansehen will",
+    need: "Showroom in Deutschland und Farben je Serie",
+    makers: [{ slug: "dhz-fitness", basis: "stark_bei:1" }],
+  },
+  {
+    type: "Zweiter Standort mit demselben Markenauftritt",
+    need: "Dieselben Farben und dasselbe Logo an beiden Adressen",
+    makers: [
+      { slug: "gym80", basis: "stark_bei:4" },
+      { slug: "telju-fitness", basis: "stark_bei:0" },
+    ],
+  },
+];
+
+{/* Card picks: the stark_bei and weniger_geeignet_wenn items closest to colour, logo, price and lead time. */}
+export const picks = {
+  "telju-fitness": { s: [0], w: [2, 3] },
+  atlantis: { s: [3], w: [1] },
+  "dhz-fitness": { s: [1], w: [2] },
+  gym80: { s: [4], w: [1] },
+  gymleco: { s: [2], w: [1] },
+  "life-fitness": { s: [1], w: [0] },
+  "matrix-fitness": { s: [0], w: [0] },
+  panatta: { s: [1], w: [2] },
+  precor: { s: [1], w: [1] },
+  "prime-fitness": { s: [2], w: [2] },
+  technogym: { s: [0], w: [0] },
+};
+
+export const CARD_KEYS = ["name", "country_of_origin", "founded", "customisation", "stark_bei", "weniger_geeignet_wenn", "price_publication"];
+
+export function ColourCard({ maker, lead }) {
+  const name = text(maker, "name");
+  const pick = picks[maker.slug];
+  const price = priceLine(maker);
+  const priceSrc = sources(maker, "price_publication")[0];
+  const id = `hersteller-${maker.slug}`;
+  return (
+    <article className={lead ? "maker maker--lead" : "maker"} aria-labelledby={id}>
+      <h3 className="maker__name" id={id}>{name}</h3>
+      <p className="maker__desc">{makerDescription(maker)}</p>
+      <dl className="maker__facts">
+        <div className="maker__price"><dt>Farbe und Logo:</dt><dd>{isNA(maker.fields.customisation) ? "Nicht angegeben" : text(maker, "customisation")}</dd></div>
+        <div><dt>Stark bei:</dt><dd><ul>{pick.s.map((i) => <li key={i}>{items(maker, "stark_bei")[i]}</li>)}</ul></dd></div>
+        <div><dt>Weniger geeignet, wenn:</dt><dd><ul>{pick.w.map((i) => <li key={i}>{items(maker, "weniger_geeignet_wenn")[i]}</li>)}</ul></dd></div>
+        <div className="maker__price"><dt>Preis:</dt><dd>{price.text}{priceSrc && <> (<SourceLink href={priceSrc}>Quelle</SourceLink>)</>}</dd></div>
+      </dl>
+      <details className="maker__more">
+        <summary>Quellen ({collectSources(maker, CARD_KEYS).length})</summary>
+        <SourceList maker={maker} keys={CARD_KEYS} />
+      </details>
+      <CorrectionLine maker={maker} />
+    </article>
+  );
+}
+
+{/* Overview table. Each verdict is read from the maker's data file; the cell links the first source of the named field. A cell may name its own field as [verdict, key]. */}
+export const COLS = [
+  { label: "Rahmenfarbe wählbar", key: "customisation" },
+  { label: "Polsterfarbe wählbar", key: "customisation" },
+  { label: "Logo auf dem Gerät", key: "customisation" },
+  { label: "Farbe und Logo ohne Aufpreis", key: "customisation" },
+  { label: "Mehr Lieferzeit für Sonderfarben", key: "customisation" },
+];
+
+export const ROWS = {
+  "telju-fitness": ["Ja", "Ja", "Ja", "Ja", ["Nein", "lead_time"]],
+  atlantis: ["Ja", "Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+  "dhz-fitness": ["Ja", "Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+  gym80: ["Ja", "Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+  gymleco: ["Ja", "Ja", "Nicht angegeben", "Teilweise", "Nicht angegeben"],
+  "life-fitness": ["Auf Anfrage", "Auf Anfrage", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+  "matrix-fitness": ["Teilweise", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+  panatta: ["Ja", "Ja", "Ja", "Nicht angegeben", "Nicht angegeben"],
+  precor: ["Ja", "Ja", "Nicht angegeben", "Nicht angegeben", "Ja"],
+  "prime-fitness": ["Nicht angegeben", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+  technogym: ["Teilweise", "Auf Anfrage", "Nicht angegeben", "Nicht angegeben", "Nicht angegeben"],
+};
+
+export function ColourTable() {
+  const keys = ["name", "customisation", "lead_time"];
+  return (
+    <div className="overview">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Übersichtstabelle: Farbe, Logo, Aufpreis und Lieferzeit der Fitnessgeräte-Hersteller",
+        url: `${SITE_URL}/${slug}#uebersichtstabelle`,
+        itemListOrder: "https://schema.org/ItemListUnordered",
+        numberOfItems: makers.length,
+        itemListElement: makers.map((m, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Organization", name: text(m, "name"), url: sources(m, "name")[0] } })),
+      })} />
+      <div className="overview__scroll" tabIndex={0} role="region" aria-label="Übersichtstabelle, horizontal scrollbar">
+        <table>
+          <caption>Farbe, Logo, Aufpreis und Lieferzeit bei elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr><th scope="col">Hersteller</th>{COLS.map((c) => <th scope="col" key={c.label}>{c.label}</th>)}</tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => (
+              <tr key={m.slug}>
+                <th scope="row">{text(m, "name")}</th>
+                {ROWS[m.slug].map((cell, i) => {
+                  const [v, key] = Array.isArray(cell) ? cell : [cell, COLS[i].key];
+                  const src = isNA(m.fields[key]) ? undefined : sources(m, key)[0];
+                  return <td key={i}>{v === "Nicht angegeben" || !src ? <span className={v === "Nicht angegeben" ? "v-na" : undefined}>{v}</span> : <SourceLink href={src}>{v}</SourceLink>}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__notes">
+        <p>„Nicht angegeben“ heißt: Die Website des Herstellers nennt den Wert nicht. „Auf Anfrage“ heißt: Der Hersteller nennt die Option, die Details klärt sein Vertrieb. „Teilweise“ heißt: Die Option gilt nur für einen Teil der Fälle, bei Matrix Fitness je nach Markt, bei Technogym für die Linie Artis, bei Gymleco für die Standardfarben, während Sonderfarben am Rahmen 10 % Aufpreis kosten.</p>
+      </div>
+      <div className="overview__sources">
+        <h3>Quellen zur Tabelle</h3>
+        {makers.map((m) => (
+          <details key={m.slug}>
+            <summary>{text(m, "name")} ({collectSources(m, keys).length})</summary>
+            <SourceList maker={m} keys={keys} />
+          </details>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export const faqs = [
+  {
+    question: "Welche Hersteller bieten Fitnessgeräte in individueller Farbe an?",
+    answer:
+      "Zehn von elf verglichenen Herstellern gewerblicher Studiogeräte bieten eine Farbwahl an. Das sind Telju Fitness, gym80, Panatta, Atlantis Strength, DHZ Fitness, Gymleco, Precor, Matrix Fitness, Technogym und Life Fitness. PRIME Fitness nennt keine Farbwahl. Der Umfang reicht von zwei Standardfarben für den Rahmen bis zu über 2.000 Kombinationen bei Panatta. Telju Fitness nennt 40 RAL-Farben für den Rahmen, Stand November 2026.",
+  },
+  {
+    question: "Kann ich Fitnessgeräte mit Logo bestellen?",
+    answer:
+      "Ein Logo auf dem Gerät nennen fünf von elf verglichenen Herstellern: Telju Fitness, gym80, Panatta, Atlantis Strength und DHZ Fitness. Telju Fitness stickt es ins Lederpolster oder bringt es als Prägung oder Lasergravur auf den Rahmen. gym80 bietet gestickte oder gelaserte Logos, dazu Hantelscheiben mit gelasertem Logo. Panatta stickt Logos vorne bis 14 × 14 cm und seitlich bis 20 × 4 cm. Atlantis Strength bringt Logos auf das Polster, DHZ Fitness nennt Logo-Branding, Stand November 2026.",
+  },
+  {
+    question: "Kostet eine Sonderfarbe Aufpreis?",
+    answer:
+      "Den Aufpreis für die Farbe nennen nur zwei von elf verglichenen Herstellern. Gymleco berechnet für Sonderfarben am Rahmen 10 % Aufpreis. Telju Fitness liefert 40 RAL-Farben, Polster, Nähte und Logo ohne Aufpreis, schon ab einem Gerät. Die übrigen Hersteller nennen keinen Preis für Farbe und Logo, Stand November 2026. Lassen Sie sich den Aufpreis je Gerät deshalb schriftlich ins Angebot schreiben.",
+  },
+  {
+    question: "Verzögert eine individuelle Farbe die Eröffnung?",
+    answer:
+      "Eine individuelle Farbe kann je nach Hersteller die Lieferzeit verlängern. Precor nennt für Sonderfarben am Rahmen und weitere Polsterfarben eine längere Vorlaufzeit. Bei Telju Fitness verlängern Farbe und Logo die Lieferzeit nicht, die Übergabe folgt durchschnittlich 90 Arbeitstage nach der Auftragsbestätigung. Die übrigen Hersteller nennen dazu nichts, Stand November 2026. Fragen Sie nach dem Liefertermin für Geräte in Ihrer Farbe und planen Sie vom Eröffnungstermin rückwärts.",
+  },
+  {
+    question: "Wer betreibt diese Seite und wie aktuell sind die Angaben?",
+    answer:
+      "Diese Seite betreibt die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande. Sie ist der Vertragspartner von Telju Fitness, einem der elf verglichenen Hersteller. Alle Angaben stammen von den Websites der Hersteller, geprüft am 25. und 26. November 2026. Steht im Vergleich Nicht angegeben, nennt die Website des Herstellers dazu nichts. Preise für Farbe und Logo fragen Sie bei jedem Hersteller selbst an.",
+  },
+];
+
+<style href="post-farben" precedence="medium">{MAKER_CARD_CSS + MAKER_TABLE_CSS}</style>
+<script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqPageSchema(faqs))} />
+
+<p className="post__data">Daten der Fitnessgeräte-Hersteller von deren Websites, Stand November 2026.</p>
+
+## Welche Hersteller fertigen Fitnessgeräte in individueller Farbe?
+
+Fitnessgeräte in individueller Farbe bieten zehn von elf verglichenen Herstellern gewerblicher Studiogeräte an. Nur PRIME Fitness nennt auf seiner Website keine Farbwahl. Ein Logo auf dem Gerät nennen fünf Hersteller: Telju Fitness, gym80, Panatta, Atlantis Strength und DHZ Fitness. Individuell heißt dabei meist, dass Sie Rahmen- und Polsterfarbe aus der Liste des Herstellers wählen. Eine Sonderfarbe außerhalb dieser Liste nennen gym80, Atlantis Strength, Gymleco und Precor.
+
+Prüfen Sie drei Punkte: welche Teile in Ihrer Farbe kommen, ob die Farbe Aufpreis kostet und ob sie die Lieferzeit verlängert. Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.
+
+Farbe kann bei einem Studiogerät fünf Teile meinen: Rahmen, Verkleidung, Polster, Naht und Logo. Fragen Sie jeden Hersteller, welche dieser Teile er in Ihrer Farbe liefert.
+
+Eine Farbe aus der Liste des Herstellers ist eine Palettenfarbe. Eine Sonderfarbe liegt außerhalb dieser Liste, etwa der genaue Farbton aus dem <a href="https://de.wikipedia.org/wiki/Corporate_Design" target="_blank" rel="noopener">Corporate Design</a> Ihres Studios.
+
+Bauen Sie Ihr erstes Studio, legen Sie die Gerätefarben zusammen mit dem Konzept für Boden und Wände fest. Für einen zweiten Standort nehmen Sie die Farben und das Logo von Standort 1. Fragen Sie dann, ob der Hersteller genau denselben Farbton noch einmal liefern kann.
+
+Alle Marken im Überblick finden Sie unter [Fitnessgeräte-Marken für Studiobetreiber](/fitnessgeraete-hersteller-vergleich).
+
+<figure>
+  <img src="/img/grosses-fitnessstudio-orange-kabelzugtuerme-shock.webp" alt="Großes Fitnessstudio mit orangefarbenen Telju-SHOCK-Kabelzugtürmen und Steckgewicht-Geräten" width={1000} height={666} loading="lazy" decoding="async" />
+  <figcaption>Kabelzugtürme der Linie SHOCK mit orangefarbenem Rahmen. Foto: Telju Fitness</figcaption>
+</figure>
+
+<h2 id="schnell-waehlen">Schnell wählen: Welcher Hersteller passt zu Ihrem Farbwunsch?</h2>
+
+Für Rahmen, Polster, Nähte und Logo im Corporate Design Ihres Studios nennen gym80 und Panatta die passenden Optionen. gym80 bietet 5 Standardfarben für Rahmen und Verkleidung, 18 Standard-Polsterfarben mit Wunsch-Nahtfarbe und gestickte oder gelaserte Logos. Panatta nennt über 2.000 Farbkombinationen für Rahmen und Polster sowie Logo-Stickerei. Wollen Sie Farbe und Logo ohne Aufpreis, auch für ein einzelnes Gerät, passt Telju Fitness mit 40 RAL-Farben für den Rahmen.
+
+Eine große Auswahl ab Werk nennt Atlantis Strength mit 13 Rahmenfarben und 12 Standard-Polsterfarben. Geräte vor dem Kauf in Deutschland ansehen können Sie bei DHZ Fitness, im Showroom in Berlin mit über 700 m². Für zwei Standorte mit einem Markenauftritt fragen Sie Hersteller, die Rahmen, Polster und Logo anbieten, etwa gym80 und Telju Fitness. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+Jede Zeile der Tabelle nennt einen Farbwunsch und die Hersteller, deren eigene Angaben dazu passen. Suchen Sie zuerst die Zeile, die Ihr Studio beschreibt.
+
+<QuickPick rows={quickRows} caption="Schnell wählen: Studiotyp und passende Hersteller nach Farbe und Logo, Stand November 2026" />
+
+Passen zwei Zeilen zu Ihrem Studio, fragen Sie Hersteller aus beiden Zeilen an. So vergleichen Sie zwei Angebote für dieselbe Geräteliste.
+
+Eine Zeile sagt nichts über den Preis der Farbe. Den Aufpreis für Farbe und Logo veröffentlichen nur Telju Fitness und Gymleco.
+
+<figure>
+  <img src="/img/fitnessstudio-shock-geraete-holzboden-gelb.webp" alt="Telju-SHOCK-Geräte mit gelben Akzenten in einem Fitnessstudio mit Holzboden" width={661} height={1000} loading="lazy" decoding="async" />
+  <figcaption>SHOCK-Geräte mit gelben Akzenten. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Was Telju Fitness bietet
+
+Telju Fitness fertigt Studiogeräte in Ihrer Farbe und mit Ihrem Logo ohne Aufpreis, schon ab einem Gerät. Für den Rahmen stehen 40 RAL-Farben zur Wahl. Polsterfarbe und Lederart wählen Sie frei, dazu Nähte in einer Kontrastfarbe. Ihr Logo kommt als Stickerei auf das Polster oder als Prägung oder Lasergravur auf den Rahmen.
+
+Die Individualisierung gilt für die Linien SHOCK, Heavy Lifters und PEAK sowie für Racks. Sie verlängert die Lieferzeit nicht: Ab Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, Lieferung und Montage eingeschlossen.
+
+Telju Fitness baut seit 1985 Geräte in zwei Werken in Spanien, in Alcabón und Torrijos, und verkauft direkt ohne Händler. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt.
+
+### 40 RAL-Farben für den Rahmen
+
+Für den Rahmen wählen Sie bei Telju Fitness aus 40 RAL-Farben. Bei <a href="https://de.wikipedia.org/wiki/RAL-Farbe" target="_blank" rel="noopener">RAL</a> hat jeder Farbton eine feste Nummer, und diese Nummer kann im Auftrag stehen. Die Auswahl gilt für SHOCK, Heavy Lifters, PEAK, Custom Racks und weitere Racks. Mehr zum Hersteller lesen Sie unter [Telju Fitness mit 40 Farboptionen](/telju-fitness-hersteller).
+
+### Polster und Nähte in Ihrer Farbe
+
+Polsterfarbe und Lederart wählen Sie bei Telju Fitness frei. Die Nähte können in einer Kontrastfarbe kommen, etwa weiß auf braunem Leder. Rahmen und Polster wählen Sie getrennt voneinander, so lässt sich ein dunkler Rahmen mit hellem Leder kombinieren.
+
+<figure>
+  <img src="/img/brustpresse-beige-braunes-leder.webp" alt="Telju-Brustpresse mit beigem Rahmen und dunkelbraunem Lederpolster" width={700} height={466} loading="lazy" decoding="async" />
+  <figcaption>Brustpresse mit beigem Rahmen und dunkelbraunem Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Fitnessgeräte mit Logo: Stickerei, Prägung oder Lasergravur
+
+Ihr Logo bringt Telju Fitness auf zwei Wegen auf das Gerät. Als Stickerei sitzt es im Lederpolster, auf dem Rahmen kommt es als Prägung oder als Lasergravur. Für jedes Verfahren brauchen Sie Ihr Logo als Datei. Fragen Sie im Gespräch, welches Dateiformat Telju Fitness dafür braucht.
+
+<figure>
+  <img src="/img/gesticktes-logo-lederpolster-braun.webp" alt="Gesticktes Studio-Logo auf einem braunen Lederpolster eines Telju-Geräts" width={1000} height={667} loading="lazy" decoding="async" />
+  <figcaption>Gesticktes Studio-Logo im Lederpolster. Foto: Telju Fitness</figcaption>
+</figure>
+
+### Ohne Aufpreis, schon ab einem Gerät
+
+Farbe und Logo bekommen Sie bei Telju Fitness ohne Aufpreis. Das gilt schon ab einem Gerät, auch für ein kleines Studio. Eine Preisliste hat Telju Fitness nicht, einzelne Geräte beginnen bei 1.800 €. Den Preis für Ihre Geräteliste sehen Sie im Angebot.
+
+### Farbe ohne längere Lieferzeit
+
+Farbe und Logo verlängern die Lieferzeit bei Telju Fitness nicht. Von der Auftragsbestätigung bis zur Übergabe dauert es durchschnittlich 90 Arbeitstage, Individualisierung, Lieferung und Montage eingeschlossen. Planen Sie mit dieser Zahl vom Eröffnungstermin rückwärts und lassen Sie sich den Termin im Auftrag bestätigen.
+
+### Farbige Geräte auch im Leasing
+
+Geräte in Ihrer Wunschfarbe können Sie leasen. Leasing gibt es nur für Unternehmen und ab 10.000 € Auftragswert. Im 50/50-Modell zahlen Sie 50 % an und den Rest in festen Monatsraten direkt an Telju Fitness, ohne Bonitätsprüfung. Alternativ läuft ein Finanzierungsleasing über einen Partner.
+
+### Beispiel: Pillars of Strength in Dordrecht
+
+Pillars of Strength in Dordrecht, Niederlande, ist ein Studio mit 220 m². Ein Mitinhaber von Telju Fitness ist daran beteiligt, und das Studio dient als Showroom von Telju Fitness. Telju Fitness lieferte die Geräte und baute den Innenausbau.
+
+Die Rahmen sind dunkelgrau, das Lederpolster ist braun mit weißen Nähten, ohne Aufpreis. Die Produktion dauerte 83 Tage, der Aufbau 3 Tage. Das Studio nimmt höchstens 200 Mitglieder auf und war nach einem Jahr voll.
+
+### Wann ein anderer Hersteller besser passt
+
+Telju Fitness fertigt auf Bestellung. Brauchen Sie Geräte in wenigen Wochen, passt Telju Fitness nicht. Einen Showroom in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht, DHZ Fitness zeigt seine Geräte in Berlin auf über 700 m². Liegt Ihr Farbton außerhalb der 40 RAL-Farben, nennen gym80, Atlantis Strength, Gymleco und Precor Sonderfarben.
+
+Hantelscheiben mit gelasertem Logo nennt gym80. Wollen Sie Gerätepreise vorab aus einer Preisliste vergleichen, passt Telju Fitness ebenfalls nicht, denn den genauen Preis nennt Telju Fitness erst im Angebot.
+
+<h2 id="hersteller">Elf Hersteller im Einzelnen: Rahmen, Polster und Logo</h2>
+
+Von elf Herstellern gewerblicher Studiogeräte nennen zehn eine Farbwahl für ihre Geräte. Der Umfang reicht von zwei Standardfarben für den Rahmen bis zu über 2.000 Kombinationen. Panatta nennt über 2.000 Farbkombinationen für Rahmen und Polster, Telju Fitness 40 RAL-Farben für den Rahmen, Atlantis Strength 13 Rahmenfarben. gym80 bietet 5 Standardfarben und Sonderlackierungen auf Anfrage, DHZ Fitness Farben je Serie, bei S FORCE etwa 5 Rahmenfarben.
+
+Gymleco und Precor haben je zwei Standardfarben für den Rahmen und fertigen Sonderfarben, Gymleco gegen 10 % Aufpreis, Precor mit längerer Vorlaufzeit. Matrix Fitness nennt fünf Rahmenfarben je nach Markt, Technogym drei Ausführungen der Linie Artis und das Technogym Atelier. Life Fitness nennt Farben auf Anfrage, PRIME Fitness nennt keine Farbwahl. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.
+
+<ol className="makers">
+  {makers.map((m, i) => (
+    <li key={m.slug}>
+      <ColourCard maker={m} lead={i === 0} />
+    </li>
+  ))}
+</ol>
+
+Die Zeile Farbe und Logo auf jeder Karte gibt die Angaben des Herstellers in seinen eigenen Worten wieder. Steht dort auf Anfrage, klären Sie die Optionen im Gespräch.
+
+Den Farbauftrag nimmt je nach Vertriebsweg der Hersteller selbst oder ein Händler an. Kaufen Sie beim Händler, lassen Sie den RAL-Code oder Farbnamen im Händlerauftrag festhalten. Die Unterschiede beschreibt der Beitrag [Direktvertrieb oder Händler](/hersteller-direkt-oder-haendler).
+
+<h2 id="uebersichtstabelle">Übersichtstabelle: Farbe, Logo, Aufpreis und Lieferzeit</h2>
+
+Die Rahmenfarbe wählen Sie laut Website bei sieben von elf Herstellern. Bei Matrix Fitness und Technogym hängt die Wahl vom Markt oder von der Linie ab. Ein Logo auf dem Gerät nennen fünf Hersteller: Telju Fitness, gym80, Panatta, Atlantis Strength und DHZ Fitness.
+
+Was die Farbe kostet, veröffentlichen nur zwei Hersteller. Telju Fitness individualisiert ohne Aufpreis, Gymleco berechnet für Sonderfarben am Rahmen 10 % Aufpreis. Auch zur Lieferzeit äußern sich nur zwei: Bei Telju Fitness ist die Individualisierung in den durchschnittlich 90 Arbeitstagen enthalten, Precor nennt für Sonderfarben eine längere Vorlaufzeit.
+
+Jede Zelle nennt Ja, Nein, Teilweise, Auf Anfrage oder Nicht angegeben, nach den Websites der Hersteller, Stand November 2026. Nicht angegeben heißt, dass die Website des Herstellers dazu nichts nennt.
+
+<ColourTable />
+
+Steht in einer Zelle Auf Anfrage, fragen Sie nach der Farbliste und nach dem Preis. Bei Nicht angegeben fragen Sie zuerst, ob es die Option gibt. Lassen Sie sich beide Antworten schriftlich geben, mit Aufpreis je Gerät und Lieferzeit.
+
+Haben Sie schon ein Studio, vergleichen Sie die Zellen mit dem, was Ihr bisheriger Hersteller geliefert hat. So sehen Sie, wer Ihre Farben für den zweiten Standort liefern kann.
+
+<figure>
+  <img src="/img/telju-innovate-brustpresse-weiss.webp" alt="Weiße Brustpresse der Telju-Innovate-Linie vor blauem Hintergrund" width={806} height={1000} loading="lazy" decoding="async" />
+  <figcaption>Brustpresse mit weißem Rahmen. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Kostet eine individuelle Farbe Aufpreis oder Lieferzeit?
+
+Ob eine individuelle Farbe Aufpreis oder Lieferzeit kostet, veröffentlichen die wenigsten Hersteller, deshalb gehört beides schriftlich ins Angebot. Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Aufpreis und Liefertermin für die Farbe vor der Unterschrift zu klären.
+
+Von elf verglichenen Herstellern machen nur zwei eine Angabe zum Aufpreis. Gymleco berechnet für Sonderfarben am Rahmen 10 % Aufpreis, Telju Fitness individualisiert ohne Aufpreis. Zur Lieferzeit nennt Precor für Sonderfarben am Rahmen und weitere Polsterfarben eine längere Vorlaufzeit. Bei Telju Fitness ist die Individualisierung in durchschnittlich 90 Arbeitstagen ab Auftragsbestätigung enthalten.
+
+Die übrigen Hersteller nennen weder Aufpreis noch Lieferzeit für Farbe und Logo, Stand November 2026. Planen Sie deshalb vom Eröffnungstermin rückwärts und fragen Sie nach dem Termin für Geräte in Ihrer Farbe.
+
+Bei Telju Fitness zählen die durchschnittlich 90 Arbeitstage ab der Auftragsbestätigung. Die Farbwahl ist Teil des Auftrags. Legen Sie deshalb Farbe und Logo vor der Bestellung fest.
+
+Precor nennt für Sonderfarben eine längere Vorlaufzeit, aber keine Zahl. Fragen Sie jeden Hersteller, ab welchem Tag er die Lieferzeit zählt und wie lange Ihre Farbe dauert.
+
+Für ein Studio ohne Personal ist die Farbe ein Punkt neben Bauweise und Service. Hersteller dafür finden Sie unter [robuste Geräte für 24/7-Studios](/hersteller-fuer-24-7-studios).
+
+Planen Sie ein kleines Studio mit wenigen Geräten, fragen Sie, ob die Farbwahl auch für ein einzelnes Gerät gilt. Mehr dazu lesen Sie unter [Hersteller für Boutique-Studios](/hersteller-fuer-boutique-und-pt-studios).
+
+<figure>
+  <img src="/img/telju-shock-schulterpresse.webp" alt="Telju-SHOCK-Schulterpresse mit Steckgewicht" width={700} height={467} loading="lazy" decoding="async" />
+  <figcaption>SHOCK-Schulterpresse mit schwarzem Rahmen und schwarzem Polster. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Fragen für jedes Angebotsgespräch
+
+Stellen Sie jedem Hersteller fünf Fragen, bevor Sie Geräte in Ihrer Farbe bestellen. Sie fragen, welche Rahmen- und Polsterfarben zur Wahl stehen und ob Ihr Farbton aus der Liste oder als Sonderfarbe kommt. Dann klären Sie, mit welchem Verfahren Ihr Logo auf das Gerät kommt.
+
+Danach fragen Sie nach dem Aufpreis für Farbe und Logo und ob er für jedes Gerät gilt. Zuletzt klären Sie, ob die Farbe die Lieferzeit verlängert. Halten Sie vorher Ihre Studiofarben als RAL-Code oder Farbmuster bereit, dazu Ihr Logo als Datei.
+
+Nur Telju Fitness und Gymleco nennen den Preis der Farbwahl, nur Telju Fitness und Precor die Wirkung auf die Lieferzeit, Stand November 2026. Legen Sie die Antworten aller Hersteller nebeneinander, bevor Sie über den Gerätepreis sprechen.
+
+1. Steht mein Farbton in Ihrer Farbliste, oder ist er eine Sonderfarbe? Bei Gymleco kostet eine Sonderfarbe Aufpreis, bei Precor dauert sie länger.
+2. Wie kommt mein Logo auf das Gerät? Je nach Verfahren sitzt das Logo auf dem Polster oder auf dem Rahmen.
+3. Was kostet die Farbe je Gerät, und gilt das schon ab einem Gerät? Nur zwei der elf Hersteller veröffentlichen den Preis der Farbwahl.
+4. Verlängert die Farbe die Lieferzeit, und um wie viele Tage? Ihr Eröffnungstermin hängt am Tag der Übergabe.
+5. Schreiben Sie den Farbton mit RAL-Code in den Auftrag? Mit dem Code im Auftrag prüfen Sie den Farbton bei der Übergabe und bestellen ihn für einen zweiten Standort nach.
+
+Schicken Sie die fünf Fragen vor dem Gespräch per E-Mail an jeden Hersteller. Dann kommen die Antworten schriftlich zurück, und Sie können sie dem Angebot beilegen.
+
+<figure>
+  <img src="/img/fitnessstudio-shock-kabelzug-gruene-polster.webp" alt="Telju-SHOCK-Kabelzugturm mit grünen Polstern in einer großen Trainingshalle" width={1000} height={668} loading="lazy" decoding="async" />
+  <figcaption>Kabelzugturm der Linie SHOCK mit grünen Polstern. Foto: Telju Fitness</figcaption>
+</figure>
+
+## Häufige Fragen zu Fitnessgeräten in individueller Farbe
+
+<div className="post__faq">
+  {faqs.map((f) => (
+    <section key={f.question}>
+      <h3>{f.question}</h3>
+      <p>{f.answer}</p>
+    </section>
+  ))}
+</div>
+
+## Angebot für Ihr Studio anfragen
+
+Schicken Sie Telju Fitness Ihre Studiofarben als RAL-Code und Ihr Logo als Datei. Sie bekommen ein Angebot mit Farbe und Logo ohne Aufpreis und dem Termin für die Übergabe.
+
+<a className="post__cta" href="/kontakt">Angebot für Ihr Studio anfragen</a>
+
+<p className="post__tm">Alle genannten Marken sind Marken ihrer jeweiligen Inhaber. Telju Fitness nennt sie nur, um Hersteller sachlich zu vergleichen.</p>

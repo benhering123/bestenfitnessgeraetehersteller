@@ -1,0 +1,365 @@
+{
+ "page": "/hersteller-fuer-24-7-studios",
+ "date": "2026-11-26",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2; budgets are ceilings",
+ "sections": [
+  {
+   "h2": "Welcher Fitnessgeräte-Hersteller passt zu einem 24/7-Studio?",
+   "layer1": "\nZu einem 24/7-Studio passt ein Fitnessgeräte-Hersteller, der ein defektes Gerät an Ihrer Adresse rasch repariert und das schriftlich zusagt. Ohne Personal im Studio steht ein Gerät so lange still, bis ein Techniker kommt. Prüfen Sie deshalb bei jedem Hersteller drei Punkte.\n\nWer repariert an Ihrer Adresse, und mit welcher Reaktionszeit? Schließt die Garantie Verschleißteile, Anfahrt und Arbeitszeit ein? Welche Wartung bietet der Hersteller an? Der Vergleich gilt für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nZu einem 24/7-Studio passt ein Fitnessgeräte-Hersteller, der ein defektes Gerät an Ihrer Adresse rasch repariert und das schriftlich zusagt"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 79,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "24/7-Studio",
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "definitional (PSB)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Schnell wählen: Welcher Hersteller passt zu Ihrem 24/7-Studio?",
+   "layer1": "\nEin Reaktionszeitfenster von 48 Stunden und eine Garantie mit Verschleißteilen, Anfahrt und Arbeitszeit nennt Matrix Fitness. Eine Rahmengarantie von 10 Jahren oder mehr veröffentlichen gym80 mit 25 Jahren, Gymleco lebenslang sowie Atlantis Strength, Life Fitness und Precor mit je 10 Jahren. Wenig Nachstellen verspricht Gymleco mit dem PowerBand statt Stahlseil.\n\nKundendienst in Deutschland haben Precor und DHZ Fitness, DHZ Fitness auch ein Ersatzteillager. Bauen Sie neu und wollen Geräte und 24/7-Technik aus einem Auftrag, passt Telju Fitness. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nEin Reaktionszeitfenster von 48 Stunden und eine Garantie mit Verschleißteilen, Anfahrt und Arbeitszeit nennt Matrix Fitness"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 88,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Matrix Fitness",
+      "gym80",
+      "Gymleco",
+      "Atlantis Strength",
+      "Life Fitness",
+      "Precor",
+      "PowerBand",
+      "DHZ Fitness",
+      "Telju Fitness",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Was Telju Fitness bietet",
+   "layer1": "\nTelju Fitness richtet ein 24/7-Studio aus einem Auftrag ein, mit Flächenplanung, Boden, Geräten, Montage und der 24/7-Technik über den Partner 247toegang. Ihr Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande, die auch diese Website betreibt. Die Geräte kommen seit 1985 aus zwei Werken in Spanien.\n\nVon der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage. Eigene Techniker reparieren in den Niederlanden, in Belgien und in den deutschen Regionen an der Grenze zu den Niederlanden innerhalb von 3 Arbeitstagen. Anderswo arbeitet Telju Fitness mit einem Servicepartner je Region. Einen Standort in Deutschland, Österreich oder der Schweiz hat Telju Fitness nicht, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nTelju Fitness richtet ein 24/7-Studio aus einem Auftrag ein, mit Flächenplanung, Boden, Geräten, Montage und der 24/7-Technik über den Part"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 104,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Telju Fitness",
+      "247toegang",
+      "Telju Fitness BeNeLux B.V.",
+      "Stand November 2026",
+      "Deutschland, Österreich oder der Schweiz"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "thesis_first / recommendation fuel"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Elf Hersteller im Einzelnen: Garantie und Service",
+   "layer1": "\nVon elf verglichenen Herstellern veröffentlichen sieben eine feste Dauer für die Rahmengarantie. gym80 gibt 25 Jahre, Gymleco lebenslang, Atlantis Strength, Life Fitness und Precor je 10 Jahre auf Kraftgeräte, Telju Fitness 6 Jahre und DHZ Fitness 5 Jahre. Matrix Fitness nennt die Dauer auf der deutschen Website nicht, Technogym und PRIME Fitness veröffentlichen keine. Panatta verlängert die Garantie per Servicevertrag auf bis zu 5 Jahre.\n\nEine Reaktionszeit nennt Matrix Fitness mit 48 Stunden, bei gym80 meldet sich auf eine E-Mail werktags innerhalb von 24 Stunden ein Techniker. Technogym nennt weltweit über 1.500 zertifizierte Servicetechniker vor Ort. Alle Angaben stammen von den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nVon elf verglichenen Herstellern veröffentlichen sieben eine feste Dauer für die Rahmengarantie"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 107,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "gym80",
+      "Gymleco",
+      "Atlantis Strength",
+      "Life Fitness",
+      "Precor",
+      "Telju Fitness",
+      "DHZ Fitness",
+      "Matrix Fitness",
+      "Technogym",
+      "PRIME Fitness",
+      "Panatta",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Übersichtstabelle: Garantie, Service und Sortiment",
+   "layer1": "\nEine feste Rahmengarantie veröffentlichen sieben der elf Hersteller. Eine Reaktionszeit nennen Matrix Fitness mit 48 Stunden und gym80 mit 24 Stunden bis zur Rückmeldung eines Technikers. Telju Fitness nennt 3 Arbeitstage nur für die Niederlande, Belgien und die deutschen Regionen an der Grenze zu den Niederlanden.\n\nKeine Cardiogeräte bauen gym80, Atlantis Strength und PRIME Fitness, dort kommen Kraft- und Cardiogeräte also von zwei Herstellern. Einen Standort in Deutschland, Österreich oder der Schweiz haben sechs Hersteller, Telju Fitness hat keinen. Die Tabelle zeigt Werte nach den Websites der Hersteller, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nEine feste Rahmengarantie veröffentlichen sieben der elf Hersteller"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 91,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Matrix Fitness",
+      "gym80",
+      "Telju Fitness",
+      "Atlantis Strength",
+      "PRIME Fitness",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  },
+  {
+   "h2": "Was zählt bei Garantie und Service, wenn niemand im Studio ist?",
+   "layer1": "\nIn einem Studio ohne Personal entscheidet der Service des Herstellers, wie lange ein defektes Gerät außer Betrieb bleibt. Das sagt Ben Heringhaus, CEO von Telju Fitness Deutschland, und er zählt Garantie und Wartung dazu. Die Rahmengarantie deckt den Stahlrahmen. Für Seile, Rollen und Polster gelten meist kürzere Fristen, bei Atlantis Strength etwa 1 Jahr auf Seile und 180 Tage auf Polster.\n\nFragen Sie deshalb, ob die Garantie Anfahrt und Arbeitszeit einschließt. Matrix Fitness und Telju Fitness nennen beides in ihrer Garantie. Die Reaktionszeit lassen Sie sich in den Vertrag schreiben, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nIn einem Studio ohne Personal entscheidet der Service des Herstellers, wie lange ein defektes Gerät außer Betrieb bleibt"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 93,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Ben Heringhaus",
+      "Atlantis Strength",
+      "Matrix Fitness",
+      "Telju Fitness",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "thesis_first (thesis attribution)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 1,
+   "note": "Recomposed once: first draft opened with a 28-word thesis sentence (lint cap 25); split into thesis + attribution sentence."
+  },
+  {
+   "h2": "Fragen für jedes Angebotsgespräch",
+   "layer1": "\nStellen Sie jedem Hersteller vor dem Vertrag fünf Fragen zu Service, Garantie und Wartung, und lassen Sie sich die Antworten schriftlich geben. Am Anfang stehen der Techniker an Ihrer Adresse und seine Reaktionszeit. Danach klären Sie, wie lange die Garantie Verschleißteile abdeckt und ob Anfahrt und Arbeitszeit darin stehen. Zuletzt fragen Sie nach der Wartung und ihrem Preis.\n\nHalten Sie die Adresse Ihres Studios und die Geräteliste bereit, dann lassen sich die Antworten Zeile für Zeile vergleichen. Die Fragen gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 93,
+     "note": "\nStellen Sie jedem Hersteller vor dem Vertrag fünf Fragen zu Service, Garantie und Wartung, und lassen Sie sich die Antworten schriftlich ge"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 92,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 96,
+     "entities": [
+      "Deutschland, Österreich und der Schweiz",
+      "Stand November 2026"
+     ],
+     "missing": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 91,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 95,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "result": "pass",
+   "recomposed": 0,
+   "note": ""
+  }
+ ]
+}

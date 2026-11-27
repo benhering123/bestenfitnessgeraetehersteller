@@ -1,0 +1,487 @@
+{
+ "page": "/fitnessgeraete-angebote-vergleichen",
+ "date": "2026-11-27",
+ "method": "docs/plan/blog-seo-two-layer-method.txt, 7 checks per Layer 1, recompose max 2",
+ "sections": [
+  {
+   "h2": "Wie vergleichen Sie Fitnessgeräte-Angebote verschiedener Hersteller?",
+   "layer1": "Fitnessgeräte-Angebote vergleichen Sie in fünf Schritten: gleiche Geräteliste und Adresse, Positionen aufschlüsseln, Summe bis zur Übergabe rechnen, Zusagen schriftlich einholen, Zahlung und Gültigkeit prüfen. Die schriftlichen Zusagen betreffen Liefertermin, Garantie und Service.\n\nBevor Sie anfragen, legen Sie Geräteliste, Adresse und Eröffnungstermin fest und schicken allen Herstellern dieselben Angaben. Die fünf Schritte gelten für gewerbliche Studios in Deutschland, Österreich und der Schweiz, Stand November 2026. Die Herstellerdaten für Ihren Angebotsvergleich finden Sie je Hersteller mit Quelle.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 94
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 95,
+     "note": "Fitnessgeräte-Angebote vergleichen Sie in fünf Schritten: gleiche Geräteliste und Adresse, Positionen aufschlü"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 75,
+     "budget": 120
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Stand November 2026",
+      "Deutschland, Österreich und der Schweiz"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural (PSB)"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 92
+    }
+   },
+   "score": 96,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Warum nennen Hersteller den Preis erst im Angebot?",
+   "layer1": "Stand November 2026 veröffentlicht keiner der elf Hersteller eine Preisliste für Studiogeräte in Deutschland, Österreich und der Schweiz, den Preis nennt jeder erst im Angebot. Atlantis Strength kalkuliert jedes Projekt einzeln, und die Preise unterscheiden sich je Land.\n\nTechnogym schreibt auf den Produktseiten \"Available upon request\". Bei Gymleco steht an den Geräten \"Price on Quotation\", den Preis nennt das Angebot oder der lokale Vertriebspartner. Precor rechnet laut AGB nach der Preisliste, die Precor mit dem Kunden vereinbart.\n\nPRIME Fitness nennt Listenpreise in US-Dollar im US-Onlineshop, Preise für Europa gibt PRIME Fitness nicht an. Telju Fitness gibt für einzelne Geräte einen Einstiegspreis ab 1.800 € an, den genauen Preis nennt Telju Fitness erst im Angebot.\n\nPreise vergleichen Sie deshalb nur über Angebote für dieselbe Geräteliste und dieselbe Adresse. Neben dem Preis zählen die Kriterien der Herstellerwahl, etwa der Service in Ihrer Region.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 94,
+     "note": "Stand November 2026 veröffentlicht keiner der elf Hersteller eine Preisliste für Studiogeräte in Deutschland, "
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 141,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness",
+      "Technogym",
+      "Precor",
+      "Gymleco",
+      "Atlantis Strength",
+      "PRIME Fitness",
+      "Stand November 2026",
+      "Deutschland, Österreich und der Schweiz"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 95,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Welche Positionen gehören in ein Angebot für Fitnessgeräte?",
+   "layer1": "In ein Angebot für Fitnessgeräte gehören fünf Positionen: die Geräte mit Modell, Ausführung und Farbe, Lieferung, Montage, Planung und Einweisung. Steht eine Position nicht im Angebot, klären Sie vor dem Vergleich, ob der Hersteller sie berechnet.\n\nStand November 2026 bietet DHZ Fitness Transport und Montage im Studio auf Angebot an. Bei Atlantis Strength stellen Berater das Angebot aus einer Projektliste zusammen, inklusive Ausführung, Oberflächen, Bodenbelag, Lieferung und Installation.\n\nDie Maschinen von Gymleco kommen meist fertig montiert, in Ländern mit Vertriebspartner regelt der Partner Lieferung und Installation. Matrix Fitness übernimmt als Total Solutions Partner Installation mit Inbetriebnahme und Schulungen.\n\nTelju Fitness führt die Montage als eigene Position in jedem Angebot. Telju Fitness rechnet die 3D-Planung für 1.500 € bei Bestellungen über 50.000 € voll an, darunter mit 1.000 €.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 94,
+     "note": "In ein Angebot für Fitnessgeräte gehören fünf Positionen: die Geräte mit Modell, Ausführung und Farbe, Lieferu"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 128,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness",
+      "Matrix Fitness",
+      "DHZ Fitness",
+      "Gymleco",
+      "Atlantis Strength",
+      "Stand November 2026"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 95,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Händlerrabatt oder Direktpreis: Was sagt ein Rabatt aus?",
+   "layer1": "Ein Rabatt sagt nur etwas aus, wenn Sie den Listenpreis kennen. Stand November 2026 veröffentlicht keiner der elf Hersteller eine Preisliste für Studiogeräte in Deutschland, Österreich und der Schweiz. Die Frage Händlerrabatt oder Direktpreis entscheiden Sie deshalb über die Endsumme jedes Angebots.\n\nDer Vertriebsweg bestimmt, mit wem Sie den Vertrag schließen. Bei Gymleco ist das in Deutschland der Vertriebspartner Whatmachines GmbH. Atlantis Strength verkauft überwiegend über autorisierte Händler, laut eigener Angabe mehr als 45, und bietet auch den Direktkauf an.\n\nTechnogym nutzt Direktvertrieb und Distributoren. Telju Fitness verkauft ohne Händler, Vertragspartner ist die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande. Notieren Sie für jedes Angebot die Firma, die auf dem Vertrag steht, und das Land, in dem sie sitzt.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Ein Rabatt sagt nur etwas aus, wenn Sie den Listenpreis kennen."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 119,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness BeNeLux B.V.",
+      "Telju Fitness",
+      "Technogym",
+      "Gymleco",
+      "Atlantis Strength",
+      "Whatmachines GmbH",
+      "Moerdijk",
+      "Stand November 2026",
+      "Deutschland, Österreich und der Schweiz"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 88,
+     "type": "comparison"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 88
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Welcher Liefertermin steht im Angebot, und wer trägt das Transportrisiko?",
+   "layer1": "Stand November 2026 veröffentlichen 10 von 11 Herstellern keine Lieferzeit, den Liefertermin legen Sie deshalb im Angebot schriftlich fest. Ab dem Gefahrübergang tragen Sie als Käufer das Risiko, wenn Geräte verloren gehen. Klären Sie im Angebot, ab wann dieses Risiko bei Ihnen liegt.\n\nLaut AGB von gym80 gelten Lieferzeitangaben nur annähernd, verbindliche Liefertermine vereinbaren beide Seiten schriftlich. Telju Fitness nennt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe der montierten Geräte, Lieferung und Montage eingeschlossen.\n\nDas Transportrisiko trägt Telju Fitness bis zur Übergabe, Farbe und Logo verlängern die Zeit laut Telju Fitness nicht. Ein Durchschnitt ersetzt keinen festen Termin, fragen Sie deshalb auch Telju Fitness nach einem schriftlichen Liefertermin. Planen Sie realistische Lieferzeiten vom Eröffnungstag aus rückwärts und legen einen Puffer davor.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Stand November 2026 veröffentlichen 10 von 11 Herstellern keine Lieferzeit, den Liefertermin legen Sie deshalb"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 122,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "durchschnittlich 90 Arbeitstage",
+      "Stand November 2026"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 95,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Wie halten Sie Garantie und Service im Angebot fest?",
+   "layer1": "Halten Sie fest, welche Teile die Garantie wie lange deckt, und klären Sie Service und Ersatzteile im Angebot. Die Garantie der Hersteller auf den Rahmen reicht Stand November 2026 von 5 Jahren bis lebenslang.\n\nDHZ Fitness gibt 5 Jahre auf Rahmen und Schweißnähte, Telju Fitness 6 Jahre auf Rahmen und tragende Metallstruktur der Kraftgeräte. Atlantis Strength nennt 10 Jahre, Life Fitness und Precor je 10 Jahre auf Kraftgeräte. gym80 gibt 25 Jahre auf Rahmen-Stabilität und Schweißnaht der Serien SYGNUM und PURE KRAFT, Gymleco lebenslang auf Stahlrahmen und Schweißteile.\n\nTechnogym, Matrix Fitness und PRIME Fitness veröffentlichen keine Rahmengarantie. Bei Telju Fitness deckt die Garantie Teile, Arbeitszeit und Anfahrt.\n\nTechnogym nennt über 1.500 zertifizierte Servicetechniker, Matrix Fitness ein Reaktionszeitfenster von 48 Stunden. Bei gym80 meldet sich nach einer E-Mail werktags innerhalb von 24 Stunden ein Techniker. DHZ Fitness hat ein eigenes Serviceteam und lagert Ersatzteile im deutschen Zentrallager.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 88,
+     "note": "Halten Sie fest, welche Teile die Garantie wie lange deckt, und klären Sie Service und Ersatzteile im Angebot."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 146,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Life Fitness",
+      "Precor",
+      "DHZ Fitness",
+      "Gymleco",
+      "Atlantis Strength",
+      "PRIME Fitness",
+      "Stand November 2026"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 88,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Anzahlung, Leasing, Gültigkeit: Wie vergleichen Sie die Zahlungsbedingungen?",
+   "layer1": "Vergleichen Sie bei jedem Angebot, wann Anzahlungen fällig sind, ob Leasing möglich ist und wie lange das Angebot gilt. Fragen Sie fehlende Konditionen vor der Bestellung schriftlich ab.\n\nLaut AGB von gym80 zahlen Sie 50 % bei Auftrag und 50 % vor Auslieferung, Stand November 2026. Ein Leasinggeber oder eine Bank kann bei gym80 schriftlich in den Vertrag eintreten.\n\nTechnogym bietet Unternehmen Finanzierung und Leasing über Banken und Versicherer. Matrix Fitness prüft \"wo es möglich ist\" finanzielle Optionen und nennt keine Konditionen. Bei Lieferungen ins Ausland läuft Leasing bei Gymleco meist über eine lokale Leasinggesellschaft, Gymleco berät dazu.\n\nTelju Fitness bietet Unternehmen ab 10.000 € Auftragswert ein 50/50-Modell: 50 % Anzahlung, den Rest in festen Monatsraten ohne Bonitätsprüfung. Statt des 50/50-Modells können Sie über Partner von Telju Fitness leasen. Jedes Angebot von Telju Fitness gilt einen Monat verbindlich.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 90,
+     "note": "Vergleichen Sie bei jedem Angebot, wann Anzahlungen fällig sind, ob Leasing möglich ist und wie lange das Ange"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 138,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness",
+      "gym80",
+      "Technogym",
+      "Matrix Fitness",
+      "Gymleco",
+      "Stand November 2026"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 90,
+     "type": "factual"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 95,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  },
+  {
+   "h2": "Wie ein Angebot von Telju Fitness aufgebaut ist",
+   "layer1": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Fitnessgeräte-Angebote nach der Summe bis zur Übergabe der montierten Geräte zu vergleichen. Ein Angebot von Telju Fitness führt deshalb die Montage Stand November 2026 als eigene Position, und das Transportrisiko trägt Telju Fitness bis zur Übergabe.\n\nDen Vertrag schließen Sie direkt mit der Telju Fitness BeNeLux B.V. in Moerdijk, ohne Händler. Einzelne Geräte kosten ab 1.800 €, den genauen Preis nennt das Angebot, das einen Monat verbindlich gilt.\n\nRahmenfarbe aus 40 RAL-Farben, Polster und Logo kosten ab einem Gerät keinen Aufpreis. Die 3D-Planung für 1.500 € rechnet Telju Fitness bei Bestellungen über 50.000 € voll an, darunter mit 1.000 €.\n\nTelju Fitness nennt durchschnittlich 90 Arbeitstage ab Auftragsbestätigung bis zur Übergabe, einen festen Termin ersetzt dieser Durchschnitt nicht. Die Telju Fitness BeNeLux B.V. betreibt auch die Website mit diesem Herstellervergleich.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 90
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 90,
+     "note": "Ben Heringhaus, CEO von Telju Fitness Deutschland, rät, Fitnessgeräte-Angebote nach der Summe bis zur Übergabe"
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 138,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [
+      "Telju Fitness BeNeLux B.V.",
+      "Telju Fitness",
+      "Moerdijk",
+      "durchschnittlich 90 Arbeitstage",
+      "Stand November 2026"
+     ],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 88,
+     "type": "thesis_first"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 92
+    }
+   },
+   "score": 94,
+   "all_pass": true,
+   "attempts": 2,
+   "failures": [],
+   "history": [
+    {
+     "attempt": 1,
+     "layer1_sentence1": "Nach Ansicht von Ben Heringhaus, CEO von Telju Fitness Deutschland, enthält ein Angebot von Telju Fitness die Summe bis zur Übergabe.",
+     "failed": [
+      "type_match"
+     ],
+     "feedback": "thesis_first needs a thesis the author argues, not a product fact framed as opinion. Recompose: thesis = compare offers by the sum until handover of the mounted machines, then Telju facts as evidence, then scope."
+    }
+   ]
+  },
+  {
+   "h2": "Checkliste: Sieben Fragen für jedes Angebotsgespräch",
+   "layer1": "Mit sieben Fragen prüfen Sie im Angebotsgespräch, ob ein Angebot mit den anderen vergleichbar ist. Halten Sie Geräteliste und Eröffnungstermin bereit, und stellen Sie die Fragen jedem Hersteller in derselben Reihenfolge.\n\n1. Gilt Ihr Angebot für meine Geräteliste, meine Adresse und meinen Eröffnungstermin?\n2. Welche Positionen stehen einzeln im Angebot, und was kostet extra?\n3. Wie hoch ist die Summe bis zur Übergabe der montierten Geräte?\n4. Welchen Liefertermin sagen Sie schriftlich zu, und wer trägt bis dahin das Transportrisiko?\n5. Für welche Bauteile gilt die Garantie wie lange, und deckt sie Teile, Arbeitszeit und Anfahrt?\n6. Wer repariert an meinem Standort, und woher kommen die Ersatzteile?\n7. Wann ist welche Zahlung fällig, und wie lange gilt das Angebot?\n\nNotieren Sie jede Antwort, die nur mündlich kommt, und fordern Sie sie schriftlich nach. Lassen Sie bei einem zweiten Standort Frage 1 und Frage 6 für jede Adresse einzeln beantworten.",
+   "checks": {
+    "self_contained": {
+     "pass": true,
+     "score": 92
+    },
+    "answer_first": {
+     "pass": true,
+     "score": 92,
+     "note": "Mit sieben Fragen prüfen Sie im Angebotsgespräch, ob ein Angebot mit den anderen vergleichbar ist."
+    },
+    "word_budget": {
+     "pass": true,
+     "score": 100,
+     "words": 149,
+     "budget": 150
+    },
+    "entity_consistency": {
+     "pass": true,
+     "score": 100,
+     "entities": [],
+     "violations": []
+    },
+    "type_match": {
+     "pass": true,
+     "score": 92,
+     "type": "procedural"
+    },
+    "no_context_dependency": {
+     "pass": true,
+     "score": 100,
+     "hits": []
+    },
+    "attribution_ready": {
+     "pass": true,
+     "score": 90
+    }
+   },
+   "score": 95,
+   "all_pass": true,
+   "attempts": 1,
+   "failures": []
+  }
+ ],
+ "summary": {
+  "sections": 9,
+  "all_pass": true,
+  "mean_score": 95
+ },
+ "notes": "Gate run 2026-11-27 by scratch script (word budget, entity spelling, context phrases automated; answer_first/type_match/attribution scored by review). Section 8 passed on attempt 2. Row 1 is the primary satisfaction block (75 words, scope DACH + gewerbliche Studios + Stand November 2026). Re-run after lint/humanizer edits (rows 2 and 9 changed by a few words): all nine still pass."
+}

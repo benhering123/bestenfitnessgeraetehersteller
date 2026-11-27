@@ -1,0 +1,28 @@
+# Drafting brief, /hersteller-fuer-24-7-studios (2026-11-26)
+
+Profile: blog. Language: de, "Sie", third person about makers. Reader: B2B owner building a new 24/7 studio without staff (first gym or second location), 300–800 m², Deutschland, Österreich und der Schweiz. Claim: for a studio without staff the manufacturer's service, warranty and maintenance decide how long a broken machine stays out of use; check them per maker before signing.
+Structure, answer types and locked entities: outline.md (same folder). Do not change heading order.
+
+## Facts allowed (nothing else; no rankings, no superlatives, no "beste")
+Competitors (from data files, Stand November 2026):
+- gym80: 25 Jahre Garantie auf Rahmen-Stabilität und Rahmen-Schweißnaht (SYGNUM, PURE KRAFT); Service-Hotline Mo–Fr 08:30–17:00; per E-Mail meldet sich ein Techniker werktags innerhalb von 24 Stunden; Ersatzteile über Hotline oder Online-Formular; keine Cardiogeräte. Write nothing negative about gym80 service or warranty.
+- Matrix Fitness: Garantie inklusive Verschleißteile, Ersatzteile, Anfahrt und Arbeitszeit; Service-Reaktionszeitfenster 48 Stunden mit Ferndiagnose oder Diagnose vor Ort; Portal und App MATRIX SERVICE DIRECT; Rahmengarantie-Dauer auf der deutschen Website nicht angegeben; Gesellschaft in Frechen (DE) und Regensdorf (CH).
+- Technogym: über 1.500 zertifizierte Servicetechniker vor Ort, 300 Hotline-Mitarbeiter, technischer Support rund um die Uhr per E-Mail, Telefon und online (weltweite Zahlen); Serviceverträge von präventiver Wartung bis individuell; keine Reaktionszeit veröffentlicht; Rahmengarantie für gewerbliche Geräte nicht veröffentlicht; Technogym Germany GmbH in Neu-Isenburg.
+- Precor: eigener Kundendienst in Deutschland; vorbeugende Wartung und Serviceverträge nach Ablauf der Garantie; 10 Jahre Rahmen Kraftgeräte, 7 Jahre Cardio Serien 500–800; Gesellschaften in DE, AT, CH.
+- Life Fitness (mit Hammer Strength): 10 Jahre Rahmen auf alle Kraftgeräte, 7 Jahre Integrity/Symbio-Cardio; Reparaturen durch werkseitig zertifizierte Techniker, Service in über 130 Ländern; keine eigene Aussage zu DACH; Life Fitness Europe GmbH, Unterschleißheim.
+- Atlantis Strength: 10 Jahre auf Rahmen, Schweißnähte, Gewichtsscheiben; 5 Jahre Rollen, Lager, Führungsstangen; 1 Jahr Seile, Riemen, Steckstifte; 180 Tage Polster; Service über geschulte Händler/Servicepartner, welcher Partner DACH betreut ist nicht angegeben; kein Cardio.
+- DHZ Fitness: 5 Jahre Rahmen und Schweißnähte, Polster 6 Monate, sonstige Komponenten 1 Jahr; eigenes Serviceteam, Ersatzteile im deutschen Zentrallager; Sitz bei Berlin.
+- Gymleco: lebenslang auf Stahlrahmen und Schweißteile, 10 Jahre mechanische Teile (Rollen, Griffe, Lager, PowerBand 300-Serie); PowerBand statt Stahlseil, muss laut Gymleco nicht nachgestellt werden; Partner Whatmachines GmbH (DE), Bodyfit Handels KG (AT, CH) regeln Lieferung, Installation, Betreuung; Standard-Ersatzteile auf Lager.
+- Panatta: keine Standard-Rahmengarantie veröffentlicht; per Servicevertrag Garantieverlängerung bis 5 Jahre oder "Full Service" mit Komplettgarantie 5 Jahre; Kundendienst aus Italien mit deutscher Service-Adresse; Wartungsverträge (Standard, Garantieverlängerung, Full Service).
+- PRIME Fitness: Garantie nicht veröffentlicht; für DACH nur Händler Staffs Fitness Ltd in Großbritannien; Service in DACH nicht angegeben.
+Telju Fitness (master §0.6, publishable):
+- Sells direct, contract partner Telju Fitness BeNeLux B.V., Moerdijk (NL), which runs this website. Werke in Spanien (Alcabón, Torrijos), seit 1985.
+- Own technicians in NL, BE and German regions bordering NL; repair there within 3 Arbeitstage. Elsewhere one Servicepartner per region (no 3-day promise there). Ersatzteile direkt vom Hersteller, no fixed delivery time.
+- Wartungspaket: one inspection per year of all machines; price depends on studio size and number of machines (no price).
+- Garantie (standard, free): Kraftgeräte Rahmen/tragende Metallstruktur 6 Jahre; Polster 6 Monate; bewegliche Teile 1 Jahr; Gewichtsblöcke 2 Jahre; Führungsstangen 2 Jahre; Griffe 1 Jahr; Seile 6 Monate; Seilrollen 2 Jahre. Cardio: Struktur unbegrenzt; Laufbandmotor 2 Jahre; Mechanik 2 Jahre; Bildschirme und Elektronik 1 Jahr. Covers Teile, Anfahrt und Arbeitszeit.
+- 24/7-Technik via fixed partner 247toegang (247toegang.nl): QR-Scanner, Drehkreuze, Notrufknöpfe, Kameras. Recommended app Openpoort (openpoort.io); app has its own monthly fee depending on the app; most apps take day-pass payments; whether a Leitstelle is needed depends on the setup. Tech can be leased, but not through Telju. Works with an existing turnstile in many cases. Can switch between staffed and unstaffed hours depending on app/software.
+- Neubau aus einem Auftrag: Flächenplanung, Boden, Geräte, Montage, 24/7-Technik über einen Partner. 90 Arbeitstage durchschnittlich ab Auftragsbestätigung bis Übergabe, incl. Lieferung und Montage. Transport risk until handover.
+- HolyFit, Arnhem (NL), 24/7-Studio, opened 2024, new build on the 1st floor of a converted church; Telju fitted the whole gym incl. floor, lighting, logo; 8 Steckgewicht-Stationen, 200 kg horizontale Beinpresse, Kurzhantelablage, 3 verstellbare Bänke, Squat Rack.
+- Weaknesses to state honestly: no own technicians in DACH beyond the German border regions; 6-year frame warranty is shorter than the 10, 25 years or lifetime others publish; 90 Arbeitstage; no showroom/location in DACH (showrooms Veenendaal, Dordrecht); no price list.
+- German-speaking team Mo–Sa 08:00–19:00; answer within 24 hours.
+- Ben Heringhaus, CEO von Telju Fitness Deutschland (use for thesis attribution in H2 6 only).
