@@ -72,7 +72,7 @@ const css = `
 .enquiry__trap { position: absolute; left: -9999px; width: 1px; height: 1px; }
 .enquiry__privacy { margin: 0; font-size: 0.9375rem; color: var(--ink-soft); max-width: 60ch; }
 .enquiry__failed {
-  margin: 0; padding: 0.75rem 1rem; border-left: 6px solid var(--ink); background: #fff;
+  margin: 0; padding: 0.75rem 1rem; border: 2px solid var(--ink); background: #fff;
 }
 .enquiry__send {
   justify-self: start;
