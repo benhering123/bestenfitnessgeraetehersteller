@@ -2,9 +2,8 @@
 
 import { useState, type FormEvent } from "react";
 
-// Formspree endpoint for this site's enquiry form. The orchestrator replaces
-// PENDING with the real form ID once the form exists in Formspree.
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/PENDING";
+// Formspree endpoint for this site's enquiry form.
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/mnjygjdp";
 
 // Leads from all of the operator's sites land in one inbox; the subject tells
 // them apart, so it carries this site's domain in its Unicode spelling.

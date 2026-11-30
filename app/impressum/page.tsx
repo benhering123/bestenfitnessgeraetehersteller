@@ -101,11 +101,11 @@ export default function ImpressumPage() {
         <section className="ledger__row">
           <h2>Verantwortlich nach § 18 Abs. 2 MStV</h2>
           <p>
-            Ben Heringhaus
+            Ben Heringhaus, Telju Fitness BeNeLux B.V.
             <br />
-            Martinus Houttuynhof 67
+            Havenkant 2
             <br />
-            2341 PP Oegstgeest
+            4781 AA Moerdijk
             <br />
             Niederlande
           </p>
