@@ -91,12 +91,13 @@ export function personSchema(): Node {
 }
 
 /** Author page wrapper: a ProfilePage whose main entity is the Person node. */
-export function profilePageSchema(): Node {
+export function profilePageSchema(dateModified: string): Node {
   return {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     url: `${SITE_URL}${AUTHOR_PATH}`,
     inLanguage: "de-DE",
+    dateModified,
     mainEntity: personSchema(),
   };
 }

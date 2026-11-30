@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { formatDate } from "@/components/Byline";
 import { AUTHOR_PATH, breadcrumbSchema, jsonLd, profilePageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -8,6 +9,11 @@ export const metadata: Metadata = {
     "Ben Heringhaus ist CEO von Telju Fitness Deutschland und schreibt den Herstellervergleich. Werdegang, Coaching-Hintergrund und Profile.",
   alternates: { canonical: AUTHOR_PATH },
 };
+
+// Date this page's content last changed. Shown under the role line, used as the
+// ProfilePage dateModified and as the sitemap lastModified (app/sitemap.ts reads
+// this constant).
+const dateModified = "2026-11-26";
 
 const PROFILES = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/ben-heringhaus-980675b9/" },
@@ -30,6 +36,7 @@ const CSS = `
 .author h2{font-size:clamp(1.4rem,3vw,2rem);font-stretch:75%;font-weight:800;line-height:1.1;margin:clamp(2.25rem,5vw,3.5rem) 0 .9rem;padding-top:.7rem;border-top:4px solid var(--ink);max-width:none}
 .author__profiles{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-family:var(--font-display);font-stretch:85%;font-weight:600}
 .author__role{margin:1.25rem 0 0;padding-top:.7rem;border-top:4px solid var(--ink);font-family:var(--font-display);font-stretch:90%;font-size:.9375rem;color:var(--ink-soft)}
+.author__stand{display:block;margin-top:.35rem}
 `;
 
 export default function BenHeringhaus() {
@@ -41,7 +48,7 @@ export default function BenHeringhaus() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd([
-          profilePageSchema(),
+          profilePageSchema(dateModified),
           breadcrumbSchema([
             { name: "Über uns", path: "/ueber-uns" },
             { name: "Ben Heringhaus", path: AUTHOR_PATH },
@@ -66,6 +73,9 @@ export default function BenHeringhaus() {
         <p className="author__role">
           CEO von Telju Fitness Deutschland · Autor des Herstellervergleichs · Betrieben von Telju Fitness
           BeNeLux B.V., einem der verglichenen Hersteller.
+          <span className="author__stand">
+            Stand: <time dateTime={dateModified}>{formatDate(dateModified)}</time>
+          </span>
         </p>
       </header>
 

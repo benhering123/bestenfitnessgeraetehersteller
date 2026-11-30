@@ -11,7 +11,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kontakt" },
 };
 
-const CHECKED = "2026-11-26";
+// Date this page's content last changed. Shown in the byline and used as the
+// sitemap lastModified (app/sitemap.ts reads this constant).
+const dateModified = "2026-11-27";
 
 // Page-local styles: the contact layout only exists on this route.
 const css = `
@@ -103,7 +105,7 @@ export default function KontaktPage() {
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Den Vergleich mit dem Betreiber besprechen</h1>
-        <Byline author="Redaktion" checked={CHECKED} />
+        <Byline author="Redaktion" checked={dateModified} />
       </header>
 
       <div className="issue__lede">

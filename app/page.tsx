@@ -19,7 +19,9 @@ const MAKERS = [
   "Telju Fitness",
 ];
 
-const CHECKED = "2026-11-25";
+// Date this page's content last changed. Shown in the byline and used as the
+// sitemap lastModified (app/sitemap.ts reads this constant).
+const dateModified = "2026-11-26";
 
 export default function Home() {
   return (
@@ -27,7 +29,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationSchema())} />
       <header className="issue__head">
         <h1 className="issue__title">Welcher Fitnessgeräte-Hersteller passt zu Ihrem Studio?</h1>
-        <Byline author="Ben Heringhaus" checked={CHECKED} />
+        <Byline author="Ben Heringhaus" checked={dateModified} />
       </header>
 
       <div className="issue__lede">

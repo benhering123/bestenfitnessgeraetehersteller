@@ -9,7 +9,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/impressum" },
 };
 
-const CHECKED = "2026-11-26";
+// Date this page's content last changed. Shown in the byline and used as the
+// sitemap lastModified (app/sitemap.ts reads this constant).
+const dateModified = "2026-11-30";
 
 // Legal pages read as protocol rows: the heading in the left column, the entry on the right.
 const css = `
@@ -48,7 +50,7 @@ export default function ImpressumPage() {
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Impressum</h1>
-        <Byline author="Redaktion" checked={CHECKED} />
+        <Byline author="Redaktion" checked={dateModified} />
       </header>
 
       <div className="issue__lede">

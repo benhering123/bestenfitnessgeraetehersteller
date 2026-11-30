@@ -15,13 +15,17 @@ import {
 // file are typed here.
 type AboutExports = {
   default: (props: Record<string, unknown>) => ReactNode;
-  CHECKED: string;
   factsLead: string;
   facts: { term: string; detail: ReactNode }[];
   faqs: Faq[];
 };
 
-const { default: Content, CHECKED, factsLead, facts, faqs } = about as unknown as AboutExports;
+const { default: Content, factsLead, facts, faqs } = about as unknown as AboutExports;
+
+// Date this page's content (this file or content/ueber-uns.mdx) last changed.
+// Shown in the byline and used as the sitemap lastModified (app/sitemap.ts reads
+// this constant).
+const dateModified = "2026-11-30";
 
 export const metadata: Metadata = {
   title: "Über uns",
@@ -79,7 +83,7 @@ export default function UeberUns() {
 
       <header className="issue__head">
         <h1 className="issue__title">Über uns: Telju Fitness, Betreiber dieses Herstellervergleichs</h1>
-        <Byline author="Ben Heringhaus" checked={CHECKED} />
+        <Byline author="Ben Heringhaus" checked={dateModified} />
       </header>
 
       <div className="about">

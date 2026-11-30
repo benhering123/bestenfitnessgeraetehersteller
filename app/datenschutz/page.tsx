@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Byline } from "@/components/Byline";
+import { Byline, formatDate } from "@/components/Byline";
 import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -10,7 +10,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/datenschutz" },
 };
 
-const CHECKED = "2026-11-26";
+// Date this page's content last changed. Shown in the byline and used as the
+// sitemap lastModified (app/sitemap.ts reads this constant).
+const dateModified = "2026-11-27";
 
 const css = `
 .ledger {
@@ -47,7 +49,7 @@ export default function DatenschutzPage() {
       <style>{css}</style>
       <header className="issue__head">
         <h1 className="issue__title">Datenschutzerklärung</h1>
-        <Byline author="Redaktion" checked={CHECKED} />
+        <Byline author="Redaktion" checked={dateModified} />
       </header>
 
       <div className="issue__lede">
@@ -157,7 +159,9 @@ export default function DatenschutzPage() {
           </div>
         </section>
 
-        <p className="ledger__stand">Stand: 26. November 2026</p>
+        <p className="ledger__stand">
+          Stand: <time dateTime={dateModified}>{formatDate(dateModified)}</time>
+        </p>
       </div>
     </article>
   );

@@ -12,7 +12,7 @@ type BylineProps = {
 const DISCLOSURE =
   "Betrieben von Telju Fitness BeNeLux B.V., einem der verglichenen Hersteller.";
 
-function formatDate(iso: string) {
+export function formatDate(iso: string) {
   return new Intl.DateTimeFormat("de-DE", {
     day: "numeric",
     month: "long",

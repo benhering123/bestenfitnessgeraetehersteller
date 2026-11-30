@@ -28,10 +28,9 @@ type PageModule = {
   description?: string;
   crumb?: string;
   showMakers?: boolean;
-  /** ISO dates. Fallback order: datePublished/dateModified, then CHECKED. */
+  /** ISO dates. dateModified is required (the sitemap reads the same export). */
   datePublished?: string;
-  dateModified?: string;
-  CHECKED?: string;
+  dateModified: string;
 };
 
 const DIR = path.join(process.cwd(), "content", "pages");
@@ -121,7 +120,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { default: Content } = page;
   const crumb = page.crumb ?? page.title;
   const makers = page.showMakers ? loadMakers() : [];
-  const modified = page.dateModified ?? page.CHECKED ?? page.datePublished;
+  const modified = page.dateModified;
   const published = page.datePublished ?? modified;
   const pageNode =
     published && modified
